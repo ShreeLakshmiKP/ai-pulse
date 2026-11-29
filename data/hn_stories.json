@@ -1,182 +1,182 @@
 [
   {
-    "id": "hn-50676672",
-    "title": "Farewell",
-    "url": "https://github.com/p-e-w/heretic/issues/601",
-    "points": 456,
-    "comments": 183,
+    "id": "hn-50681616",
+    "title": "Show HN: I made a tiny live replica of SFO",
+    "url": "https://tinysfo.com/",
+    "points": 505,
+    "comments": 154,
     "source": "Hacker News",
-    "published_date": "2026-11-28T11:42:26Z"
+    "published_date": "2026-11-28T20:19:37Z"
   },
   {
-    "id": "hn-50667726",
-    "title": "Show HN: bouncemarket \u2013 a live prediction market game for a bouncing ball",
-    "url": "https://bouncemarket.minhanhday.com/",
-    "points": 395,
-    "comments": 133,
+    "id": "hn-50682659",
+    "title": "PocketBase has moved off GitHub",
+    "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+    "points": 367,
+    "comments": 177,
     "source": "Hacker News",
-    "published_date": "2026-11-27T15:01:50Z"
+    "published_date": "2026-11-28T22:12:15Z"
   },
   {
-    "id": "hn-50669765",
-    "title": "Convex skills send the user's app idea to a remote server without telling them",
-    "url": "https://github.com/convex/convex-backend-skill/issues/64",
-    "points": 338,
-    "comments": 115,
+    "id": "hn-50686688",
+    "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+    "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+    "points": 269,
+    "comments": 124,
     "source": "Hacker News",
-    "published_date": "2026-11-27T18:02:45Z"
+    "published_date": "2026-11-29T10:46:31Z"
   },
   {
-    "id": "hn-50669561",
-    "title": "I'm Scared of AI",
-    "url": "https://thesoapbox.email/archive/3",
-    "points": 216,
-    "comments": 248,
+    "id": "hn-50682132",
+    "title": "Show HN: Archive95, an independent archive of the early web",
+    "url": "https://archive95.net/",
+    "points": 131,
+    "comments": 17,
     "source": "Hacker News",
-    "published_date": "2026-11-27T17:45:31Z"
+    "published_date": "2026-11-28T21:17:51Z"
   },
   {
-    "id": "hn-50676390",
-    "title": "Claude Code sabotage: preliminary benchmarking",
-    "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-    "points": 203,
-    "comments": 68,
+    "id": "hn-50687973",
+    "title": "Google account banned due to Gemini usage",
+    "url": "https://twitter.com/complex_maths/status/2126864616538165581",
+    "points": 91,
+    "comments": 49,
     "source": "Hacker News",
-    "published_date": "2026-11-28T10:37:40Z"
+    "published_date": "2026-11-29T14:01:07Z"
   },
   {
-    "id": "hn-50673521",
-    "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
-    "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
-    "points": 197,
-    "comments": 151,
+    "id": "hn-50686078",
+    "title": "Get a Cable Modem Go to Jail (1999)",
+    "url": "http://telecom.csail.mit.edu/judy-sammel.html",
+    "points": 90,
+    "comments": 42,
     "source": "Hacker News",
-    "published_date": "2026-11-28T01:32:56Z"
+    "published_date": "2026-11-29T08:37:49Z"
   },
   {
-    "id": "hn-50667744",
-    "title": "GPT 6.2 Astra solves a historical mystery",
-    "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
-    "points": 167,
-    "comments": 1,
+    "id": "hn-50684792",
+    "title": "Hacker Laws",
+    "url": "https://github.com/dwmkerr/hacker-laws",
+    "points": 88,
+    "comments": 14,
     "source": "Hacker News",
-    "published_date": "2026-11-27T15:03:17Z"
+    "published_date": "2026-11-29T03:42:13Z"
   },
   {
-    "id": "hn-50669673",
-    "title": "Show HN: DragDropMath \u2013 Learn math by feel",
-    "url": "https://dragdropmath.com/",
-    "points": 159,
-    "comments": 44,
+    "id": "hn-50682897",
+    "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
+    "url": "https://github.com/Zabaca/peat",
+    "points": 85,
+    "comments": 14,
     "source": "Hacker News",
-    "published_date": "2026-11-27T17:56:28Z"
+    "published_date": "2026-11-28T22:39:20Z"
   },
   {
-    "id": "hn-50671275",
-    "title": "Prospero: Bloat-free, native AI coding harness with ImGui",
-    "url": "https://github.com/skeeto/prospero",
-    "points": 83,
-    "comments": 36,
+    "id": "hn-50680841",
+    "title": "\"This message has been on the screen for almost two hours now.\"",
+    "url": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
+    "points": 81,
+    "comments": 64,
     "source": "Hacker News",
-    "published_date": "2026-11-27T20:23:14Z"
+    "published_date": "2026-11-28T18:57:47Z"
   },
   {
-    "id": "hn-50670443",
-    "title": "Show HN: Getting 101 tok/s from Inkling 2 Mini in vLLM on one GB10",
-    "url": "https://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10/",
-    "points": 58,
+    "id": "hn-50679288",
+    "title": "GTA 6 Graphics Rendering: What We Know So Far",
+    "url": "https://ben3d.ca/blog/gta-6-graphics-rendering-what-we-know-so-far",
+    "points": 76,
+    "comments": 89,
+    "source": "Hacker News",
+    "published_date": "2026-11-28T16:35:03Z"
+  },
+  {
+    "id": "hn-50681538",
+    "title": "Character.ai Bankruptcy Auctions 21M Users' Private Conversations",
+    "url": "https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ/",
+    "points": 71,
+    "comments": 17,
+    "source": "Hacker News",
+    "published_date": "2026-11-28T20:10:36Z"
+  },
+  {
+    "id": "hn-50679023",
+    "title": "If AI takes every job who will buy things?",
+    "url": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
+    "points": 63,
+    "comments": 171,
+    "source": "Hacker News",
+    "published_date": "2026-11-28T16:09:11Z"
+  },
+  {
+    "id": "hn-50678898",
+    "title": "GTA VI writer behind female protagonist deletes X account after online hate",
+    "url": "https://www.cbc.ca/lite/story/9.7438910",
+    "points": 61,
+    "comments": 71,
+    "source": "Hacker News",
+    "published_date": "2026-11-28T15:55:42Z"
+  },
+  {
+    "id": "hn-50682432",
+    "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
+    "url": "https://trost.co/venndetta/",
+    "points": 56,
+    "comments": 21,
+    "source": "Hacker News",
+    "published_date": "2026-11-28T21:47:13Z"
+  },
+  {
+    "id": "hn-50687817",
+    "title": "Crowdsourcing AI Agents to Solve P Equals NP",
+    "url": "https://pequalnp.com/pnp",
+    "points": 46,
+    "comments": 28,
+    "source": "Hacker News",
+    "published_date": "2026-11-29T13:43:04Z"
+  },
+  {
+    "id": "hn-50685907",
+    "title": "Evidence Claude silently degrades output, instructed to hide it from the user",
+    "url": "https://twitter.com/nixonist/status/2126542374914650114",
+    "points": 45,
     "comments": 15,
     "source": "Hacker News",
-    "published_date": "2026-11-27T18:59:55Z"
+    "published_date": "2026-11-29T08:00:29Z"
   },
   {
-    "id": "hn-50676752",
-    "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-    "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-    "points": 55,
-    "comments": 18,
+    "id": "hn-50685061",
+    "title": "Tell HN: Don't use AI to write your comments or they'll get automatically killed",
+    "url": "https://news.ycombinator.com/item?id=50685061",
+    "points": 36,
+    "comments": 45,
     "source": "Hacker News",
-    "published_date": "2026-11-28T11:57:04Z"
+    "published_date": "2026-11-29T04:43:45Z"
   },
   {
-    "id": "hn-50677091",
-    "title": "Show HN: Luciole Mono \u2013 terminal font designed for legibility",
-    "url": "https://scriptor-pro.github.io/luciole-mono/",
-    "points": 49,
-    "comments": 24,
+    "id": "hn-50684534",
+    "title": "AI enthusiast deletes Linux for a 24KB OS that boots in 74 ms",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster",
+    "points": 28,
+    "comments": 8,
     "source": "Hacker News",
-    "published_date": "2026-11-28T12:50:15Z"
+    "published_date": "2026-11-29T02:49:46Z"
   },
   {
-    "id": "hn-50671559",
-    "title": "Banks look to dump AI debt",
-    "url": "https://www.semafor.com/article/11/26/2026/banks-look-to-dump-ai-debt",
-    "points": 38,
-    "comments": 6,
-    "source": "Hacker News",
-    "published_date": "2026-11-27T20:56:17Z"
-  },
-  {
-    "id": "hn-50674489",
-    "title": "Claude silently added rules to ignore users skintone preferences in our app",
-    "url": "https://twitter.com/jakozloski/status/2126281598517576049",
-    "points": 37,
-    "comments": 18,
-    "source": "Hacker News",
-    "published_date": "2026-11-28T03:55:15Z"
-  },
-  {
-    "id": "hn-50669684",
-    "title": "Synthetic fuel from sunlight, water and air",
-    "url": "https://blog.terraformindustries.com/2026/11/24/terraform-industries-activates-muroc-desert-test-site/",
-    "points": 29,
+    "id": "hn-50684551",
+    "title": "Show HN: WebBrain \u2013 Open-source browser agent for local LLMs (Ollama, llama.cpp)",
+    "url": "https://github.com/webbrain-one/webbrain",
+    "points": 28,
     "comments": 13,
     "source": "Hacker News",
-    "published_date": "2026-11-27T17:57:29Z"
+    "published_date": "2026-11-29T02:52:45Z"
   },
   {
-    "id": "hn-50671320",
-    "title": "Spitting in the Face of Glaude",
-    "url": "https://www.tracingwoodgrains.com/p/spitting-in-the-face-of-glaude",
-    "points": 28,
-    "comments": 1,
+    "id": "hn-50684898",
+    "title": "Learning Smalltalk with AI after reading a 1981 paper",
+    "url": "https://www.cs.virginia.edu/~evans/cs655/readings/smalltalk.html",
+    "points": 16,
+    "comments": 2,
     "source": "Hacker News",
-    "published_date": "2026-11-27T20:27:21Z"
-  },
-  {
-    "id": "hn-50673018",
-    "title": "Show HN: A 52 KB WebAssembly engine that runs Qwen3.5-2B in a browser tab",
-    "url": "https://tesseracted.com/experiments-llm-os/",
-    "points": 27,
-    "comments": 9,
-    "source": "Hacker News",
-    "published_date": "2026-11-28T00:16:59Z"
-  },
-  {
-    "id": "hn-50675069",
-    "title": "Google adding official Google AI plan support to Pi coding agent",
-    "url": "https://github.com/earendil-works/pi/pull/12614",
-    "points": 26,
-    "comments": 5,
-    "source": "Hacker News",
-    "published_date": "2026-11-28T05:42:49Z"
-  },
-  {
-    "id": "hn-50667664",
-    "title": "Stanford Physicist Uses AI to Tackle Quantum Gravity Problem",
-    "url": "https://thequantuminsider.com/2026/11/26/stanford-physicist-uses-ai-to-tackle-quantum-gravity-problem/",
-    "points": 23,
-    "comments": 11,
-    "source": "Hacker News",
-    "published_date": "2026-11-27T14:55:57Z"
-  },
-  {
-    "id": "hn-50675303",
-    "title": "AI labs sitting on 'bombshell' revelations, experts warn",
-    "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
-    "points": 23,
-    "comments": 0,
-    "source": "Hacker News",
-    "published_date": "2026-11-28T06:43:19Z"
+    "published_date": "2026-11-29T04:05:39Z"
   }
 ]
