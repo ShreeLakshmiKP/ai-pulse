@@ -4,8 +4,8 @@
     "name": "alesha-pro/llm.asm",
     "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
     "url": "https://github.com/alesha-pro/llm.asm",
-    "stars": 3449,
-    "language": "Assembly",
+    "stars": 4074,
+    "language": "Python",
     "topics": [
       "assembly",
       "avx2",
@@ -25,7 +25,7 @@
     "name": "Red2076-arch/waifu2x-image-upscaler-windows",
     "description": "Free AI image upscaler and photo denoiser for Windows powered by Vulkan GPU acceleration and ncnn neural networks.",
     "url": "https://github.com/Red2076-arch/waifu2x-image-upscaler-windows",
-    "stars": 1116,
+    "stars": 1399,
     "language": "C++",
     "topics": [
       "amd",
@@ -51,11 +51,80 @@
     "created_at": "2026-11-27T15:17:56Z"
   },
   {
+    "id": "gh-1477320751",
+    "name": "mays69426/oobabooga-webui",
+    "description": "Oobabooga \u2014 Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.4.4).",
+    "url": "https://github.com/mays69426/oobabooga-webui",
+    "stars": 613,
+    "language": "Python",
+    "topics": [
+      "comfyui",
+      "llm",
+      "ollama",
+      "oobabooga",
+      "oobabooga-2026",
+      "oobabooga-installer",
+      "oobabooga-portable",
+      "oobabooga-pro",
+      "oobabooga-setup",
+      "oobabooga-webui",
+      "oobabooga-windows",
+      "stable-diffusion"
+    ],
+    "created_at": "2026-11-30T03:35:52Z"
+  },
+  {
+    "id": "gh-1477319007",
+    "name": "closure5573/facefusion-fp8",
+    "description": "FaceFusion \u2014 Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.1.8).",
+    "url": "https://github.com/closure5573/facefusion-fp8",
+    "stars": 396,
+    "language": "Python",
+    "topics": [
+      "comfyui",
+      "facefusion",
+      "facefusion-2026",
+      "facefusion-fp8",
+      "facefusion-installer",
+      "facefusion-portable",
+      "facefusion-pro",
+      "facefusion-setup",
+      "facefusion-windows",
+      "llm",
+      "ollama",
+      "stable-diffusion"
+    ],
+    "created_at": "2026-11-30T03:33:24Z"
+  },
+  {
+    "id": "gh-1477326046",
+    "name": "lrahimi24/applio-fp8",
+    "description": "Applio \u2014 Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v2.1.6).",
+    "url": "https://github.com/lrahimi24/applio-fp8",
+    "stars": 390,
+    "language": "Python",
+    "topics": [
+      "applio",
+      "applio-2026",
+      "applio-fp8",
+      "applio-installer",
+      "applio-portable",
+      "applio-pro",
+      "applio-setup",
+      "applio-windows",
+      "comfyui",
+      "llm",
+      "ollama",
+      "stable-diffusion"
+    ],
+    "created_at": "2026-11-30T03:42:48Z"
+  },
+  {
     "id": "gh-1469563197",
     "name": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
     "description": "Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation.",
     "url": "https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
-    "stars": 278,
+    "stars": 342,
     "language": "Python",
     "topics": [
       "biosignals",
@@ -74,29 +143,11 @@
     "created_at": "2026-11-24T02:39:01Z"
   },
   {
-    "id": "gh-1473746908",
-    "name": "titisseptian-SS/omniroute-explorer",
-    "description": "OmniRoute Explorer: Lightweight, Open-Access Routing Tool",
-    "url": "https://github.com/titisseptian-SS/omniroute-explorer",
-    "stars": 212,
-    "language": "HTML",
-    "topics": [
-      "ai-gateway",
-      "generative-ai",
-      "llm",
-      "omniroute",
-      "openai",
-      "python",
-      "streamlit"
-    ],
-    "created_at": "2026-11-26T22:49:29Z"
-  },
-  {
     "id": "gh-1473696118",
     "name": "thebodytheory01-commits/final-round-ai-desktop",
     "description": "Final Round AI Desktop: Real-Time Interview Coaching, Speech Transcription, and Response Suggestions",
     "url": "https://github.com/thebodytheory01-commits/final-round-ai-desktop",
-    "stars": 211,
+    "stars": 212,
     "language": "HTML",
     "topics": [
       "ai",
@@ -119,6 +170,24 @@
       "trending-repositories"
     ],
     "created_at": "2026-11-26T21:37:37Z"
+  },
+  {
+    "id": "gh-1473746908",
+    "name": "titisseptian-SS/omniroute-explorer",
+    "description": "OmniRoute Explorer: Lightweight, Open-Access Routing Tool",
+    "url": "https://github.com/titisseptian-SS/omniroute-explorer",
+    "stars": 212,
+    "language": "HTML",
+    "topics": [
+      "ai-gateway",
+      "generative-ai",
+      "llm",
+      "omniroute",
+      "openai",
+      "python",
+      "streamlit"
+    ],
+    "created_at": "2026-11-26T22:49:29Z"
   },
   {
     "id": "gh-1473710831",
@@ -144,6 +213,28 @@
       "parakeet"
     ],
     "created_at": "2026-11-26T21:57:38Z"
+  },
+  {
+    "id": "gh-1473609584",
+    "name": "1lamech/ai-image-generator-prompts",
+    "description": "AI Image Generator Prompts: Openly Available Prompt Corpus for Methodical Evaluation",
+    "url": "https://github.com/1lamech/ai-image-generator-prompts",
+    "stars": 211,
+    "language": "HTML",
+    "topics": [
+      "ai-art-prompts",
+      "ai-image-editor",
+      "ai-photo-editor",
+      "ai-tools",
+      "cliprise",
+      "creative-ai",
+      "free-ai-art-generator",
+      "generative-ai",
+      "image-generation",
+      "prompt-engineering",
+      "text-to-image"
+    ],
+    "created_at": "2026-11-26T19:50:07Z"
   },
   {
     "id": "gh-1473769186",
@@ -174,28 +265,6 @@
       "public-apis"
     ],
     "created_at": "2026-11-26T23:24:29Z"
-  },
-  {
-    "id": "gh-1473609584",
-    "name": "1lamech/ai-image-generator-prompts",
-    "description": "AI Image Generator Prompts: Openly Available Prompt Corpus for Methodical Evaluation",
-    "url": "https://github.com/1lamech/ai-image-generator-prompts",
-    "stars": 211,
-    "language": "HTML",
-    "topics": [
-      "ai-art-prompts",
-      "ai-image-editor",
-      "ai-photo-editor",
-      "ai-tools",
-      "cliprise",
-      "creative-ai",
-      "free-ai-art-generator",
-      "generative-ai",
-      "image-generation",
-      "prompt-engineering",
-      "text-to-image"
-    ],
-    "created_at": "2026-11-26T19:50:07Z"
   },
   {
     "id": "gh-1473609449",
@@ -229,11 +298,34 @@
     "created_at": "2026-11-26T19:49:58Z"
   },
   {
+    "id": "gh-1477149585",
+    "name": "bracketclojure8141/ai-limit-pc-trainer",
+    "description": "Ai Limit Pc Trainer, Ai Limit Pc Trainer Windows, Ai Limit Pc Trainer, AI Limit",
+    "url": "https://github.com/bracketclojure8141/ai-limit-pc-trainer",
+    "stars": 207,
+    "language": "Python",
+    "topics": [
+      "ai",
+      "ai-cheat",
+      "ai-limit",
+      "ai-limit-cheat",
+      "ai-limit-mod-menu",
+      "ai-limit-mods",
+      "ai-limit-pc-trainer",
+      "ai-limit-trainer",
+      "ai-mod-menu",
+      "ai-trainer",
+      "ailimitmodmenu-trainer",
+      "ailimittrainermodmenu"
+    ],
+    "created_at": "2026-11-29T23:17:58Z"
+  },
+  {
     "id": "gh-1471836989",
     "name": "blanka-alt/-ai-thesis-writing-platform",
     "description": "\ud83d\udca5AI\u8bba\u6587\u7cfb\u7edf / AI\u8bba\u6587\u5199\u4f5c\u5e73\u53f0\u6e90\u7801\uff1aAI\u8bba\u6587\u3001\u6bd5\u4e1a\u8bba\u6587\u3001AI\u5199\u4f5c\u3001\u667a\u80fd\u5199\u4f5c\u3001\u5199\u4f5c\u7cfb\u7edf\u3001\u8bba\u6587\u7cfb\u7edf\u6e90\u7801\u3002Vue+SpringBoot+Django\uff1b\u652f\u6301OEM\u767d\u6807/\u5546\u6237\u52a0\u76df\u3002",
     "url": "https://github.com/blanka-alt/-ai-thesis-writing-platform",
-    "stars": 146,
+    "stars": 187,
     "language": null,
     "topics": [
       "academic-writing",
@@ -251,27 +343,11 @@
     "created_at": "2026-11-25T13:43:01Z"
   },
   {
-    "id": "gh-1468409276",
-    "name": "visitantexbox64-byte/coregold-usdt-vcc-november-terms-churn-selection-guide",
-    "description": "\u6700\u8fd1\u865a\u62df\u5361\u884c\u4e1a\u6570\u636e\u5ba1\u8ba1\u66dd\u5149 11 \u6708\u5355\u6708\u5c31\u6709 23 \u6b21\u6761\u6b3e\u4e0e\u798f\u5229\u53d8\u52a8\uff0c\u4e0d\u5c11\u73a9\u5bb6\u521a\u5145\u5b8c\u94b1\u5c31\u53d1\u73b0\u5361\u6bb5\u53d7\u9650\u6216\u89c4\u5219\u53d8\u8138\u2014\u2014\u804a\u804a\u8001\u73a9\u5bb6\u6311\u7a33\u5b9a VCC \u5e73\u53f0\u7684\u5b9e\u6218\u7ecf\u9a8c\u3002",
-    "url": "https://github.com/visitantexbox64-byte/coregold-usdt-vcc-november-terms-churn-selection-guide",
-    "stars": 88,
-    "language": null,
-    "topics": [
-      "ai",
-      "applepay",
-      "coregold",
-      "googlepay",
-      "vcc"
-    ],
-    "created_at": "2026-11-23T07:05:33Z"
-  },
-  {
     "id": "gh-1472238758",
     "name": "quietbig/image-line-sytrus",
     "description": "Image Line Sytrus: hybrid FM and subtractive synthesizer plugin for Windows 10/11, with six-operator FM engine, drawable envelope and LFO curves, per-part effect racks and harmonic oscillator editing for sound design and electronic music production.",
     "url": "https://github.com/quietbig/image-line-sytrus",
-    "stars": 61,
+    "stars": 146,
     "language": "Rust",
     "topics": [
       "animation",
@@ -296,76 +372,5 @@
       "imageview"
     ],
     "created_at": "2026-11-25T19:17:17Z"
-  },
-  {
-    "id": "gh-1470464108",
-    "name": "mvplab-ai/agentdream",
-    "description": "Open-source 'dreaming' for any AI agent: sleep-time memory consolidation that merges duplicates, fixes stale or wrong notes with transcript evidence, and surfaces insights. Any model, local-first.",
-    "url": "https://github.com/mvplab-ai/agentdream",
-    "stars": 24,
-    "language": "Python",
-    "topics": [
-      "agents",
-      "anthropic",
-      "artificial-intelligence",
-      "claude",
-      "llm",
-      "machine-learning",
-      "mcp",
-      "memory",
-      "ollama",
-      "openai",
-      "python"
-    ],
-    "created_at": "2026-11-24T16:44:01Z"
-  },
-  {
-    "id": "gh-1474287261",
-    "name": "Aashritha-2005/MotionIQ-Squat-analysis",
-    "description": "Real-time squat rep counting and form feedback from pose keypoints (YOLO11-pose + LSTM)",
-    "url": "https://github.com/Aashritha-2005/MotionIQ-Squat-analysis",
-    "stars": 16,
-    "language": "Python",
-    "topics": [
-      "cnn",
-      "computer-vision",
-      "fitness",
-      "lstm",
-      "machine-learning",
-      "onnx",
-      "pose-estimation",
-      "pytorch"
-    ],
-    "created_at": "2026-11-27T10:25:56Z"
-  },
-  {
-    "id": "gh-1474580293",
-    "name": "4ditya-sharma/job-radar",
-    "description": "Internships & fresher tech roles in India + remote, updated every morning",
-    "url": "https://github.com/4ditya-sharma/job-radar",
-    "stars": 11,
-    "language": "Python",
-    "topics": [
-      "artificial-intelligence",
-      "artificialintelligence",
-      "datascience",
-      "datascience-a",
-      "datascience-innersource",
-      "datascience-m",
-      "datascience-machinelearning",
-      "datascience-w",
-      "fresher",
-      "internships-2027",
-      "internships-offers",
-      "jobs",
-      "jobs-search",
-      "jobsearch",
-      "jobseekers",
-      "machine-image",
-      "machine-learning",
-      "machine-learning-models",
-      "machinelearning-python"
-    ],
-    "created_at": "2026-11-27T15:10:20Z"
   }
 ]
