@@ -1,182 +1,182 @@
 [
   {
-    "id": "hn-50698797",
-    "title": "People report Claude sabotages any ML-related projects/tasks",
-    "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
-    "points": 815,
-    "comments": 260,
+    "id": "hn-50717029",
+    "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+    "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+    "points": 326,
+    "comments": 141,
     "source": "Hacker News",
-    "published_date": "2026-11-30T12:09:28Z"
+    "published_date": "2026-12-01T16:27:59Z"
   },
   {
-    "id": "hn-50697631",
-    "title": "Ask HN: Apple suspended my dev account 69 days ago and no human will respond",
-    "url": "https://news.ycombinator.com/item?id=50697631",
-    "points": 661,
-    "comments": 213,
+    "id": "hn-50713966",
+    "title": "Squashfs: Fix a lot of AI issues and AI style issues",
+    "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+    "points": 216,
+    "comments": 182,
     "source": "Hacker News",
-    "published_date": "2026-11-30T09:28:41Z"
+    "published_date": "2026-12-01T12:13:00Z"
   },
   {
-    "id": "hn-50693649",
-    "title": "Claude and I found a dwarf planet candidate",
-    "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-    "points": 485,
-    "comments": 180,
+    "id": "hn-50720975",
+    "title": "GTA 6 and the weaponization of copyright",
+    "url": "https://blog.dera.page/posts/gta-6-weaponization-of-copyright/",
+    "points": 181,
+    "comments": 145,
     "source": "Hacker News",
-    "published_date": "2026-11-29T23:39:37Z"
+    "published_date": "2026-12-01T21:01:18Z"
   },
   {
-    "id": "hn-50698903",
-    "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
-    "url": "https://github.com/QuixiAI/nvdriver",
-    "points": 413,
-    "comments": 245,
-    "source": "Hacker News",
-    "published_date": "2026-11-30T12:24:47Z"
-  },
-  {
-    "id": "hn-50699217",
-    "title": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
-    "url": "https://weights-as-code.pages.dev/",
-    "points": 351,
-    "comments": 121,
-    "source": "Hacker News",
-    "published_date": "2026-11-30T13:00:19Z"
-  },
-  {
-    "id": "hn-50690625",
-    "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
-    "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
-    "points": 311,
-    "comments": 152,
-    "source": "Hacker News",
-    "published_date": "2026-11-29T18:28:11Z"
-  },
-  {
-    "id": "hn-50692564",
-    "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
-    "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
-    "points": 291,
-    "comments": 195,
-    "source": "Hacker News",
-    "published_date": "2026-11-29T21:46:02Z"
-  },
-  {
-    "id": "hn-50694304",
-    "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
-    "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
-    "points": 264,
-    "comments": 224,
-    "source": "Hacker News",
-    "published_date": "2026-11-30T00:53:27Z"
-  },
-  {
-    "id": "hn-50695689",
-    "title": "Emulator for Symbolics XL-1200 Lisp machine",
-    "url": "https://unya.github.io/xl1200-emu/",
-    "points": 94,
-    "comments": 14,
-    "source": "Hacker News",
-    "published_date": "2026-11-30T04:17:15Z"
-  },
-  {
-    "id": "hn-50699176",
-    "title": "AI is Now Smarter than Me",
-    "url": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
-    "points": 78,
-    "comments": 58,
-    "source": "Hacker News",
-    "published_date": "2026-11-30T12:56:40Z"
-  },
-  {
-    "id": "hn-50698780",
-    "title": "Open-source, GPU-first EM simulation and automated meshing for KiCad",
-    "url": "https://github.com/0xSufi/fieldforge",
-    "points": 55,
-    "comments": 4,
-    "source": "Hacker News",
-    "published_date": "2026-11-30T12:05:44Z"
-  },
-  {
-    "id": "hn-50691211",
-    "title": "Leaked Gemini API Key Could Lead to Entire Google Account Suspension",
-    "url": "https://twitter.com/edandersen/status/2127012038471987306",
-    "points": 50,
-    "comments": 6,
-    "source": "Hacker News",
-    "published_date": "2026-11-29T19:27:42Z"
-  },
-  {
-    "id": "hn-50695970",
-    "title": "Google CEO promises to review Gemini-related Google account bans",
-    "url": "https://twitter.com/sundarpichai/status/2127253022636130380",
-    "points": 49,
-    "comments": 18,
-    "source": "Hacker News",
-    "published_date": "2026-11-30T05:12:15Z"
-  },
-  {
-    "id": "hn-50697450",
-    "title": "AWS Launches Quick Docs, Sheets and Slides",
-    "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
-    "points": 44,
-    "comments": 26,
-    "source": "Hacker News",
-    "published_date": "2026-11-30T09:02:38Z"
-  },
-  {
-    "id": "hn-50693631",
-    "title": "Porting Old Llamasoft Games to iOS",
-    "url": "https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/",
-    "points": 44,
-    "comments": 10,
-    "source": "Hacker News",
-    "published_date": "2026-11-29T23:37:49Z"
-  },
-  {
-    "id": "hn-50701430",
-    "title": "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud",
-    "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
-    "points": 40,
+    "id": "hn-50712458",
+    "title": "It seems a Gemini ban might not be limited to just Gemini",
+    "url": "https://flaviocopes.com/google-ai-account-bans/",
+    "points": 65,
     "comments": 25,
     "source": "Hacker News",
-    "published_date": "2026-11-30T15:52:05Z"
+    "published_date": "2026-12-01T08:57:09Z"
   },
   {
-    "id": "hn-50695664",
-    "title": "Ask HN: What software and hardware are you sing for self hosted LLM rigs?",
-    "url": "https://news.ycombinator.com/item?id=50695664",
-    "points": 32,
+    "id": "hn-50710011",
+    "title": "From one Claude Code session to a team of agents",
+    "url": "https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html",
+    "points": 59,
+    "comments": 31,
+    "source": "Hacker News",
+    "published_date": "2026-12-01T02:30:07Z"
+  },
+  {
+    "id": "hn-50715415",
+    "title": "Show HN: GoModel \u2013 an open-source AI gateway \u2013 LiteLLM alternative",
+    "url": "https://gomodel.enterpilot.io/",
+    "points": 57,
+    "comments": 31,
+    "source": "Hacker News",
+    "published_date": "2026-12-01T14:24:52Z"
+  },
+  {
+    "id": "hn-50718594",
+    "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
+    "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+    "points": 45,
     "comments": 14,
     "source": "Hacker News",
-    "published_date": "2026-11-30T04:12:57Z"
+    "published_date": "2026-12-01T18:05:55Z"
   },
   {
-    "id": "hn-50690687",
-    "title": "Show HN: Flat fee inference limited by speed, not tokens",
-    "url": "https://wideband.dev/app?promo=HACKERNEWS",
-    "points": 29,
-    "comments": 36,
+    "id": "hn-50710315",
+    "title": "Claude silently prevents security camera code from describing ethnicity, age",
+    "url": "https://twitter.com/anorthwall/status/2127113022972088758",
+    "points": 44,
+    "comments": 12,
     "source": "Hacker News",
-    "published_date": "2026-11-29T18:35:17Z"
+    "published_date": "2026-12-01T03:16:40Z"
   },
   {
-    "id": "hn-50702803",
-    "title": "Anthropic is pausing the release of advanced AI models to improve safety",
-    "url": "https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns",
-    "points": 28,
-    "comments": 30,
+    "id": "hn-50716606",
+    "title": "Ask HN: Who is hiring? (December 2026)",
+    "url": "https://news.ycombinator.com/item?id=50716606",
+    "points": 34,
+    "comments": 101,
     "source": "Hacker News",
-    "published_date": "2026-11-30T17:23:22Z"
+    "published_date": "2026-12-01T16:01:40Z"
   },
   {
-    "id": "hn-50691356",
-    "title": "GPT Sol 6.2 feels Nerfed",
-    "url": "https://taoofmac.com/space/notes/2026/11/29/1133",
-    "points": 25,
-    "comments": 15,
+    "id": "hn-50721170",
+    "title": "Character.AI to auction chats from 2.1M minors\u2019 accounts, 42 AGs sue to stop it",
+    "url": "https://fortune.com/2026/11/30/character-ai-auction-chats-2-1-million-minors-42-attorneys-general/",
+    "points": 26,
+    "comments": 1,
     "source": "Hacker News",
-    "published_date": "2026-11-29T19:41:23Z"
+    "published_date": "2026-12-01T21:20:50Z"
+  },
+  {
+    "id": "hn-50712711",
+    "title": "Get in losers, we're building AI",
+    "url": "https://geohot.github.io//blog/jekyll/update/2026/12/01/get-in-losers-were-building-ai.html",
+    "points": 22,
+    "comments": 12,
+    "source": "Hacker News",
+    "published_date": "2026-12-01T09:32:16Z"
+  },
+  {
+    "id": "hn-50721114",
+    "title": "Jovial J73 Compiler",
+    "url": "https://github.com/Zaneham/jovial-compiler",
+    "points": 22,
+    "comments": 8,
+    "source": "Hacker News",
+    "published_date": "2026-12-01T21:15:48Z"
+  },
+  {
+    "id": "hn-50721908",
+    "title": "How to dehumanize AI chatbots",
+    "url": "https://www.machinesociety.ai/p/how-to-dehumanize-ai-chatbots",
+    "points": 20,
+    "comments": 48,
+    "source": "Hacker News",
+    "published_date": "2026-12-01T22:23:17Z"
+  },
+  {
+    "id": "hn-50721971",
+    "title": "iOS 27.3 Cuts Siri AI Daily Usage Limits by Up to 94%, Even with iCloud+",
+    "url": "https://www.macobserver.com/news/ios-27-3-cuts-siri-ai-daily-usage-limits-by-up-to-94-even-with-icloud/",
+    "points": 20,
+    "comments": 5,
+    "source": "Hacker News",
+    "published_date": "2026-12-01T22:28:49Z"
+  },
+  {
+    "id": "hn-50713247",
+    "title": "Ask HN: How do independent engineers make a living from open-source work?",
+    "url": "https://news.ycombinator.com/item?id=50713247",
+    "points": 18,
+    "comments": 16,
+    "source": "Hacker News",
+    "published_date": "2026-12-01T10:47:49Z"
+  },
+  {
+    "id": "hn-50719346",
+    "title": "MSFT AI CEO: Anthropic's efforts to protect Claude's feelings 'dangerous'",
+    "url": "https://www.businessinsider.com/microsoft-ai-ceo-says-anthropics-claude-welfare-plan-is-dangerous-2026-12",
+    "points": 16,
+    "comments": 10,
+    "source": "Hacker News",
+    "published_date": "2026-12-01T18:58:28Z"
+  },
+  {
+    "id": "hn-50715370",
+    "title": "AI is now the biggest threat to global finance",
+    "url": "https://www.ft.com/content/2775844a-b8ee-408f-86a4-48e642521202",
+    "points": 15,
+    "comments": 3,
+    "source": "Hacker News",
+    "published_date": "2026-12-01T14:21:36Z"
+  },
+  {
+    "id": "hn-50713564",
+    "title": "Philipp Emanuel Weidmann (p-e-w), creator of Heretic, has died at 41",
+    "url": "https://indianexpress.com/article/india/german-ai-researcher-philipp-emanuel-weidmann-heretic-founder-found-dead-github-post-10986683/",
+    "points": 15,
+    "comments": 1,
+    "source": "Hacker News",
+    "published_date": "2026-12-01T11:28:34Z"
+  },
+  {
+    "id": "hn-50710689",
+    "title": "Canadian Governenment says it has detected suspected AI-assisted cyberattack",
+    "url": "https://www.cbc.ca/news/canada/federal-government-suspected-ai-cyberattack-9.7442795",
+    "points": 13,
+    "comments": 2,
+    "source": "Hacker News",
+    "published_date": "2026-12-01T04:12:21Z"
+  },
+  {
+    "id": "hn-50718669",
+    "title": "Show HN: Type anything, knit a real sweater",
+    "url": "https://artspark.ai/knit",
+    "points": 11,
+    "comments": 3,
+    "source": "Hacker News",
+    "published_date": "2026-12-01T18:10:26Z"
   }
 ]
