@@ -1,182 +1,182 @@
 [
   {
-    "id": "hn-50742477",
-    "title": "A fictional, and simplified, account of an AI-enabled attack",
-    "url": "https://ai-killchain.airwars.org",
-    "points": 539,
-    "comments": 424,
+    "id": "hn-50762585",
+    "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+    "url": "https://an.dywa.ng/ecc.html",
+    "points": 951,
+    "comments": 638,
     "source": "Hacker News",
-    "published_date": "2026-12-03T08:18:38Z"
+    "published_date": "2026-12-04T16:00:11Z"
   },
   {
-    "id": "hn-50747624",
-    "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
-    "url": "https://github.com/MiniMax-AI/MiniMax-M4",
-    "points": 465,
-    "comments": 156,
+    "id": "hn-50764475",
+    "title": "Claude still falls for old jailbreak exploits",
+    "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+    "points": 384,
+    "comments": 226,
     "source": "Hacker News",
-    "published_date": "2026-12-03T15:52:34Z"
+    "published_date": "2026-12-04T18:03:19Z"
   },
   {
-    "id": "hn-50748433",
-    "title": "Laravel for COBOL",
-    "url": "https://github.com/pihedy/laravel-cobol",
-    "points": 418,
-    "comments": 130,
+    "id": "hn-50762625",
+    "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+    "url": "https://github.com/weavon/weavon",
+    "points": 331,
+    "comments": 146,
     "source": "Hacker News",
-    "published_date": "2026-12-03T16:37:44Z"
+    "published_date": "2026-12-04T16:03:19Z"
   },
   {
-    "id": "hn-50754860",
-    "title": "I quit big tech to build with AI",
-    "url": "https://drawsolve.com/blog/building-with-ai",
-    "points": 371,
-    "comments": 213,
+    "id": "hn-50767789",
+    "title": "How to find and upgrade SSH and PGP keys using P\u2011256, ED25519, and Curve25519",
+    "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+    "points": 318,
+    "comments": 111,
     "source": "Hacker News",
-    "published_date": "2026-12-04T00:55:48Z"
+    "published_date": "2026-12-04T22:28:51Z"
   },
   {
-    "id": "hn-50742379",
-    "title": "Show HN: misa77 \u2013 Up to 3x faster decompression than zstd, with better ratios",
-    "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
-    "points": 267,
-    "comments": 87,
+    "id": "hn-50769342",
+    "title": "OpenAI: Smooth four-dimensional Poincar\u00e9 conjecture disproved [pdf]",
+    "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+    "points": 229,
+    "comments": 147,
     "source": "Hacker News",
-    "published_date": "2026-12-03T08:07:51Z"
+    "published_date": "2026-12-05T01:56:13Z"
   },
   {
-    "id": "hn-50752383",
-    "title": "Redmond WA Police secretly implemented AI mass surveillance",
-    "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
-    "points": 243,
-    "comments": 227,
+    "id": "hn-50769052",
+    "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+    "url": "https://andonlabs.com/evals/mmm-bench",
+    "points": 194,
+    "comments": 114,
     "source": "Hacker News",
-    "published_date": "2026-12-03T20:58:47Z"
+    "published_date": "2026-12-05T01:02:50Z"
   },
   {
-    "id": "hn-50746009",
-    "title": "Show HN: Nixorium \u2013 NixOS fleet management, in daily use in my school's labs",
-    "url": "https://github.com/giovantenne/nixorium",
-    "points": 135,
-    "comments": 51,
+    "id": "hn-50770294",
+    "title": "What broke when I enabled PQC for Git and SSH",
+    "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
+    "points": 165,
+    "comments": 64,
     "source": "Hacker News",
-    "published_date": "2026-12-03T14:15:12Z"
+    "published_date": "2026-12-05T04:34:53Z"
   },
   {
-    "id": "hn-50754549",
-    "title": "Personal Finance in Claude",
-    "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
-    "points": 134,
-    "comments": 134,
+    "id": "hn-50770612",
+    "title": "FreeHand",
+    "url": "https://microsoft.github.io/FreeHand/",
+    "points": 165,
+    "comments": 80,
     "source": "Hacker News",
-    "published_date": "2026-12-04T00:23:05Z"
+    "published_date": "2026-12-05T05:29:40Z"
   },
   {
-    "id": "hn-50749819",
-    "title": "Goldman Sachs is seeing the first signs of AI taking American jobs",
-    "url": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
-    "points": 110,
-    "comments": 93,
+    "id": "hn-50765708",
+    "title": "C64 3D first person game written in assembly by an LLM",
+    "url": "https://github.com/needlestack/lest-c64",
+    "points": 124,
+    "comments": 50,
     "source": "Hacker News",
-    "published_date": "2026-12-03T17:59:50Z"
+    "published_date": "2026-12-04T19:33:25Z"
   },
   {
-    "id": "hn-50744619",
-    "title": "Show HN: HyScribe \u2013 A drop-in replacement for WordPress, written in Rust",
-    "url": "https://github.com/hyscaler/HyScribe",
-    "points": 91,
-    "comments": 75,
+    "id": "hn-50770069",
+    "title": "UBS: 3,302 billionaires now hold almost $20T wealth",
+    "url": "https://www.ubs.com/global/en/media/display-page-ndp/en-20261203-bar26.html",
+    "points": 57,
+    "comments": 72,
     "source": "Hacker News",
-    "published_date": "2026-12-03T12:28:00Z"
+    "published_date": "2026-12-05T03:53:54Z"
   },
   {
-    "id": "hn-50756365",
-    "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
-    "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
-    "points": 85,
-    "comments": 67,
+    "id": "hn-50767154",
+    "title": "Post-Quantum GitHub SSH",
+    "url": "https://bauer.codes/post/2026/12/post-quantum-github-ssh/",
+    "points": 56,
+    "comments": 28,
     "source": "Hacker News",
-    "published_date": "2026-12-04T04:14:12Z"
+    "published_date": "2026-12-04T21:29:43Z"
   },
   {
-    "id": "hn-50752625",
-    "title": "Honeypots that hack the hacking agent back",
-    "url": "https://github.com/NebuSec/ArtexPot",
-    "points": 70,
-    "comments": 19,
+    "id": "hn-50765531",
+    "title": "Who is accountable for the acts of AI systems?",
+    "url": "https://www.harvardmagazine.com/ai/ai-legal-responsibility",
+    "points": 54,
+    "comments": 70,
     "source": "Hacker News",
-    "published_date": "2026-12-03T21:20:34Z"
+    "published_date": "2026-12-04T19:20:57Z"
   },
   {
-    "id": "hn-50746648",
-    "title": "Dev behind unofficial GTA 6 PC port allegedly arrested over Claude AI exploit",
-    "url": "https://www.dexerto.com/gta/dev-behind-unofficial-gta-6-pc-port-allegedly-arrested-over-600000-claude-ai-exploit-3433669/",
-    "points": 46,
-    "comments": 17,
+    "id": "hn-50765013",
+    "title": "Bitcoin drops below $50k on fears AI will crack its encryption",
+    "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+    "points": 52,
+    "comments": 33,
     "source": "Hacker News",
-    "published_date": "2026-12-03T14:56:10Z"
+    "published_date": "2026-12-04T18:44:07Z"
   },
   {
-    "id": "hn-50742821",
-    "title": "Task Force Realizing AI's Promise for All Americans",
-    "url": "https://www.scsp.ai/realizing-ai-promise-for-all-americans/",
-    "points": 26,
-    "comments": 25,
-    "source": "Hacker News",
-    "published_date": "2026-12-03T08:58:41Z"
-  },
-  {
-    "id": "hn-50750600",
-    "title": "Frontier AI has found a classical attack on elliptic curve discrete log",
-    "url": "https://twitter.com/drakefjustin/status/2128545577956782355",
-    "points": 21,
-    "comments": 9,
-    "source": "Hacker News",
-    "published_date": "2026-12-03T18:50:51Z"
-  },
-  {
-    "id": "hn-50747906",
-    "title": "Show HN: Even More Gestures \u2013 Mac trackpad gestures with presets for 60 apps",
-    "url": "https://github.com/parterburn/even-more-gestures",
-    "points": 20,
-    "comments": 4,
-    "source": "Hacker News",
-    "published_date": "2026-12-03T16:07:38Z"
-  },
-  {
-    "id": "hn-50755200",
-    "title": "Stanford Lecture: Dr. Don Knuth \u2013 Claude and the Art of Computer Programming",
-    "url": "https://www.youtube.com/watch?v=-1AajkwngqM",
-    "points": 19,
+    "id": "hn-50769329",
+    "title": "The Woman Who \"Debunked\" the Claude-Alp\u00f6ge Riemann Proof",
+    "url": "https://jessesingal.substack.com/p/the-strange-dark-tale-of-the-woman",
+    "points": 39,
     "comments": 3,
     "source": "Hacker News",
-    "published_date": "2026-12-04T01:36:36Z"
+    "published_date": "2026-12-05T01:54:12Z"
   },
   {
-    "id": "hn-50752399",
-    "title": "Multiple LLM systems exhibit robust semantic collapse",
-    "url": "https://www.nature.com/articles/s42256-026-01345-2.epdf?sharing_token=nBFNfCHNvC7ujFXYDMGwX9RgN0jAjWel9jnR3ZoTv0OKzwJk1dWNxGsq65suNfOTSDK1Pf0Z6HfHe05RupAuxvj9TIbcAHkltTpjgp4nqiMMKmJtEQn0PPL3roKgJTHFdwk7Pw1FS_3JvcY017_j5aHtDfsDtfMXT6RdhWoBbuQ%3D",
-    "points": 17,
+    "id": "hn-50763235",
+    "title": "AI Victory Conditions",
+    "url": "https://cottageindustry.ai/p/victory-conditions",
+    "points": 35,
+    "comments": 111,
+    "source": "Hacker News",
+    "published_date": "2026-12-04T16:42:32Z"
+  },
+  {
+    "id": "hn-50766754",
+    "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
+    "url": "https://offlaneai.com/",
+    "points": 34,
+    "comments": 18,
+    "source": "Hacker News",
+    "published_date": "2026-12-04T20:58:12Z"
+  },
+  {
+    "id": "hn-50766296",
+    "title": "AI may not be a bubble. But the way we're financing it might be",
+    "url": "https://finance.yahoo.com/technology/ai/articles/ai-may-not-bubble-way-052200550.html",
+    "points": 28,
     "comments": 8,
     "source": "Hacker News",
-    "published_date": "2026-12-03T20:59:44Z"
+    "published_date": "2026-12-04T20:23:20Z"
   },
   {
-    "id": "hn-50749356",
-    "title": "SHA-256 Git repositories are now in public preview",
-    "url": "https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview/",
-    "points": 17,
+    "id": "hn-50765469",
+    "title": "Show HN: Plastic disk force chain simulator",
+    "url": "https://forcechains.jkool.dev/",
+    "points": 28,
+    "comments": 9,
+    "source": "Hacker News",
+    "published_date": "2026-12-04T19:15:57Z"
+  },
+  {
+    "id": "hn-50772060",
+    "title": "Silence at NIST, Panic on X: Who Gets to Tell Us Our Encryption Is Broken?",
+    "url": "https://soghoian.net/blog/silence-at-nist-panic-on-x/",
+    "points": 27,
     "comments": 5,
     "source": "Hacker News",
-    "published_date": "2026-12-03T17:31:48Z"
+    "published_date": "2026-12-05T10:19:11Z"
   },
   {
-    "id": "hn-50743353",
-    "title": "Major piracy group releases GTA 6 PC (fitgirl-repacks)",
-    "url": "https://www.notebookcheck.net/Major-piracy-group-releases-GTA-6-PC-port-with-smaller-size-in-new-threat-to-Rockstar.1465793.0.html",
-    "points": 16,
-    "comments": 6,
+    "id": "hn-50773686",
+    "title": "Claude refuses to share information on Dario Amodei's wife",
+    "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
+    "points": 20,
+    "comments": 2,
     "source": "Hacker News",
-    "published_date": "2026-12-03T09:57:47Z"
+    "published_date": "2026-12-05T14:04:26Z"
   }
 ]
