@@ -1,182 +1,182 @@
 [
   {
-    "id": "hn-50762585",
-    "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-    "url": "https://an.dywa.ng/ecc.html",
-    "points": 951,
-    "comments": 638,
+    "id": "hn-50781297",
+    "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+    "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+    "points": 291,
+    "comments": 78,
     "source": "Hacker News",
-    "published_date": "2026-12-04T16:00:11Z"
+    "published_date": "2026-12-06T05:37:18Z"
   },
   {
-    "id": "hn-50764475",
-    "title": "Claude still falls for old jailbreak exploits",
-    "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-    "points": 384,
-    "comments": 226,
+    "id": "hn-50778976",
+    "title": "I gave Claude a $100 drone and some instructions",
+    "url": "https://oleksgorpynich.com/blog/claude-drone",
+    "points": 266,
+    "comments": 99,
     "source": "Hacker News",
-    "published_date": "2026-12-04T18:03:19Z"
+    "published_date": "2026-12-05T23:13:03Z"
   },
   {
-    "id": "hn-50762625",
-    "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
-    "url": "https://github.com/weavon/weavon",
-    "points": 331,
-    "comments": 146,
+    "id": "hn-50777765",
+    "title": "Cryptography rumors are getting more specific",
+    "url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
+    "points": 235,
+    "comments": 150,
     "source": "Hacker News",
-    "published_date": "2026-12-04T16:03:19Z"
+    "published_date": "2026-12-05T20:59:58Z"
   },
   {
-    "id": "hn-50767789",
-    "title": "How to find and upgrade SSH and PGP keys using P\u2011256, ED25519, and Curve25519",
-    "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
-    "points": 318,
-    "comments": 111,
+    "id": "hn-50777949",
+    "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+    "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+    "points": 192,
+    "comments": 77,
     "source": "Hacker News",
-    "published_date": "2026-12-04T22:28:51Z"
+    "published_date": "2026-12-05T21:20:56Z"
   },
   {
-    "id": "hn-50769342",
-    "title": "OpenAI: Smooth four-dimensional Poincar\u00e9 conjecture disproved [pdf]",
-    "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-    "points": 229,
-    "comments": 147,
+    "id": "hn-50779630",
+    "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+    "url": "https://github.com/ActionRetro/nugget-linux",
+    "points": 170,
+    "comments": 45,
     "source": "Hacker News",
-    "published_date": "2026-12-05T01:56:13Z"
+    "published_date": "2026-12-06T00:37:45Z"
   },
   {
-    "id": "hn-50769052",
-    "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
-    "url": "https://andonlabs.com/evals/mmm-bench",
-    "points": 194,
-    "comments": 114,
-    "source": "Hacker News",
-    "published_date": "2026-12-05T01:02:50Z"
-  },
-  {
-    "id": "hn-50770294",
-    "title": "What broke when I enabled PQC for Git and SSH",
-    "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
-    "points": 165,
-    "comments": 64,
-    "source": "Hacker News",
-    "published_date": "2026-12-05T04:34:53Z"
-  },
-  {
-    "id": "hn-50770612",
-    "title": "FreeHand",
-    "url": "https://microsoft.github.io/FreeHand/",
-    "points": 165,
-    "comments": 80,
-    "source": "Hacker News",
-    "published_date": "2026-12-05T05:29:40Z"
-  },
-  {
-    "id": "hn-50765708",
-    "title": "C64 3D first person game written in assembly by an LLM",
-    "url": "https://github.com/needlestack/lest-c64",
-    "points": 124,
-    "comments": 50,
-    "source": "Hacker News",
-    "published_date": "2026-12-04T19:33:25Z"
-  },
-  {
-    "id": "hn-50770069",
-    "title": "UBS: 3,302 billionaires now hold almost $20T wealth",
-    "url": "https://www.ubs.com/global/en/media/display-page-ndp/en-20261203-bar26.html",
-    "points": 57,
-    "comments": 72,
-    "source": "Hacker News",
-    "published_date": "2026-12-05T03:53:54Z"
-  },
-  {
-    "id": "hn-50767154",
-    "title": "Post-Quantum GitHub SSH",
-    "url": "https://bauer.codes/post/2026/12/post-quantum-github-ssh/",
-    "points": 56,
-    "comments": 28,
-    "source": "Hacker News",
-    "published_date": "2026-12-04T21:29:43Z"
-  },
-  {
-    "id": "hn-50765531",
-    "title": "Who is accountable for the acts of AI systems?",
-    "url": "https://www.harvardmagazine.com/ai/ai-legal-responsibility",
-    "points": 54,
+    "id": "hn-50779417",
+    "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+    "url": "https://ghollbeck.github.io/claude-coke-blog/",
+    "points": 109,
     "comments": 70,
     "source": "Hacker News",
-    "published_date": "2026-12-04T19:20:57Z"
+    "published_date": "2026-12-06T00:06:27Z"
   },
   {
-    "id": "hn-50765013",
-    "title": "Bitcoin drops below $50k on fears AI will crack its encryption",
-    "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
-    "points": 52,
-    "comments": 33,
+    "id": "hn-50780294",
+    "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+    "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+    "points": 90,
+    "comments": 29,
     "source": "Hacker News",
-    "published_date": "2026-12-04T18:44:07Z"
+    "published_date": "2026-12-06T02:30:00Z"
   },
   {
-    "id": "hn-50769329",
-    "title": "The Woman Who \"Debunked\" the Claude-Alp\u00f6ge Riemann Proof",
-    "url": "https://jessesingal.substack.com/p/the-strange-dark-tale-of-the-woman",
-    "points": 39,
-    "comments": 3,
+    "id": "hn-50777899",
+    "title": "I'm archiving the GTK bindings",
+    "url": "https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601",
+    "points": 87,
+    "comments": 84,
     "source": "Hacker News",
-    "published_date": "2026-12-05T01:54:12Z"
+    "published_date": "2026-12-05T21:14:57Z"
   },
   {
-    "id": "hn-50763235",
-    "title": "AI Victory Conditions",
-    "url": "https://cottageindustry.ai/p/victory-conditions",
-    "points": 35,
-    "comments": 111,
+    "id": "hn-50774533",
+    "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+    "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
+    "points": 81,
+    "comments": 12,
     "source": "Hacker News",
-    "published_date": "2026-12-04T16:42:32Z"
+    "published_date": "2026-12-05T15:34:07Z"
   },
   {
-    "id": "hn-50766754",
-    "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
-    "url": "https://offlaneai.com/",
-    "points": 34,
-    "comments": 18,
+    "id": "hn-50783703",
+    "title": "LLM UI Smells and How to Avoid Them",
+    "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+    "points": 80,
+    "comments": 36,
     "source": "Hacker News",
-    "published_date": "2026-12-04T20:58:12Z"
+    "published_date": "2026-12-06T13:36:11Z"
   },
   {
-    "id": "hn-50766296",
-    "title": "AI may not be a bubble. But the way we're financing it might be",
-    "url": "https://finance.yahoo.com/technology/ai/articles/ai-may-not-bubble-way-052200550.html",
-    "points": 28,
-    "comments": 8,
+    "id": "hn-50775498",
+    "title": "Google rushed to swap Chrome P-256 key 11 days before NSA AI crypto warning",
+    "url": "https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa/",
+    "points": 59,
+    "comments": 6,
     "source": "Hacker News",
-    "published_date": "2026-12-04T20:23:20Z"
+    "published_date": "2026-12-05T17:04:27Z"
   },
   {
-    "id": "hn-50765469",
-    "title": "Show HN: Plastic disk force chain simulator",
-    "url": "https://forcechains.jkool.dev/",
-    "points": 28,
-    "comments": 9,
+    "id": "hn-50780803",
+    "title": "Time to Replace the Managers with AI?",
+    "url": "https://openexecutive.ai",
+    "points": 42,
+    "comments": 57,
     "source": "Hacker News",
-    "published_date": "2026-12-04T19:15:57Z"
+    "published_date": "2026-12-06T03:58:28Z"
   },
   {
-    "id": "hn-50772060",
-    "title": "Silence at NIST, Panic on X: Who Gets to Tell Us Our Encryption Is Broken?",
-    "url": "https://soghoian.net/blog/silence-at-nist-panic-on-x/",
-    "points": 27,
-    "comments": 5,
-    "source": "Hacker News",
-    "published_date": "2026-12-05T10:19:11Z"
-  },
-  {
-    "id": "hn-50773686",
-    "title": "Claude refuses to share information on Dario Amodei's wife",
-    "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
-    "points": 20,
+    "id": "hn-50774430",
+    "title": "AI data centers are paying up to 20x more than homebuilders for land",
+    "url": "https://www.fastcompany.com/91653501/homebuilders-land-ai-data-centers-are-paying-more-says-acres-com-ceo",
+    "points": 30,
     "comments": 2,
     "source": "Hacker News",
-    "published_date": "2026-12-05T14:04:26Z"
+    "published_date": "2026-12-05T15:23:40Z"
+  },
+  {
+    "id": "hn-50780801",
+    "title": "Google Antigravity hits 5M weekly users and resets Gemini quotas",
+    "url": "https://koody.co.uk/us-markets/google-antigravity-gemini-quota-reset",
+    "points": 30,
+    "comments": 22,
+    "source": "Hacker News",
+    "published_date": "2026-12-06T03:58:14Z"
+  },
+  {
+    "id": "hn-50778122",
+    "title": "Show HN: D20 Bench \u2013 Code-Graded Benchmark for LLMs as 5E Game Masters",
+    "url": "https://d20bench.com",
+    "points": 28,
+    "comments": 2,
+    "source": "Hacker News",
+    "published_date": "2026-12-05T21:38:56Z"
+  },
+  {
+    "id": "hn-50776426",
+    "title": "Show HN: Ibex a C++ engine for Polars and standalone DSL",
+    "url": "https://ibexlang.org/polars.html",
+    "points": 27,
+    "comments": 8,
+    "source": "Hacker News",
+    "published_date": "2026-12-05T18:37:56Z"
+  },
+  {
+    "id": "hn-50780151",
+    "title": "Six Experts on Reclaiming AI for the Public Good",
+    "url": "https://thereader.mitpress.mit.edu/six-experts-on-reclaiming-ai-for-the-public-good/",
+    "points": 21,
+    "comments": 2,
+    "source": "Hacker News",
+    "published_date": "2026-12-06T02:04:16Z"
+  },
+  {
+    "id": "hn-50776770",
+    "title": "AI is to academic research what the tractor was to farming",
+    "url": "https://lemire.me/blog/2026/12/05/smaller-teams-will-win/",
+    "points": 19,
+    "comments": 3,
+    "source": "Hacker News",
+    "published_date": "2026-12-05T19:11:37Z"
+  },
+  {
+    "id": "hn-50780860",
+    "title": "Ask HN: Are PRs still the right way to review AI written code?",
+    "url": "https://news.ycombinator.com/item?id=50780860",
+    "points": 18,
+    "comments": 21,
+    "source": "Hacker News",
+    "published_date": "2026-12-06T04:08:14Z"
+  },
+  {
+    "id": "hn-50776430",
+    "title": "Collection of AI-checked math and CS formalizations in Lean 4",
+    "url": "https://github.com/google-deepmind/formal-papers",
+    "points": 17,
+    "comments": 2,
+    "source": "Hacker News",
+    "published_date": "2026-12-05T18:38:28Z"
   }
 ]
