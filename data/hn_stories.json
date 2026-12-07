@@ -1,182 +1,182 @@
 [
   {
-    "id": "hn-50781297",
-    "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
-    "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
-    "points": 291,
-    "comments": 78,
+    "id": "hn-50790743",
+    "title": "Pelican Ride \u2013 a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
+    "url": "https://chetaslua.github.io/pelican-ride/",
+    "points": 664,
+    "comments": 147,
     "source": "Hacker News",
-    "published_date": "2026-12-06T05:37:18Z"
+    "published_date": "2026-12-07T03:41:28Z"
   },
   {
-    "id": "hn-50778976",
-    "title": "I gave Claude a $100 drone and some instructions",
-    "url": "https://oleksgorpynich.com/blog/claude-drone",
-    "points": 266,
-    "comments": 99,
+    "id": "hn-50788769",
+    "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+    "url": "https://twitter.com/game00dev/status/2129709935953076495",
+    "points": 544,
+    "comments": 158,
     "source": "Hacker News",
-    "published_date": "2026-12-05T23:13:03Z"
+    "published_date": "2026-12-06T22:53:09Z"
   },
   {
-    "id": "hn-50777765",
-    "title": "Cryptography rumors are getting more specific",
-    "url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
-    "points": 235,
-    "comments": 150,
+    "id": "hn-50787397",
+    "title": "NSA weighing restrictions on AI-powered cryptography work",
+    "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+    "points": 450,
+    "comments": 465,
     "source": "Hacker News",
-    "published_date": "2026-12-05T20:59:58Z"
+    "published_date": "2026-12-06T20:29:13Z"
   },
   {
-    "id": "hn-50777949",
-    "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-    "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
-    "points": 192,
-    "comments": 77,
+    "id": "hn-50790663",
+    "title": "FreeCAD 26.3 released, moving to three releases a year",
+    "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
+    "points": 293,
+    "comments": 190,
     "source": "Hacker News",
-    "published_date": "2026-12-05T21:20:56Z"
+    "published_date": "2026-12-07T03:31:52Z"
   },
   {
-    "id": "hn-50779630",
-    "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
-    "url": "https://github.com/ActionRetro/nugget-linux",
-    "points": 170,
-    "comments": 45,
+    "id": "hn-50788570",
+    "title": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
+    "url": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
+    "points": 289,
+    "comments": 114,
     "source": "Hacker News",
-    "published_date": "2026-12-06T00:37:45Z"
+    "published_date": "2026-12-06T22:32:45Z"
   },
   {
-    "id": "hn-50779417",
-    "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
-    "url": "https://ghollbeck.github.io/claude-coke-blog/",
+    "id": "hn-50792109",
+    "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+    "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+    "points": 197,
+    "comments": 64,
+    "source": "Hacker News",
+    "published_date": "2026-12-07T07:08:03Z"
+  },
+  {
+    "id": "hn-50789257",
+    "title": "Data centers in space don't work",
+    "url": "https://postquantum.com/quantum-computing/quantum-ai-data-centers-space/",
+    "points": 123,
+    "comments": 203,
+    "source": "Hacker News",
+    "published_date": "2026-12-07T00:02:37Z"
+  },
+  {
+    "id": "hn-50787125",
+    "title": "Learnings from running an LLM honeypot network",
+    "url": "https://vectoral.com/blog/llm-honeypot-network",
+    "points": 114,
+    "comments": 21,
+    "source": "Hacker News",
+    "published_date": "2026-12-06T20:02:17Z"
+  },
+  {
+    "id": "hn-50792969",
+    "title": "Show HN: Low-Poly Version of Helsinki",
+    "url": "https://helsinki.catjam.fi/",
     "points": 109,
-    "comments": 70,
+    "comments": 33,
     "source": "Hacker News",
-    "published_date": "2026-12-06T00:06:27Z"
+    "published_date": "2026-12-07T09:06:16Z"
   },
   {
-    "id": "hn-50780294",
-    "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
-    "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
-    "points": 90,
-    "comments": 29,
+    "id": "hn-50787683",
+    "title": "StudyBolt \u2013 Every AI study tool combined into one platform",
+    "url": "https://studybolt.ai/",
+    "points": 103,
+    "comments": 0,
     "source": "Hacker News",
-    "published_date": "2026-12-06T02:30:00Z"
+    "published_date": "2026-12-06T20:59:31Z"
   },
   {
-    "id": "hn-50777899",
-    "title": "I'm archiving the GTK bindings",
-    "url": "https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601",
-    "points": 87,
-    "comments": 84,
+    "id": "hn-50797440",
+    "title": "GitHub needs collective moderation primitives",
+    "url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
+    "points": 35,
+    "comments": 7,
     "source": "Hacker News",
-    "published_date": "2026-12-05T21:14:57Z"
+    "published_date": "2026-12-07T16:54:26Z"
   },
   {
-    "id": "hn-50774533",
-    "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
-    "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
-    "points": 81,
-    "comments": 12,
-    "source": "Hacker News",
-    "published_date": "2026-12-05T15:34:07Z"
-  },
-  {
-    "id": "hn-50783703",
-    "title": "LLM UI Smells and How to Avoid Them",
-    "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-    "points": 80,
-    "comments": 36,
-    "source": "Hacker News",
-    "published_date": "2026-12-06T13:36:11Z"
-  },
-  {
-    "id": "hn-50775498",
-    "title": "Google rushed to swap Chrome P-256 key 11 days before NSA AI crypto warning",
-    "url": "https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa/",
-    "points": 59,
-    "comments": 6,
-    "source": "Hacker News",
-    "published_date": "2026-12-05T17:04:27Z"
-  },
-  {
-    "id": "hn-50780803",
-    "title": "Time to Replace the Managers with AI?",
-    "url": "https://openexecutive.ai",
-    "points": 42,
-    "comments": 57,
-    "source": "Hacker News",
-    "published_date": "2026-12-06T03:58:28Z"
-  },
-  {
-    "id": "hn-50774430",
-    "title": "AI data centers are paying up to 20x more than homebuilders for land",
-    "url": "https://www.fastcompany.com/91653501/homebuilders-land-ai-data-centers-are-paying-more-says-acres-com-ceo",
-    "points": 30,
-    "comments": 2,
-    "source": "Hacker News",
-    "published_date": "2026-12-05T15:23:40Z"
-  },
-  {
-    "id": "hn-50780801",
-    "title": "Google Antigravity hits 5M weekly users and resets Gemini quotas",
-    "url": "https://koody.co.uk/us-markets/google-antigravity-gemini-quota-reset",
-    "points": 30,
-    "comments": 22,
-    "source": "Hacker News",
-    "published_date": "2026-12-06T03:58:14Z"
-  },
-  {
-    "id": "hn-50778122",
-    "title": "Show HN: D20 Bench \u2013 Code-Graded Benchmark for LLMs as 5E Game Masters",
-    "url": "https://d20bench.com",
-    "points": 28,
-    "comments": 2,
-    "source": "Hacker News",
-    "published_date": "2026-12-05T21:38:56Z"
-  },
-  {
-    "id": "hn-50776426",
-    "title": "Show HN: Ibex a C++ engine for Polars and standalone DSL",
-    "url": "https://ibexlang.org/polars.html",
+    "id": "hn-50792833",
+    "title": "Eavesdropping on the NSA \u2013 What Are They Telling the AI Labs?",
+    "url": "https://www.oblomovka.com/wp/2026/12/06/eavesdropping-on-the-nsa-what-are-they-telling-the-ai-labs/",
     "points": 27,
-    "comments": 8,
+    "comments": 0,
     "source": "Hacker News",
-    "published_date": "2026-12-05T18:37:56Z"
+    "published_date": "2026-12-07T08:45:33Z"
   },
   {
-    "id": "hn-50780151",
-    "title": "Six Experts on Reclaiming AI for the Public Good",
-    "url": "https://thereader.mitpress.mit.edu/six-experts-on-reclaiming-ai-for-the-public-good/",
+    "id": "hn-50791373",
+    "title": "FBI Publishes 102 IP Addresses Tied to AI-Automated Cyberattacks",
+    "url": "https://unbiasedheadlines.com/article/fbi-publishes-102-ip-addresses-tied-to-ai-automated-cyberattacks-on-government",
     "points": 21,
-    "comments": 2,
+    "comments": 1,
     "source": "Hacker News",
-    "published_date": "2026-12-06T02:04:16Z"
+    "published_date": "2026-12-07T05:12:43Z"
   },
   {
-    "id": "hn-50776770",
-    "title": "AI is to academic research what the tractor was to farming",
-    "url": "https://lemire.me/blog/2026/12/05/smaller-teams-will-win/",
+    "id": "hn-50795781",
+    "title": "A California lawmaker wants to stop AI from being used to write the state's laws",
+    "url": "https://www.npr.org/2026/12/07/nx-s1-6067318/ai-california-legislation-ban",
     "points": 19,
     "comments": 3,
     "source": "Hacker News",
-    "published_date": "2026-12-05T19:11:37Z"
+    "published_date": "2026-12-07T14:40:50Z"
   },
   {
-    "id": "hn-50780860",
-    "title": "Ask HN: Are PRs still the right way to review AI written code?",
-    "url": "https://news.ycombinator.com/item?id=50780860",
-    "points": 18,
-    "comments": 21,
+    "id": "hn-50793930",
+    "title": "Harry Potter publisher gets \u00a37.2M payout from Anthropic",
+    "url": "https://www.thetimes.com/business/companies-markets/article/harry-potter-publisher-bloomsbury-first-payout-anthropic-claude-7n8rcz73d",
+    "points": 19,
+    "comments": 6,
     "source": "Hacker News",
-    "published_date": "2026-12-06T04:08:14Z"
+    "published_date": "2026-12-07T11:27:56Z"
   },
   {
-    "id": "hn-50776430",
-    "title": "Collection of AI-checked math and CS formalizations in Lean 4",
-    "url": "https://github.com/google-deepmind/formal-papers",
+    "id": "hn-50790346",
+    "title": "Bitcoin hovers at lowest in almost 3 years, hurt by AI threat to encryption",
+    "url": "https://www.reuters.com/world/china/bitcoin-hovers-lowest-almost-3-years-hurt-by-ai-threat-encryption-2026-12-07/",
     "points": 17,
+    "comments": 10,
+    "source": "Hacker News",
+    "published_date": "2026-12-07T02:37:57Z"
+  },
+  {
+    "id": "hn-50793031",
+    "title": "Apple could build an App Store for AI agents",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+    "points": 15,
+    "comments": 5,
+    "source": "Hacker News",
+    "published_date": "2026-12-07T09:15:02Z"
+  },
+  {
+    "id": "hn-50788153",
+    "title": "Show HN: Plays \u2013 a video player for macOS and Linux that gets HDR right",
+    "url": "https://github.com/velocityzen/Plays",
+    "points": 15,
     "comments": 2,
     "source": "Hacker News",
-    "published_date": "2026-12-05T18:38:28Z"
+    "published_date": "2026-12-06T21:46:30Z"
+  },
+  {
+    "id": "hn-50796275",
+    "title": "HashiCorp's keys to the kingdom allegedly nicked in GitHub raid",
+    "url": "https://www.theregister.com/security/2026/12/07/hashicorps-keys-to-the-kingdom-allegedly-nicked-in-github-raid/5314969",
+    "points": 15,
+    "comments": 1,
+    "source": "Hacker News",
+    "published_date": "2026-12-07T15:21:12Z"
+  },
+  {
+    "id": "hn-50787017",
+    "title": "At least 300 companies routed $108M in Nvidia GPUs to Russia",
+    "url": "https://www.tomshardware.com/tech-industry/policy/at-least-300-companies-routed-usd108-million-in-nvidia-gpus-to-russia-despite-sanctions-chips-later-found-in-ai-drones-and-cruise-missiles-jetson-chips-discovered-in-wreckage",
+    "points": 13,
+    "comments": 3,
+    "source": "Hacker News",
+    "published_date": "2026-12-06T19:49:14Z"
   }
 ]
