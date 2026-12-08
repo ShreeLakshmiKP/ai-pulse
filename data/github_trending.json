@@ -4,7 +4,7 @@
     "name": "HKUDS/Game-Anything",
     "description": "Game-Anything: Play Games. Learn Anything",
     "url": "https://github.com/HKUDS/Game-Anything",
-    "stars": 2073,
+    "stars": 3437,
     "language": "JavaScript",
     "topics": [
       "agentic-ai",
@@ -21,42 +21,11 @@
     "created_at": "2026-12-06T05:12:35Z"
   },
   {
-    "id": "gh-1483664307",
-    "name": "okimesem1983/blender-ai-mcp-addon",
-    "description": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
-    "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
-    "stars": 1584,
-    "language": null,
-    "topics": [
-      "ai-agents",
-      "ai-assistant",
-      "blender",
-      "blender-addon",
-      "blender-ai",
-      "blender-automation",
-      "blender-mcp",
-      "blender-plugin",
-      "blender-scripting",
-      "bpy",
-      "chatgpt",
-      "claude",
-      "gemini",
-      "llm",
-      "mcp",
-      "mcp-for-blender",
-      "mcp-server",
-      "model-context-protocol",
-      "ollama",
-      "opencode"
-    ],
-    "created_at": "2026-12-04T15:18:15Z"
-  },
-  {
     "id": "gh-1482595583",
     "name": "EL4CTEO/rust-blender-mcp",
     "description": "Blender MCP, in Rust. 20x faster tool calls.",
     "url": "https://github.com/EL4CTEO/rust-blender-mcp",
-    "stars": 602,
+    "stars": 961,
     "language": "Rust",
     "topics": [
       "3d",
@@ -78,31 +47,41 @@
     "created_at": "2026-12-03T19:33:16Z"
   },
   {
-    "id": "gh-1479105237",
-    "name": "l0K1ngg/how-to-train-your-gpt-zh",
-    "description": "How to Train Your GPT \u4e2d\u6587\u7248\uff1a\u4ece\u96f6\u624b\u5199\u4e00\u4e2a GPT\uff08\u5206\u8bcd\u3001\u6ce8\u610f\u529b\u3001\u8bad\u7ec3\u3001\u63a8\u7406\u3001LoRA/QLoRA/DPO \u5fae\u8c03\uff09\uff0c\u6bcf\u884c\u4ee3\u7801\u90fd\u6709\u4e2d\u6587\u6ce8\u91ca",
-    "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
-    "stars": 544,
-    "language": "Jupyter Notebook",
+    "id": "gh-1486392858",
+    "name": "liebridunin1973/meshmuse",
+    "description": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
+    "url": "https://github.com/liebridunin1973/meshmuse",
+    "stars": 746,
+    "language": null,
     "topics": [
-      "chinese",
-      "deep-learning",
-      "from-scratch",
-      "gpt",
+      "3d-modeling",
+      "ai-3d",
+      "ai-assistant",
+      "automation",
+      "blender",
+      "blender-addon",
+      "blender-extension",
+      "creative-tools",
+      "lighting",
       "llm",
-      "lora",
-      "pytorch",
-      "transformer",
-      "tutorial"
+      "local-llm",
+      "materials",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "procedural-modeling",
+      "scene-generation",
+      "text-to-3d",
+      "windows"
     ],
-    "created_at": "2026-12-01T09:45:30Z"
+    "created_at": "2026-12-07T01:16:07Z"
   },
   {
     "id": "gh-1483042315",
     "name": "aporiafox/AI-Xue",
     "description": "\u300aAI\u5b66\u300b\u666e\u901a\u9ad8\u4e2d\u4eba\u5de5\u667a\u80fd\u901a\u8bc6\u8bfe\u7a0b\u5b9e\u9a8c\u6559\u79d1\u4e66\uff08\u4e0a\u3001\u4e0b\u4e24\u518c Typst \u6e90\u7801\u4e0e\u9ad8\u6e05 PDF\uff0cCC BY-NC-SA 4.0\uff09",
     "url": "https://github.com/aporiafox/AI-Xue",
-    "stars": 366,
+    "stars": 684,
     "language": "Typst",
     "topics": [
       "ai",
@@ -116,11 +95,59 @@
     "created_at": "2026-12-04T04:57:01Z"
   },
   {
+    "id": "gh-1486936754",
+    "name": "onuncapca1973/patchmind-free-api-for-blender",
+    "description": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed.",
+    "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
+    "stars": 610,
+    "language": null,
+    "topics": [
+      "3d-modeling",
+      "3d-sculpting",
+      "ai",
+      "ai-materials",
+      "ai-texturing",
+      "blender",
+      "blender-addon",
+      "blender-extension",
+      "creative-tools",
+      "free-api",
+      "game-assets",
+      "generative-ai",
+      "inpainting",
+      "no-api-key",
+      "pbr-materials",
+      "stable-diffusion",
+      "texture-generation",
+      "texture-projection",
+      "windows"
+    ],
+    "created_at": "2026-12-07T11:16:52Z"
+  },
+  {
+    "id": "gh-1483717271",
+    "name": "NVlabs/nanolize",
+    "description": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD",
+    "url": "https://github.com/NVlabs/nanolize",
+    "stars": 389,
+    "language": "Python",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "coding-agents",
+      "llm",
+      "mcp",
+      "token-efficiency"
+    ],
+    "created_at": "2026-12-04T16:03:58Z"
+  },
+  {
     "id": "gh-1480724426",
     "name": "mrnote-ai/MRNote",
     "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
     "url": "https://github.com/mrnote-ai/MRNote",
-    "stars": 307,
+    "stars": 355,
     "language": "TypeScript",
     "topics": [
       "ai",
@@ -147,11 +174,31 @@
     "created_at": "2026-12-02T12:46:30Z"
   },
   {
+    "id": "gh-1487695960",
+    "name": "DominikScholz/walzer",
+    "description": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.",
+    "url": "https://github.com/DominikScholz/walzer",
+    "stars": 331,
+    "language": "TypeScript",
+    "topics": [
+      "ai",
+      "audio",
+      "game-audio",
+      "live-coding",
+      "music",
+      "rust",
+      "typescript",
+      "wasm",
+      "web-audio"
+    ],
+    "created_at": "2026-12-07T22:52:50Z"
+  },
+  {
     "id": "gh-1485651011",
     "name": "d3xvn/pawn",
     "description": "A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark",
     "url": "https://github.com/d3xvn/pawn",
-    "stars": 267,
+    "stars": 319,
     "language": "Python",
     "topics": [
       "ai",
@@ -161,64 +208,6 @@
       "transformers"
     ],
     "created_at": "2026-12-06T10:39:07Z"
-  },
-  {
-    "id": "gh-1481145363",
-    "name": "pihedy/laravel-cobol",
-    "description": "The COBOL framework for ambitious mainframe applications. AI-first, 1959-ready. Ship confidently. Understand optionally.",
-    "url": "https://github.com/pihedy/laravel-cobol",
-    "stars": 229,
-    "language": "COBOL",
-    "topics": [
-      "ai",
-      "ai-first",
-      "benchmark",
-      "cobol",
-      "framework",
-      "gnucobol",
-      "laravel",
-      "laravel-cobol",
-      "laravel-multiverse",
-      "mainframe",
-      "open-source",
-      "parody",
-      "retrocomputing",
-      "satire",
-      "vibe-coding",
-      "web-framework"
-    ],
-    "created_at": "2026-12-02T18:35:13Z"
-  },
-  {
-    "id": "gh-1481344467",
-    "name": "BarrierPupa58/Upscayl",
-    "description": "Free AI image upscaler for Windows. Real-ESRGAN models, GPU acceleration and batch mode. Upscale 4\u00d7 (or 16\u00d7) offline with no watermarks and no uploads. Installer and portable build.",
-    "url": "https://github.com/BarrierPupa58/Upscayl",
-    "stars": 205,
-    "language": null,
-    "topics": [
-      "agpl",
-      "ai",
-      "ai-art",
-      "batch-processing",
-      "desktop-app",
-      "esrgan",
-      "free",
-      "gpu",
-      "image-enhancement",
-      "image-upscaling",
-      "no-watermark",
-      "offline",
-      "photo-editing",
-      "photo-upscale",
-      "portable",
-      "real-esrgan",
-      "super-resolution",
-      "upscaler",
-      "vulkan",
-      "windows"
-    ],
-    "created_at": "2026-12-02T21:56:29Z"
   },
   {
     "id": "gh-1481344444",
@@ -252,49 +241,11 @@
     "created_at": "2026-12-02T21:56:28Z"
   },
   {
-    "id": "gh-1484351602",
-    "name": "Oiltheexemplify/ai-crypto-signals",
-    "description": "AI crypto signal bot for Windows. Real time entries, take profit and stop loss for BTC, ETH and top altcoins. Works as a desktop app or Telegram bot.",
-    "url": "https://github.com/Oiltheexemplify/ai-crypto-signals",
-    "stars": 176,
-    "language": null,
-    "topics": [
-      "ai",
-      "bitcoin",
-      "crypto",
-      "ethereum",
-      "machine-learning",
-      "telegram-bot",
-      "trading",
-      "trading-signals",
-      "windows"
-    ],
-    "created_at": "2026-12-05T05:53:18Z"
-  },
-  {
-    "id": "gh-1480385446",
-    "name": "NandhaKishorM/sthiti",
-    "description": "A language model that keeps learning, one fact at a time, with or without an answer key, and forgets nothing it knew. An open project on safe superintelligence from Embedding Space.",
-    "url": "https://github.com/NandhaKishorM/sthiti",
-    "stars": 164,
-    "language": "Python",
-    "topics": [
-      "ai-safety",
-      "continual-learning",
-      "interpretability",
-      "knowledge-editing",
-      "llm",
-      "machine-learning",
-      "python-package"
-    ],
-    "created_at": "2026-12-02T07:32:31Z"
-  },
-  {
     "id": "gh-1482841898",
     "name": "synvia-corp/Open-Higgsfield",
     "description": "Free, open-source alternative to Higgsfield: AI image, video and audio studio with 240+ models (Seedance, Kling, Veo, FLUX, Wan, MiniMax), AI agent, Ads/Shorts studios, CLI + MCP. Self-host or run on your own GPU. MIT.",
     "url": "https://github.com/synvia-corp/Open-Higgsfield",
-    "stars": 145,
+    "stars": 199,
     "language": "JavaScript",
     "topics": [
       "ai-agent",
@@ -319,31 +270,49 @@
     "created_at": "2026-12-04T00:36:38Z"
   },
   {
-    "id": "gh-1479343237",
-    "name": "QuantGeekDev/awesome-ai-archviz",
-    "description": "A curated list of open-source and source-available AI tools for architectural visualization: photo \u2192 plan \u2192 3D \u2192 render \u2192 walkthrough.",
-    "url": "https://github.com/QuantGeekDev/awesome-ai-archviz",
-    "stars": 141,
+    "id": "gh-1484351602",
+    "name": "Oiltheexemplify/ai-crypto-signals",
+    "description": "AI crypto signal bot for Windows. Real time entries, take profit and stop loss for BTC, ETH and top altcoins. Works as a desktop app or Telegram bot.",
+    "url": "https://github.com/Oiltheexemplify/ai-crypto-signals",
+    "stars": 176,
     "language": null,
     "topics": [
-      "aec",
-      "architecture",
-      "archviz",
-      "awesome",
-      "awesome-list",
-      "bim",
-      "blender",
-      "generative-ai",
-      "mcp"
+      "ai",
+      "bitcoin",
+      "crypto",
+      "ethereum",
+      "machine-learning",
+      "telegram-bot",
+      "trading",
+      "trading-signals",
+      "windows"
     ],
-    "created_at": "2026-12-01T13:21:10Z"
+    "created_at": "2026-12-05T05:53:18Z"
+  },
+  {
+    "id": "gh-1480385446",
+    "name": "NandhaKishorM/sthiti",
+    "description": "A language model that keeps learning, one fact at a time, with or without an answer key, and forgets nothing it knew. An open project on safe superintelligence from Embedding Space.",
+    "url": "https://github.com/NandhaKishorM/sthiti",
+    "stars": 165,
+    "language": "Python",
+    "topics": [
+      "ai-safety",
+      "continual-learning",
+      "interpretability",
+      "knowledge-editing",
+      "llm",
+      "machine-learning",
+      "python-package"
+    ],
+    "created_at": "2026-12-02T07:32:31Z"
   },
   {
     "id": "gh-1481929255",
     "name": "iamvista/awesome-academic-map-tw",
     "description": "\u81fa\u7063\u5b78\u8853\u7814\u7a76\u8cc7\u6e90\u5730\u5716\uff1a\u7d66\u7814\u7a76\u751f\u8207\u7814\u7a76\u8005\u7684\u5341\u7ad9\u7814\u7a76\u8def\u7dda\uff0c\u6bcf\u7ad9\u6574\u7406\u53ef\u7528\u7684 AI \u5de5\u5177\u8207\u4f7f\u7528\u754c\u7dda\uff08\u7e41\u4e2d\uff0f\u7b80\u4e2d\uff0fEnglish\uff0f\u65e5\u672c\u8a9e\uff09",
     "url": "https://github.com/iamvista/awesome-academic-map-tw",
-    "stars": 92,
+    "stars": 105,
     "language": "JavaScript",
     "topics": [
       "academic-writing",
@@ -353,15 +322,44 @@
       "awesome-list",
       "chinese",
       "generative-ai",
-      "graduate-school",
       "graduate-students",
       "literature-review",
+      "open-science",
       "research",
+      "research-methods",
       "research-tools",
+      "systematic-review",
       "taiwan",
       "thesis",
       "traditional-chinese"
     ],
     "created_at": "2026-12-03T09:39:30Z"
+  },
+  {
+    "id": "gh-1486907997",
+    "name": "rhinoc/xpixel-flux2",
+    "description": "True 1x native pixel-art and transparent RGBA sprite generation on FLUX.2-klein-4B (CUDA & Apple Silicon MLX)",
+    "url": "https://github.com/rhinoc/xpixel-flux2",
+    "stars": 81,
+    "language": "Python",
+    "topics": [
+      "ai-pixel-art",
+      "apple-silicon",
+      "diffusers",
+      "flux",
+      "flux2",
+      "game-dev",
+      "generative-ai",
+      "image-to-image",
+      "lora",
+      "mlx",
+      "pixel-art",
+      "pixel-art-converter",
+      "pixelate",
+      "pytorch",
+      "sprites",
+      "xprite"
+    ],
+    "created_at": "2026-12-07T10:50:05Z"
   }
 ]
