@@ -4,7 +4,7 @@
     "name": "HKUDS/Game-Anything",
     "description": "Game-Anything: Play Games. Learn Anything",
     "url": "https://github.com/HKUDS/Game-Anything",
-    "stars": 4494,
+    "stars": 5741,
     "language": "JavaScript",
     "topics": [
       "agentic-ai",
@@ -25,7 +25,7 @@
     "name": "liebridunin1973/meshmuse",
     "description": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
     "url": "https://github.com/liebridunin1973/meshmuse",
-    "stars": 1367,
+    "stars": 1429,
     "language": null,
     "topics": [
       "3d-modeling",
@@ -51,37 +51,29 @@
     "created_at": "2026-12-07T01:16:07Z"
   },
   {
-    "id": "gh-1482595583",
-    "name": "EL4CTEO/rust-blender-mcp",
-    "description": "Blender MCP, in Rust. 20x faster tool calls.",
-    "url": "https://github.com/EL4CTEO/rust-blender-mcp",
-    "stars": 1137,
-    "language": "Rust",
+    "id": "gh-1483717271",
+    "name": "NVlabs/nanolize",
+    "description": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD",
+    "url": "https://github.com/NVlabs/nanolize",
+    "stars": 846,
+    "language": "Python",
     "topics": [
-      "3d",
-      "3d-modeling",
       "ai-agents",
-      "blender",
-      "blender-addon",
-      "claude",
       "claude-code",
-      "gamedev",
+      "codex",
+      "coding-agents",
       "llm",
       "mcp",
-      "mcp-server",
-      "model-context-protocol",
-      "pyo3",
-      "rendering",
-      "rust"
+      "token-efficiency"
     ],
-    "created_at": "2026-12-03T19:33:16Z"
+    "created_at": "2026-12-04T16:03:58Z"
   },
   {
     "id": "gh-1483042315",
     "name": "aporiafox/AI-Xue",
     "description": "Foundations of AI (\u300aAI\u5b66\u300b/ AI-Xue) \u2014 Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol. 1\u20132 (178p). Text CC BY-NC-SA 4.0; Typst themes & scripts MIT.",
     "url": "https://github.com/aporiafox/AI-Xue",
-    "stars": 772,
+    "stars": 810,
     "language": "Typst",
     "topics": [
       "ai",
@@ -95,11 +87,36 @@
     "created_at": "2026-12-04T04:57:01Z"
   },
   {
+    "id": "gh-1488346047",
+    "name": "erkamyaman/sleepytoken",
+    "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+    "url": "https://github.com/erkamyaman/sleepytoken",
+    "stars": 715,
+    "language": "Rust",
+    "topics": [
+      "ai",
+      "ai-agents",
+      "automation",
+      "claude-code",
+      "cli",
+      "codex",
+      "coding-agents",
+      "gemini-cli",
+      "grok",
+      "llm",
+      "overnight",
+      "productivity",
+      "rust",
+      "tokens"
+    ],
+    "created_at": "2026-12-08T11:07:44Z"
+  },
+  {
     "id": "gh-1486936754",
     "name": "onuncapca1973/patchmind-free-api-for-blender",
     "description": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed.",
     "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
-    "stars": 713,
+    "stars": 714,
     "language": null,
     "topics": [
       "3d-modeling",
@@ -125,29 +142,11 @@
     "created_at": "2026-12-07T11:16:52Z"
   },
   {
-    "id": "gh-1483717271",
-    "name": "NVlabs/nanolize",
-    "description": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD",
-    "url": "https://github.com/NVlabs/nanolize",
-    "stars": 678,
-    "language": "Python",
-    "topics": [
-      "ai-agents",
-      "claude-code",
-      "codex",
-      "coding-agents",
-      "llm",
-      "mcp",
-      "token-efficiency"
-    ],
-    "created_at": "2026-12-04T16:03:58Z"
-  },
-  {
     "id": "gh-1487695960",
     "name": "DominikScholz/walzer",
     "description": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.",
     "url": "https://github.com/DominikScholz/walzer",
-    "stars": 628,
+    "stars": 684,
     "language": "TypeScript",
     "topics": [
       "ai",
@@ -163,36 +162,11 @@
     "created_at": "2026-12-07T22:52:50Z"
   },
   {
-    "id": "gh-1488346047",
-    "name": "erkamyaman/sleepytoken",
-    "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
-    "url": "https://github.com/erkamyaman/sleepytoken",
-    "stars": 479,
-    "language": "Rust",
-    "topics": [
-      "ai",
-      "ai-agents",
-      "automation",
-      "claude-code",
-      "cli",
-      "codex",
-      "coding-agents",
-      "gemini-cli",
-      "grok",
-      "llm",
-      "overnight",
-      "productivity",
-      "rust",
-      "tokens"
-    ],
-    "created_at": "2026-12-08T11:07:44Z"
-  },
-  {
     "id": "gh-1485651011",
     "name": "d3xvn/pawn",
     "description": "A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark",
     "url": "https://github.com/d3xvn/pawn",
-    "stars": 346,
+    "stars": 357,
     "language": "Python",
     "topics": [
       "ai",
@@ -208,7 +182,7 @@
     "name": "synvia-corp/Open-Higgsfield",
     "description": "Free, open-source alternative to Higgsfield: AI image, video and audio studio with 240+ models (Seedance, Kling, Veo, FLUX, Wan, MiniMax), AI agent, Ads/Shorts studios, CLI + MCP. Self-host or run on your own GPU. MIT.",
     "url": "https://github.com/synvia-corp/Open-Higgsfield",
-    "stars": 228,
+    "stars": 254,
     "language": "JavaScript",
     "topics": [
       "ai-agent",
@@ -237,7 +211,7 @@
     "name": "Oiltheexemplify/ai-crypto-signals",
     "description": "AI crypto signal bot for Windows. Real time entries, take profit and stop loss for BTC, ETH and top altcoins. Works as a desktop app or Telegram bot.",
     "url": "https://github.com/Oiltheexemplify/ai-crypto-signals",
-    "stars": 176,
+    "stars": 171,
     "language": null,
     "topics": [
       "ai",
@@ -253,11 +227,42 @@
     "created_at": "2026-12-05T05:53:18Z"
   },
   {
+    "id": "gh-1486012502",
+    "name": "Future-Proof-DS/mlops-for-data-scientists",
+    "description": "Free MLOps course for data scientists. A hands-on mini course in 5 parts, from notebook to production: uv, FastAPI, Docker, MLflow, GitHub Actions and Evidently.",
+    "url": "https://github.com/Future-Proof-DS/mlops-for-data-scientists",
+    "stars": 128,
+    "language": "Python",
+    "topics": [
+      "ci-cd",
+      "data-drift",
+      "data-science",
+      "docker",
+      "evidently",
+      "experiment-tracking",
+      "fastapi",
+      "github-actions",
+      "machine-learning",
+      "machine-learning-engineering",
+      "mlflow",
+      "mlops",
+      "mlops-course",
+      "mlops-project",
+      "model-deployment",
+      "model-monitoring",
+      "model-registry",
+      "python",
+      "tutorial",
+      "uv"
+    ],
+    "created_at": "2026-12-06T17:03:52Z"
+  },
+  {
     "id": "gh-1489917210",
     "name": "QuarkLocksmithDetect/AI-Engineering-Lab",
     "description": "AI Engineering Lab collects tutorials and example projects for learning about LLMs, RAG, and real-world AI agents.",
     "url": "https://github.com/QuarkLocksmithDetect/AI-Engineering-Lab",
-    "stars": 117,
+    "stars": 121,
     "language": null,
     "topics": [
       "agentic-ai",
@@ -282,6 +287,37 @@
       "voice-agents"
     ],
     "created_at": "2026-12-09T13:15:21Z"
+  },
+  {
+    "id": "gh-1489917005",
+    "name": "PolygonSwordsmanKink/GPT-Crawler-Site-Knowledge",
+    "description": "GPT Crawler collects website text into knowledge files that can be uploaded to a custom GPT or assistant.",
+    "url": "https://github.com/PolygonSwordsmanKink/GPT-Crawler-Site-Knowledge",
+    "stars": 117,
+    "language": null,
+    "topics": [
+      "ai",
+      "chatgpt",
+      "custom-gpt",
+      "data-extraction",
+      "docker",
+      "documentation",
+      "express",
+      "generative-ai",
+      "gpt-crawler",
+      "json",
+      "knowledge-base",
+      "large-language-models",
+      "llm",
+      "nodejs",
+      "openai",
+      "swagger",
+      "typescript",
+      "web-crawler",
+      "web-scraping",
+      "website-crawling"
+    ],
+    "created_at": "2026-12-09T13:15:11Z"
   },
   {
     "id": "gh-1489917311",
@@ -344,36 +380,5 @@
       "vue"
     ],
     "created_at": "2026-12-09T13:14:37Z"
-  },
-  {
-    "id": "gh-1489916291",
-    "name": "MayorBurst81/TanStack-AI-Toolkit",
-    "description": "TanStack AI helps TypeScript developers build streaming chat, typed tools, agents, and multimodal experiences across AI providers.",
-    "url": "https://github.com/MayorBurst81/TanStack-AI-Toolkit",
-    "stars": 116,
-    "language": null,
-    "topics": [
-      "ai",
-      "ai-agents",
-      "ai-sdk",
-      "anthropic",
-      "chatbot",
-      "function-calling",
-      "gemini",
-      "generative-ai",
-      "llm",
-      "multimodal",
-      "openai",
-      "react",
-      "solidjs",
-      "streaming",
-      "svelte",
-      "tanstack",
-      "tool-calling",
-      "typescript",
-      "typescript-sdk",
-      "vue"
-    ],
-    "created_at": "2026-12-09T13:14:34Z"
   }
 ]
