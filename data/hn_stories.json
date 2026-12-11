@@ -1,182 +1,182 @@
 [
   {
-    "id": "hn-50837118",
-    "title": "GitHub Sponsors took a $1k fee on a $1k donation",
-    "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
-    "points": 2733,
-    "comments": 742,
+    "id": "hn-50852005",
+    "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+    "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+    "points": 1703,
+    "comments": 837,
     "source": "Hacker News",
-    "published_date": "2026-12-10T12:11:35Z"
+    "published_date": "2026-12-11T12:28:05Z"
   },
   {
-    "id": "hn-50837516",
-    "title": "Qwen-SVG",
-    "url": "https://github.com/QwenLM/Qwen-SVG",
-    "points": 563,
-    "comments": 81,
+    "id": "hn-50848787",
+    "title": "Is your son an open source AI hacker?",
+    "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+    "points": 1069,
+    "comments": 186,
     "source": "Hacker News",
-    "published_date": "2026-12-10T12:50:21Z"
+    "published_date": "2026-12-11T05:00:21Z"
   },
   {
-    "id": "hn-50833479",
-    "title": "A bill to provide for federal oversight of frontier AI [pdf]",
-    "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-    "points": 420,
-    "comments": 324,
+    "id": "hn-50847856",
+    "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+    "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+    "points": 912,
+    "comments": 473,
     "source": "Hacker News",
-    "published_date": "2026-12-10T04:24:35Z"
+    "published_date": "2026-12-11T02:39:54Z"
   },
   {
-    "id": "hn-50841026",
-    "title": "Gemini Transcribe 1",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-    "points": 303,
-    "comments": 183,
+    "id": "hn-50857431",
+    "title": "GPT-6.3 Astra",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "points": 842,
+    "comments": 478,
     "source": "Hacker News",
-    "published_date": "2026-12-10T17:17:34Z"
+    "published_date": "2026-12-11T18:57:48Z"
   },
   {
-    "id": "hn-50831338",
-    "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
-    "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
-    "points": 215,
-    "comments": 98,
+    "id": "hn-50850418",
+    "title": "OpenFace \u2013 A permanent archive for open-source AI models",
+    "url": "https://openface.co/",
+    "points": 812,
+    "comments": 163,
     "source": "Hacker News",
-    "published_date": "2026-12-10T00:10:33Z"
+    "published_date": "2026-12-11T08:57:01Z"
   },
   {
-    "id": "hn-50835309",
-    "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
-    "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
-    "points": 184,
-    "comments": 80,
+    "id": "hn-50847550",
+    "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+    "url": "https://twitter.com/echinaceous/status/2130878499208724658",
+    "points": 510,
+    "comments": 282,
     "source": "Hacker News",
-    "published_date": "2026-12-10T08:34:00Z"
+    "published_date": "2026-12-11T01:58:35Z"
   },
   {
-    "id": "hn-50843712",
-    "title": "GitLab Pushes a Prompt Injection to Every Instance",
-    "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
-    "points": 168,
-    "comments": 84,
+    "id": "hn-50851912",
+    "title": "Whoops We All Relied on Microsoft and Got Burned Again",
+    "url": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/",
+    "points": 389,
+    "comments": 155,
     "source": "Hacker News",
-    "published_date": "2026-12-10T20:13:06Z"
+    "published_date": "2026-12-11T12:16:48Z"
   },
   {
-    "id": "hn-50829443",
-    "title": "Anthropic announces Explore, a Claude artifacts app store",
-    "url": "https://claude.com/resources/articles/explore-artifacts",
-    "points": 157,
-    "comments": 115,
+    "id": "hn-50855390",
+    "title": "Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
+    "url": "https://twitter.com/jcenters/status/2131159012800626885",
+    "points": 275,
+    "comments": 222,
     "source": "Hacker News",
-    "published_date": "2026-12-09T21:50:25Z"
+    "published_date": "2026-12-11T16:36:22Z"
   },
   {
-    "id": "hn-50842509",
-    "title": "Two House bills target open-weight AI with KYC checks and weight-release bans",
-    "url": "https://twitter.com/superalesha/status/2130956967006908910",
-    "points": 146,
-    "comments": 136,
+    "id": "hn-50847451",
+    "title": "Pretraining data can play a large role in misalignment",
+    "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+    "points": 246,
+    "comments": 179,
     "source": "Hacker News",
-    "published_date": "2026-12-10T18:59:11Z"
+    "published_date": "2026-12-11T01:42:06Z"
   },
   {
-    "id": "hn-50834526",
-    "title": "macOS Golden Gate appears to send analytics despite Share Mac Analytics disabled",
-    "url": "https://lapcatsoftware.com/articles/2026/12/3.html",
-    "points": 128,
-    "comments": 17,
+    "id": "hn-50849320",
+    "title": "How to Make Real Pixel Art Games with AI",
+    "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
+    "points": 240,
+    "comments": 161,
     "source": "Hacker News",
-    "published_date": "2026-12-10T06:51:04Z"
+    "published_date": "2026-12-11T06:19:26Z"
   },
   {
-    "id": "hn-50840177",
-    "title": "Does YC still accept non-AI startups since most of the hype is all about AI?",
-    "url": "https://news.ycombinator.com/item?id=50840177",
-    "points": 121,
-    "comments": 120,
+    "id": "hn-50846892",
+    "title": "Artex: AI autonomous penetration testing system",
+    "url": "https://github.com/BaaRai/ARTEX",
+    "points": 192,
+    "comments": 75,
     "source": "Hacker News",
-    "published_date": "2026-12-10T16:14:23Z"
+    "published_date": "2026-12-11T00:31:36Z"
   },
   {
-    "id": "hn-50831582",
-    "title": "Oil Wells Hidden in Plain Sight in L.A",
-    "url": "https://lamag.com/technology/hidden-oil-wells/",
-    "points": 113,
-    "comments": 48,
-    "source": "Hacker News",
-    "published_date": "2026-12-10T00:34:37Z"
-  },
-  {
-    "id": "hn-50841671",
-    "title": "Like Sabine Hossenfelder, I Was Offered Money to Tell You AI Will Kill Us",
-    "url": "https://www.youtube.com/watch?v=claxN4oxDuY",
-    "points": 106,
-    "comments": 70,
-    "source": "Hacker News",
-    "published_date": "2026-12-10T18:03:56Z"
-  },
-  {
-    "id": "hn-50830140",
-    "title": "Google AI Ultra plan in eligible coding agents",
-    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-    "points": 94,
-    "comments": 102,
-    "source": "Hacker News",
-    "published_date": "2026-12-09T22:38:06Z"
-  },
-  {
-    "id": "hn-50831660",
-    "title": "The x86-64 levels do not match the hardware",
-    "url": "https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/",
-    "points": 94,
-    "comments": 65,
-    "source": "Hacker News",
-    "published_date": "2026-12-10T00:43:23Z"
-  },
-  {
-    "id": "hn-50829626",
-    "title": "The Last Boring Slide",
-    "url": "https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah",
-    "points": 87,
-    "comments": 85,
-    "source": "Hacker News",
-    "published_date": "2026-12-09T22:02:28Z"
-  },
-  {
-    "id": "hn-50840859",
-    "title": "What 490k people told Anthropic they want from AI",
-    "url": "https://institute.anthropic.com/your-thoughts-on-ai/",
-    "points": 86,
-    "comments": 131,
-    "source": "Hacker News",
-    "published_date": "2026-12-10T17:04:23Z"
-  },
-  {
-    "id": "hn-50839045",
-    "title": "Google Translate Engineer Resigns in Protest of AI Recursive Self Improvement",
-    "url": "https://whyileftgoogle.ai/",
-    "points": 80,
-    "comments": 131,
-    "source": "Hacker News",
-    "published_date": "2026-12-10T14:57:43Z"
-  },
-  {
-    "id": "hn-50842439",
-    "title": "Claude likes to silently change your contracts",
-    "url": "https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165",
-    "points": 67,
-    "comments": 12,
-    "source": "Hacker News",
-    "published_date": "2026-12-10T18:55:46Z"
-  },
-  {
-    "id": "hn-50840975",
-    "title": "GitHub Issues, Again",
-    "url": "https://news.ycombinator.com/item?id=50840975",
-    "points": 55,
+    "id": "hn-50855968",
+    "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+    "url": "https://arxiv.org/abs/2509.24372",
+    "points": 148,
     "comments": 35,
     "source": "Hacker News",
-    "published_date": "2026-12-10T17:14:05Z"
+    "published_date": "2026-12-11T17:12:56Z"
+  },
+  {
+    "id": "hn-50856699",
+    "title": "Crush v1.0.0",
+    "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
+    "points": 140,
+    "comments": 93,
+    "source": "Hacker News",
+    "published_date": "2026-12-11T18:05:42Z"
+  },
+  {
+    "id": "hn-50850547",
+    "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+    "url": "https://www.anthropic.com/news/risk-report-updates",
+    "points": 119,
+    "comments": 105,
+    "source": "Hacker News",
+    "published_date": "2026-12-11T09:13:04Z"
+  },
+  {
+    "id": "hn-50847154",
+    "title": "A Show HN with 2 points and no comments got 60 cold emails",
+    "url": "https://eskibars.github.io/eskibars/HN-50694644/",
+    "points": 103,
+    "comments": 62,
+    "source": "Hacker News",
+    "published_date": "2026-12-11T01:00:30Z"
+  },
+  {
+    "id": "hn-50854831",
+    "title": "Ask HN: Technical Books for Learning AI?",
+    "url": "https://news.ycombinator.com/item?id=50854831",
+    "points": 76,
+    "comments": 70,
+    "source": "Hacker News",
+    "published_date": "2026-12-11T15:57:15Z"
+  },
+  {
+    "id": "hn-50854266",
+    "title": "Show HN: GitHub Unwrapped \u2013 any GitHub profile as an animated story, no login",
+    "url": "https://github-unwrapped.netlify.app",
+    "points": 49,
+    "comments": 23,
+    "source": "Hacker News",
+    "published_date": "2026-12-11T15:19:34Z"
+  },
+  {
+    "id": "hn-50848000",
+    "title": "Inside Nvidia and Microsoft's fight against open-weight AI rules",
+    "url": "https://www.politico.com/news/2026/12/10/nvidia-microsoft-tech-execs-against-new-ai-rules-01203888",
+    "points": 46,
+    "comments": 5,
+    "source": "Hacker News",
+    "published_date": "2026-12-11T03:02:37Z"
+  },
+  {
+    "id": "hn-50859326",
+    "title": "OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost/Task",
+    "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+    "points": 40,
+    "comments": 9,
+    "source": "Hacker News",
+    "published_date": "2026-12-11T21:12:51Z"
+  },
+  {
+    "id": "hn-50857275",
+    "title": "Americans Are Getting Poorer, Just in Time for Christmas",
+    "url": "https://www.newsweek.com/americans-getting-poorer-just-time-christmas-12816204",
+    "points": 30,
+    "comments": 5,
+    "source": "Hacker News",
+    "published_date": "2026-12-11T18:46:53Z"
   }
 ]
