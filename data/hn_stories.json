@@ -1,182 +1,182 @@
 [
   {
-    "id": "hn-50863065",
-    "title": "Search smuggling: AI rigs its research to prove its point",
-    "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-    "points": 635,
-    "comments": 184,
+    "id": "hn-50873078",
+    "title": "Memory safe C and C++, checked at compile time",
+    "url": "https://safe-c-project.github.io/",
+    "points": 318,
+    "comments": 218,
     "source": "Hacker News",
-    "published_date": "2026-12-12T06:09:21Z"
+    "published_date": "2026-12-13T05:21:47Z"
   },
   {
-    "id": "hn-50860580",
-    "title": "Cosmopolitan v5.0",
-    "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
-    "points": 397,
-    "comments": 104,
+    "id": "hn-50872883",
+    "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+    "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
+    "points": 183,
+    "comments": 23,
     "source": "Hacker News",
-    "published_date": "2026-12-11T23:10:41Z"
+    "published_date": "2026-12-13T04:34:55Z"
   },
   {
-    "id": "hn-50867875",
-    "title": "The abc conjecture [pdf]",
-    "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-    "points": 347,
-    "comments": 343,
-    "source": "Hacker News",
-    "published_date": "2026-12-12T18:11:14Z"
-  },
-  {
-    "id": "hn-50860362",
-    "title": "PostHog got attacked and what we're doing about it",
-    "url": "https://posthog.com/blog/posthog-attack-dec-2026",
+    "id": "hn-50876782",
+    "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+    "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
     "points": 181,
-    "comments": 108,
+    "comments": 31,
     "source": "Hacker News",
-    "published_date": "2026-12-11T22:46:00Z"
+    "published_date": "2026-12-13T14:26:20Z"
   },
   {
-    "id": "hn-50864434",
-    "title": "Show HN: Building a peer to peer \"internet\"",
-    "url": "https://github.com/plainprince/pwb",
-    "points": 179,
-    "comments": 106,
+    "id": "hn-50872936",
+    "title": "RScode: A VSCode Clone in Rust",
+    "url": "https://github.com/rokartur/rscode",
+    "points": 162,
+    "comments": 132,
     "source": "Hacker News",
-    "published_date": "2026-12-12T10:35:10Z"
+    "published_date": "2026-12-13T04:45:00Z"
   },
   {
-    "id": "hn-50867196",
-    "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
-    "url": "https://github.com/McFredward/TableTop-Beamer",
-    "points": 176,
-    "comments": 33,
+    "id": "hn-50879862",
+    "title": "AI is writing the equivalent of the public internet every 15 days",
+    "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+    "points": 127,
+    "comments": 109,
     "source": "Hacker News",
-    "published_date": "2026-12-12T17:02:50Z"
+    "published_date": "2026-12-13T19:06:06Z"
   },
   {
-    "id": "hn-50861666",
-    "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
-    "url": "https://eraofai.org/",
-    "points": 95,
-    "comments": 38,
+    "id": "hn-50869920",
+    "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
+    "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+    "points": 121,
+    "comments": 87,
     "source": "Hacker News",
-    "published_date": "2026-12-12T01:34:36Z"
+    "published_date": "2026-12-12T21:35:37Z"
   },
   {
-    "id": "hn-50865651",
-    "title": "Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch",
-    "url": "https://github.com/Azzurriii/egron",
-    "points": 75,
-    "comments": 25,
+    "id": "hn-50870327",
+    "title": "BMDS \u2013 Bare Metal Do Stuff",
+    "url": "https://github.com/jthwho/bmds",
+    "points": 117,
+    "comments": 26,
     "source": "Hacker News",
-    "published_date": "2026-12-12T14:06:24Z"
+    "published_date": "2026-12-12T22:17:45Z"
   },
   {
-    "id": "hn-50860283",
-    "title": "AI is about to bestow income inequality we've never seen before",
-    "url": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
-    "points": 66,
-    "comments": 39,
+    "id": "hn-50869666",
+    "title": "Claude Ultra Plan now only 10x Pro",
+    "url": "https://claude.com/pricing",
+    "points": 68,
+    "comments": 73,
     "source": "Hacker News",
-    "published_date": "2026-12-11T22:36:40Z"
+    "published_date": "2026-12-12T21:12:15Z"
   },
   {
-    "id": "hn-50859956",
-    "title": "Ask HN: Why doesn't Anthropic ship a software factory?",
-    "url": "https://news.ycombinator.com/item?id=50859956",
-    "points": 48,
-    "comments": 53,
+    "id": "hn-50869724",
+    "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+    "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+    "points": 67,
+    "comments": 8,
     "source": "Hacker News",
-    "published_date": "2026-12-11T22:04:24Z"
+    "published_date": "2026-12-12T21:18:38Z"
   },
   {
-    "id": "hn-50864361",
-    "title": "One-shot fifteen minute game creation as an AI benchmark",
-    "url": "https://news.ycombinator.com/item?id=50864361",
-    "points": 33,
+    "id": "hn-50870425",
+    "title": "Algebraic Independence of Odd Zeta Values [pdf]",
+    "url": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
+    "points": 67,
+    "comments": 23,
+    "source": "Hacker News",
+    "published_date": "2026-12-12T22:26:36Z"
+  },
+  {
+    "id": "hn-50879674",
+    "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+    "url": "https://www.air.security/blog-posts/ai-hulud",
+    "points": 59,
+    "comments": 26,
+    "source": "Hacker News",
+    "published_date": "2026-12-13T18:47:49Z"
+  },
+  {
+    "id": "hn-50869673",
+    "title": "AI has cracked Russia's doomsday radio, the most famous numbers station",
+    "url": "https://100toolkit.com/blog/uvb-76/",
+    "points": 57,
     "comments": 21,
     "source": "Hacker News",
-    "published_date": "2026-12-12T10:19:00Z"
+    "published_date": "2026-12-12T21:12:56Z"
   },
   {
-    "id": "hn-50865101",
-    "title": "Show HN: No Slop UI",
-    "url": "https://no-slop-ui.dev/",
-    "points": 32,
-    "comments": 11,
+    "id": "hn-50876719",
+    "title": "Ask HN: Has anyone written a complex software system with Claude?",
+    "url": "https://news.ycombinator.com/item?id=50876719",
+    "points": 36,
+    "comments": 65,
     "source": "Hacker News",
-    "published_date": "2026-12-12T12:34:40Z"
+    "published_date": "2026-12-13T14:22:07Z"
   },
   {
-    "id": "hn-50868786",
-    "title": "Show HN: Lightweight glTF Exports of Microsoft's Rocketbox Avatars for Three.js",
-    "url": "https://github.com/ch-bas/rocketbox-threejs",
+    "id": "hn-50870210",
+    "title": "The mass delusion of RSI: Betting AI progress on hill climbing to local optima",
+    "url": "https://twitter.com/kjaved_/status/2131425163702874339",
     "points": 30,
-    "comments": 1,
+    "comments": 13,
     "source": "Hacker News",
-    "published_date": "2026-12-12T19:38:48Z"
+    "published_date": "2026-12-12T22:03:58Z"
   },
   {
-    "id": "hn-50863489",
-    "title": "Is AI killing Advent of Code? It's half the size it used to be",
-    "url": "https://blog.peng.ly/advent-of-code-is-shrinking/",
-    "points": 29,
-    "comments": 46,
-    "source": "Hacker News",
-    "published_date": "2026-12-12T07:46:04Z"
-  },
-  {
-    "id": "hn-50867755",
-    "title": "Show HN: Hacker News Power Tools",
-    "url": "https://veeragoni.github.io/hackernews-powertools/",
-    "points": 28,
-    "comments": 5,
-    "source": "Hacker News",
-    "published_date": "2026-12-12T17:58:30Z"
-  },
-  {
-    "id": "hn-50861246",
-    "title": "Hello, I am Dario Amodei's horse",
-    "url": "https://twitter.com/claudeligula/status/2131458547317604808",
+    "id": "hn-50873924",
+    "title": "What AI has taken from my students",
+    "url": "https://stanforddaily.com/2026/12/10/what-ai-has-taken-from-my-students/",
     "points": 23,
-    "comments": 5,
-    "source": "Hacker News",
-    "published_date": "2026-12-12T00:32:25Z"
-  },
-  {
-    "id": "hn-50862399",
-    "title": "Show HN: RDUI \u2013 Reaction Diffusion Sandbox (WebGPU)",
-    "url": "https://rdui.app",
-    "points": 21,
     "comments": 3,
     "source": "Hacker News",
-    "published_date": "2026-12-12T03:38:42Z"
+    "published_date": "2026-12-13T08:22:40Z"
   },
   {
-    "id": "hn-50860085",
-    "title": "OpenAI is looking to IPO in early 2027",
-    "url": "https://www.businessinsider.com/openai-to-aim-for-a-first-half-of-2027-2026-12",
-    "points": 14,
-    "comments": 0,
+    "id": "hn-50872955",
+    "title": "SciFi Book Awards Browser",
+    "url": "https://claude.ai/artifact/LFheRdvYsk5K48BocLPCSb#grid",
+    "points": 22,
+    "comments": 14,
     "source": "Hacker News",
-    "published_date": "2026-12-11T22:14:12Z"
+    "published_date": "2026-12-13T04:48:48Z"
   },
   {
-    "id": "hn-50861626",
-    "title": "Moat: Porting 100 CUDA Projects to ROCm with AI Agents",
-    "url": "https://rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/README.html",
+    "id": "hn-50879332",
+    "title": "Ask HN: AI Engineers, how do you deal with overwhelm?",
+    "url": "https://news.ycombinator.com/item?id=50879332",
+    "points": 20,
+    "comments": 1,
+    "source": "Hacker News",
+    "published_date": "2026-12-13T18:11:13Z"
+  },
+  {
+    "id": "hn-50874373",
+    "title": "Ask HN: How to measure what a token-saving tool saves?",
+    "url": "https://news.ycombinator.com/item?id=50874373",
+    "points": 15,
+    "comments": 1,
+    "source": "Hacker News",
+    "published_date": "2026-12-13T09:36:49Z"
+  },
+  {
+    "id": "hn-50872622",
+    "title": "GPT-6.3 Astra First model to get all of the hardest radiology images right",
+    "url": "https://twitter.com/elietoubiana/status/2131530157823594789",
+    "points": 13,
+    "comments": 2,
+    "source": "Hacker News",
+    "published_date": "2026-12-13T03:42:39Z"
+  },
+  {
+    "id": "hn-50872932",
+    "title": "Human babies are better than AI at learning language",
+    "url": "https://www.rnz.co.nz/life/relationships/family/human-babies-are-better-than-ai-at-learning-language",
     "points": 12,
     "comments": 1,
     "source": "Hacker News",
-    "published_date": "2026-12-12T01:27:55Z"
-  },
-  {
-    "id": "hn-50862998",
-    "title": "Show HN: GPT-6.3 Astra and Gemini made GEB videos and playgrounds",
-    "url": "https://www.signalandnoise.email/projects/geb-astra/",
-    "points": 12,
-    "comments": 9,
-    "source": "Hacker News",
-    "published_date": "2026-12-12T05:52:09Z"
+    "published_date": "2026-12-13T04:44:17Z"
   }
 ]
