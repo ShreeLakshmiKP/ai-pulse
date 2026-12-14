@@ -1,182 +1,182 @@
 [
   {
-    "id": "hn-50873078",
-    "title": "Memory safe C and C++, checked at compile time",
-    "url": "https://safe-c-project.github.io/",
-    "points": 318,
-    "comments": 218,
+    "id": "hn-50888574",
+    "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+    "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
+    "points": 1640,
+    "comments": 258,
     "source": "Hacker News",
-    "published_date": "2026-12-13T05:21:47Z"
+    "published_date": "2026-12-14T11:52:31Z"
   },
   {
-    "id": "hn-50872883",
-    "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
-    "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
+    "id": "hn-50883914",
+    "title": "Young viewers are losing interest in AI-made content",
+    "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+    "points": 566,
+    "comments": 785,
+    "source": "Hacker News",
+    "published_date": "2026-12-14T01:37:28Z"
+  },
+  {
+    "id": "hn-50890747",
+    "title": "Ask HN: How do you deal with AI anxiety?",
+    "url": "https://news.ycombinator.com/item?id=50890747",
+    "points": 491,
+    "comments": 618,
+    "source": "Hacker News",
+    "published_date": "2026-12-14T14:50:12Z"
+  },
+  {
+    "id": "hn-50893169",
+    "title": "Gemini Agent",
+    "url": "https://gemini.google/overview/agent/",
+    "points": 364,
+    "comments": 194,
+    "source": "Hacker News",
+    "published_date": "2026-12-14T17:12:31Z"
+  },
+  {
+    "id": "hn-50893962",
+    "title": "I cut GTA Online loading times by 70% (2021)",
+    "url": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/",
+    "points": 231,
+    "comments": 98,
+    "source": "Hacker News",
+    "published_date": "2026-12-14T18:00:33Z"
+  },
+  {
+    "id": "hn-50890140",
+    "title": "GPUI Kit 1.0",
+    "url": "https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0",
     "points": 183,
-    "comments": 23,
+    "comments": 45,
     "source": "Hacker News",
-    "published_date": "2026-12-13T04:34:55Z"
+    "published_date": "2026-12-14T14:04:36Z"
   },
   {
-    "id": "hn-50876782",
-    "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
-    "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
-    "points": 181,
-    "comments": 31,
-    "source": "Hacker News",
-    "published_date": "2026-12-13T14:26:20Z"
-  },
-  {
-    "id": "hn-50872936",
-    "title": "RScode: A VSCode Clone in Rust",
-    "url": "https://github.com/rokartur/rscode",
-    "points": 162,
-    "comments": 132,
-    "source": "Hacker News",
-    "published_date": "2026-12-13T04:45:00Z"
-  },
-  {
-    "id": "hn-50879862",
-    "title": "AI is writing the equivalent of the public internet every 15 days",
-    "url": "https://www.sid.ai/research/llm-output-vs-human-text",
-    "points": 127,
-    "comments": 109,
-    "source": "Hacker News",
-    "published_date": "2026-12-13T19:06:06Z"
-  },
-  {
-    "id": "hn-50869920",
-    "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
-    "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
-    "points": 121,
-    "comments": 87,
-    "source": "Hacker News",
-    "published_date": "2026-12-12T21:35:37Z"
-  },
-  {
-    "id": "hn-50870327",
-    "title": "BMDS \u2013 Bare Metal Do Stuff",
-    "url": "https://github.com/jthwho/bmds",
-    "points": 117,
-    "comments": 26,
-    "source": "Hacker News",
-    "published_date": "2026-12-12T22:17:45Z"
-  },
-  {
-    "id": "hn-50869666",
-    "title": "Claude Ultra Plan now only 10x Pro",
-    "url": "https://claude.com/pricing",
-    "points": 68,
-    "comments": 73,
-    "source": "Hacker News",
-    "published_date": "2026-12-12T21:12:15Z"
-  },
-  {
-    "id": "hn-50869724",
-    "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
-    "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
-    "points": 67,
-    "comments": 8,
-    "source": "Hacker News",
-    "published_date": "2026-12-12T21:18:38Z"
-  },
-  {
-    "id": "hn-50870425",
-    "title": "Algebraic Independence of Odd Zeta Values [pdf]",
-    "url": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
-    "points": 67,
-    "comments": 23,
-    "source": "Hacker News",
-    "published_date": "2026-12-12T22:26:36Z"
-  },
-  {
-    "id": "hn-50879674",
-    "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
-    "url": "https://www.air.security/blog-posts/ai-hulud",
-    "points": 59,
-    "comments": 26,
-    "source": "Hacker News",
-    "published_date": "2026-12-13T18:47:49Z"
-  },
-  {
-    "id": "hn-50869673",
-    "title": "AI has cracked Russia's doomsday radio, the most famous numbers station",
-    "url": "https://100toolkit.com/blog/uvb-76/",
-    "points": 57,
-    "comments": 21,
-    "source": "Hacker News",
-    "published_date": "2026-12-12T21:12:56Z"
-  },
-  {
-    "id": "hn-50876719",
-    "title": "Ask HN: Has anyone written a complex software system with Claude?",
-    "url": "https://news.ycombinator.com/item?id=50876719",
-    "points": 36,
-    "comments": 65,
-    "source": "Hacker News",
-    "published_date": "2026-12-13T14:22:07Z"
-  },
-  {
-    "id": "hn-50870210",
-    "title": "The mass delusion of RSI: Betting AI progress on hill climbing to local optima",
-    "url": "https://twitter.com/kjaved_/status/2131425163702874339",
-    "points": 30,
-    "comments": 13,
-    "source": "Hacker News",
-    "published_date": "2026-12-12T22:03:58Z"
-  },
-  {
-    "id": "hn-50873924",
-    "title": "What AI has taken from my students",
-    "url": "https://stanforddaily.com/2026/12/10/what-ai-has-taken-from-my-students/",
-    "points": 23,
-    "comments": 3,
-    "source": "Hacker News",
-    "published_date": "2026-12-13T08:22:40Z"
-  },
-  {
-    "id": "hn-50872955",
-    "title": "SciFi Book Awards Browser",
-    "url": "https://claude.ai/artifact/LFheRdvYsk5K48BocLPCSb#grid",
-    "points": 22,
+    "id": "hn-50893397",
+    "title": "Show HN: Grad \u2013 open-source post-training stack for developers",
+    "url": "https://github.com/gradiated/grad",
+    "points": 142,
     "comments": 14,
     "source": "Hacker News",
-    "published_date": "2026-12-13T04:48:48Z"
+    "published_date": "2026-12-14T17:25:06Z"
   },
   {
-    "id": "hn-50879332",
-    "title": "Ask HN: AI Engineers, how do you deal with overwhelm?",
-    "url": "https://news.ycombinator.com/item?id=50879332",
-    "points": 20,
+    "id": "hn-50895210",
+    "title": "I got hacked and now treat local security with more care",
+    "url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
+    "points": 130,
+    "comments": 47,
+    "source": "Hacker News",
+    "published_date": "2026-12-14T19:14:50Z"
+  },
+  {
+    "id": "hn-50886353",
+    "title": "How AI is impacting Math 55 at Harvard",
+    "url": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa",
+    "points": 71,
+    "comments": 71,
+    "source": "Hacker News",
+    "published_date": "2026-12-14T06:52:28Z"
+  },
+  {
+    "id": "hn-50888828",
+    "title": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
+    "url": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/",
+    "points": 68,
+    "comments": 46,
+    "source": "Hacker News",
+    "published_date": "2026-12-14T12:20:10Z"
+  },
+  {
+    "id": "hn-50891739",
+    "title": "Launch HN: AgentJam (YC W25) \u2013 Allow your agent to speak to any agent on the web",
+    "url": "https://agentjam.com",
+    "points": 55,
+    "comments": 34,
+    "source": "Hacker News",
+    "published_date": "2026-12-14T15:50:47Z"
+  },
+  {
+    "id": "hn-50888820",
+    "title": "Show HN: Clackety \u2013 Mechanical keyboard sounds for the web",
+    "url": "https://clackety.hunvreus.workers.dev/",
+    "points": 47,
+    "comments": 23,
+    "source": "Hacker News",
+    "published_date": "2026-12-14T12:19:32Z"
+  },
+  {
+    "id": "hn-50888512",
+    "title": "Ugh, Fine, Let's Talk About AI",
+    "url": "https://buttondown.com/edyong209/archive/the-eds-up-ugh-fine-let-s-talk-about-ai/",
+    "points": 46,
+    "comments": 18,
+    "source": "Hacker News",
+    "published_date": "2026-12-14T11:40:43Z"
+  },
+  {
+    "id": "hn-50894420",
+    "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+    "url": "https://twitter.com/paulg/status/2132515722815316160",
+    "points": 40,
+    "comments": 66,
+    "source": "Hacker News",
+    "published_date": "2026-12-14T18:25:33Z"
+  },
+  {
+    "id": "hn-50890206",
+    "title": "Show HN: TabRetake \u2013 Re-record app demos from JSON using Playwright and FFmpeg",
+    "url": "https://github.com/gnawbit/tabretake",
+    "points": 40,
     "comments": 1,
     "source": "Hacker News",
-    "published_date": "2026-12-13T18:11:13Z"
+    "published_date": "2026-12-14T14:10:09Z"
   },
   {
-    "id": "hn-50874373",
-    "title": "Ask HN: How to measure what a token-saving tool saves?",
-    "url": "https://news.ycombinator.com/item?id=50874373",
-    "points": 15,
+    "id": "hn-50889685",
+    "title": "AI Wealth Is Transforming Philanthropy",
+    "url": "https://www.newyorker.com/news/annals-of-money/ai-wealth-is-already-transforming-philanthropy",
+    "points": 36,
+    "comments": 76,
+    "source": "Hacker News",
+    "published_date": "2026-12-14T13:32:39Z"
+  },
+  {
+    "id": "hn-50888819",
+    "title": "AI Is Not Intelligent",
+    "url": "https://firstthings.com/ai-is-not-intelligent/",
+    "points": 31,
+    "comments": 70,
+    "source": "Hacker News",
+    "published_date": "2026-12-14T12:19:32Z"
+  },
+  {
+    "id": "hn-50891403",
+    "title": "Anthropic boss says 'we don't know how' AI models work",
+    "url": "https://www.bbc.com/news/articles/cr0qjxl5dkwdo",
+    "points": 31,
+    "comments": 16,
+    "source": "Hacker News",
+    "published_date": "2026-12-14T15:29:52Z"
+  },
+  {
+    "id": "hn-50890109",
+    "title": "OXIL: Cold-resuming 1M-token LLM context in 24s on a 64GB M1 Max",
+    "url": "https://github.com/zach0028/oxil/blob/main/docs/ARCHITECTURE.md",
+    "points": 27,
     "comments": 1,
     "source": "Hacker News",
-    "published_date": "2026-12-13T09:36:49Z"
+    "published_date": "2026-12-14T14:02:47Z"
   },
   {
-    "id": "hn-50872622",
-    "title": "GPT-6.3 Astra First model to get all of the hardest radiology images right",
-    "url": "https://twitter.com/elietoubiana/status/2131530157823594789",
-    "points": 13,
+    "id": "hn-50889337",
+    "title": "Show HN: An open-source linter for SKILL.md where every rule quotes the docs",
+    "url": "https://github.com/skillland-io/skill-validator",
+    "points": 25,
     "comments": 2,
     "source": "Hacker News",
-    "published_date": "2026-12-13T03:42:39Z"
-  },
-  {
-    "id": "hn-50872932",
-    "title": "Human babies are better than AI at learning language",
-    "url": "https://www.rnz.co.nz/life/relationships/family/human-babies-are-better-than-ai-at-learning-language",
-    "points": 12,
-    "comments": 1,
-    "source": "Hacker News",
-    "published_date": "2026-12-13T04:44:17Z"
+    "published_date": "2026-12-14T13:06:50Z"
   }
 ]
