@@ -1,182 +1,182 @@
 [
   {
-    "id": "hn-50906571",
-    "title": "Researcher releases iOS zero-day after no response from Apple",
-    "url": "https://github.com/lostfnm/hotd0g",
-    "points": 1786,
-    "comments": 915,
-    "source": "Hacker News",
-    "published_date": "2026-12-15T16:03:32Z"
-  },
-  {
-    "id": "hn-50909348",
-    "title": "OpenPilot 1.0",
-    "url": "https://blog.comma.ai/openpilot1.0/",
-    "points": 585,
-    "comments": 226,
-    "source": "Hacker News",
-    "published_date": "2026-12-15T19:14:36Z"
-  },
-  {
-    "id": "hn-50906074",
-    "title": "Ask HN: How do I stop getting dumber",
-    "url": "https://news.ycombinator.com/item?id=50906074",
-    "points": 570,
-    "comments": 422,
-    "source": "Hacker News",
-    "published_date": "2026-12-15T15:26:14Z"
-  },
-  {
-    "id": "hn-50905666",
-    "title": "Go Contributions in the LLM Era",
-    "url": "https://go.dev/blog/llm-era",
-    "points": 326,
-    "comments": 112,
-    "source": "Hacker News",
-    "published_date": "2026-12-15T14:53:47Z"
-  },
-  {
-    "id": "hn-50906148",
-    "title": "ZRuby: A Ruby Implementation in Zig",
-    "url": "https://github.com/tenderlove/zruby",
-    "points": 202,
-    "comments": 37,
-    "source": "Hacker News",
-    "published_date": "2026-12-15T15:31:05Z"
-  },
-  {
-    "id": "hn-50910683",
-    "title": "Ask HN: Is Hacker News getting slower?",
-    "url": "https://news.ycombinator.com/item?id=50910683",
-    "points": 180,
-    "comments": 103,
-    "source": "Hacker News",
-    "published_date": "2026-12-15T21:02:43Z"
-  },
-  {
     "id": "hn-50911482",
     "title": "Gemini Decision 2",
     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-    "points": 174,
-    "comments": 61,
+    "points": 548,
+    "comments": 161,
     "source": "Hacker News",
     "published_date": "2026-12-15T22:07:20Z"
   },
   {
-    "id": "hn-50902382",
-    "title": "Beal's Conjecture Solved [pdf]",
-    "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
-    "points": 162,
-    "comments": 178,
+    "id": "hn-50917761",
+    "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+    "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+    "points": 540,
+    "comments": 324,
     "source": "Hacker News",
-    "published_date": "2026-12-15T08:37:12Z"
+    "published_date": "2026-12-16T11:02:32Z"
   },
   {
-    "id": "hn-50906936",
-    "title": "ChatGPT: Chat, Work and Codex now share usage limits",
-    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-    "points": 144,
-    "comments": 99,
+    "id": "hn-50914441",
+    "title": "AI attack tools are making margin calls on tech debt",
+    "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+    "points": 394,
+    "comments": 243,
     "source": "Hacker News",
-    "published_date": "2026-12-15T16:30:49Z"
-  },
-  {
-    "id": "hn-50905886",
-    "title": "Show HN: Dedalus Machines \u2013 Putting the E back in EC2",
-    "url": "https://news.ycombinator.com/item?id=50905886",
-    "points": 91,
-    "comments": 48,
-    "source": "Hacker News",
-    "published_date": "2026-12-15T15:10:39Z"
-  },
-  {
-    "id": "hn-50903761",
-    "title": "The rich world's sexual recession is getting worse",
-    "url": "https://www.economist.com/international/2026/11/25/the-rich-worlds-sexual-recession-is-getting-worse",
-    "points": 86,
-    "comments": 208,
-    "source": "Hacker News",
-    "published_date": "2026-12-15T12:03:46Z"
-  },
-  {
-    "id": "hn-50906026",
-    "title": "Show HN: AMDA \u2013 Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)",
-    "url": "https://github.com/cleett/amda",
-    "points": 84,
-    "comments": 19,
-    "source": "Hacker News",
-    "published_date": "2026-12-15T15:21:50Z"
+    "published_date": "2026-12-16T03:26:39Z"
   },
   {
     "id": "hn-50911359",
     "title": "AI was cheap until we couldn't work without it",
     "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
-    "points": 60,
-    "comments": 115,
+    "points": 351,
+    "comments": 398,
     "source": "Hacker News",
     "published_date": "2026-12-15T21:57:34Z"
   },
   {
-    "id": "hn-50906326",
-    "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
-    "url": "https://arxiv.org/abs/2612.19018",
-    "points": 53,
-    "comments": 3,
+    "id": "hn-50910683",
+    "title": "Ask HN: Is Hacker News getting slower?",
+    "url": "https://news.ycombinator.com/item?id=50910683",
+    "points": 278,
+    "comments": 135,
     "source": "Hacker News",
-    "published_date": "2026-12-15T15:44:26Z"
+    "published_date": "2026-12-15T21:02:43Z"
+  },
+  {
+    "id": "hn-50914594",
+    "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
+    "url": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
+    "points": 205,
+    "comments": 73,
+    "source": "Hacker News",
+    "published_date": "2026-12-16T03:48:24Z"
+  },
+  {
+    "id": "hn-50913660",
+    "title": "Way faster lossless compression with LLMs",
+    "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+    "points": 182,
+    "comments": 95,
+    "source": "Hacker News",
+    "published_date": "2026-12-16T01:42:12Z"
+  },
+  {
+    "id": "hn-50907779",
+    "title": "Fibmalloc, the new fastest general-purpose memory allocator",
+    "url": "https://github.com/rfgplk/fibmalloc",
+    "points": 181,
+    "comments": 52,
+    "source": "Hacker News",
+    "published_date": "2026-12-15T17:26:23Z"
+  },
+  {
+    "id": "hn-50906936",
+    "title": "ChatGPT: Chat, Work and Codex now share usage limits",
+    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "points": 155,
+    "comments": 108,
+    "source": "Hacker News",
+    "published_date": "2026-12-15T16:30:49Z"
+  },
+  {
+    "id": "hn-50914988",
+    "title": "Show HN: Undertone \u2013 Offline encrypted messaging using near-ultrasonic sound",
+    "url": "https://sparkyniner.github.io/undertone/",
+    "points": 105,
+    "comments": 24,
+    "source": "Hacker News",
+    "published_date": "2026-12-16T04:43:43Z"
+  },
+  {
+    "id": "hn-50914832",
+    "title": "Ask HN: Is the mood tense?",
+    "url": "https://news.ycombinator.com/item?id=50914832",
+    "points": 87,
+    "comments": 93,
+    "source": "Hacker News",
+    "published_date": "2026-12-16T04:20:38Z"
+  },
+  {
+    "id": "hn-50913292",
+    "title": "Can AI models think creatively? Scientists fed them fake universes to find out",
+    "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
+    "points": 84,
+    "comments": 110,
+    "source": "Hacker News",
+    "published_date": "2026-12-16T01:02:34Z"
+  },
+  {
+    "id": "hn-50920909",
+    "title": "Opensky \u2013 The best open-source alternative to OpenAI Skydive",
+    "url": "https://github.com/saadkamal/opensky",
+    "points": 81,
+    "comments": 27,
+    "source": "Hacker News",
+    "published_date": "2026-12-16T15:19:06Z"
+  },
+  {
+    "id": "hn-50919111",
+    "title": "Show HN: I made a Gmail extension that finds out the person behind an email",
+    "url": "https://chromewebstore.google.com/detail/mailaccess-who-sent-this/jpjfljhokpccffgajgnmlakkcgmllcmd",
+    "points": 80,
+    "comments": 2,
+    "source": "Hacker News",
+    "published_date": "2026-12-16T13:10:15Z"
+  },
+  {
+    "id": "hn-50921547",
+    "title": "Gemini Titanium",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "points": 79,
+    "comments": 20,
+    "source": "Hacker News",
+    "published_date": "2026-12-16T16:03:28Z"
+  },
+  {
+    "id": "hn-50921426",
+    "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+    "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+    "points": 69,
+    "comments": 7,
+    "source": "Hacker News",
+    "published_date": "2026-12-16T15:54:59Z"
   },
   {
     "id": "hn-50907830",
     "title": "Disrupting Claude's use in a deceptive recruitment operation for Russia's war",
     "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
-    "points": 42,
-    "comments": 8,
+    "points": 46,
+    "comments": 9,
     "source": "Hacker News",
     "published_date": "2026-12-15T17:29:55Z"
   },
   {
-    "id": "hn-50903238",
-    "title": "Ask HN: How to interview a new Software Developer candidate in the AI age?",
-    "url": "https://news.ycombinator.com/item?id=50903238",
-    "points": 37,
-    "comments": 31,
+    "id": "hn-50914919",
+    "title": "Show HN: LocalGPT \u2013 a ChatGPT-style iOS/Android app for your own LLM server",
+    "url": "https://github.com/yazinsai/localgpt",
+    "points": 33,
+    "comments": 12,
     "source": "Hacker News",
-    "published_date": "2026-12-15T10:40:41Z"
-  },
-  {
-    "id": "hn-50900415",
-    "title": "Make your own phone widgets with Claude",
-    "url": "https://claude.com/resources/articles/make-widgets",
-    "points": 28,
-    "comments": 10,
-    "source": "Hacker News",
-    "published_date": "2026-12-15T03:05:37Z"
-  },
-  {
-    "id": "hn-50905062",
-    "title": "Show HN: DeskDive \u2013 16 MB Rust open-source alternative to OpenAI Skydive",
-    "url": "https://github.com/lymvista/DeskDive",
-    "points": 23,
-    "comments": 5,
-    "source": "Hacker News",
-    "published_date": "2026-12-15T14:07:37Z"
+    "published_date": "2026-12-16T04:35:52Z"
   },
   {
     "id": "hn-50906959",
     "title": "Meta promoted AI with dead 13-year-old-boy's photo six days after apology",
     "url": "https://www.dailymail.com/news/article-16370259/Meta-promoted-AI-dead-boys-photo.html",
-    "points": 21,
+    "points": 24,
     "comments": 9,
     "source": "Hacker News",
     "published_date": "2026-12-15T16:32:14Z"
   },
   {
-    "id": "hn-50901564",
-    "title": "Go Contributions in the LLM Era",
-    "url": "https://go.dev/blog/llm-era",
-    "points": 18,
-    "comments": 1,
+    "id": "hn-50910824",
+    "title": "GPT 6.3 Astra can reconstruct shredded documents",
+    "url": "https://twitter.com/thijs/status/2132926162313920640",
+    "points": 24,
+    "comments": 2,
     "source": "Hacker News",
-    "published_date": "2026-12-15T06:18:45Z"
+    "published_date": "2026-12-15T21:15:27Z"
   }
 ]
