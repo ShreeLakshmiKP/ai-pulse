@@ -3870,6 +3870,49 @@
     "image": null
   },
   {
+    "id": "rss-a607d9f6",
+    "title": "Google launches Titanium, its first dedicated frontier cyber model",
+    "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+    "bullets": [],
+    "why_it_matters": "",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+    "tags": [],
+    "category": "Research",
+    "published_date": "Wed, 16 Dec 2026 22:01:11 +0000",
+    "image": null
+  },
+  {
+    "id": "rss-8af16e2b",
+    "title": "State AGs say they don\u2019t need new laws to rein in frontier AI",
+    "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+    "bullets": [],
+    "why_it_matters": "",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+    "tags": [
+      "safety"
+    ],
+    "category": "AI Policy",
+    "published_date": "Wed, 16 Dec 2026 20:48:54 +0000",
+    "image": null
+  },
+  {
+    "id": "rss-078ad3d7",
+    "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+    "summary": "",
+    "bullets": [],
+    "why_it_matters": "",
+    "source": "DeepMind Blog",
+    "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+    "tags": [
+      "Gemini"
+    ],
+    "category": "AI Models",
+    "published_date": "Wed, 16 Dec 2026 20:03:38 +0000",
+    "image": null
+  },
+  {
     "id": "rss-2b3a80b6",
     "title": "Advancing frontier cyber defense with Gemini Titanium",
     "summary": "",
@@ -4054,6 +4097,19 @@
     "why_it_matters": "",
     "source": "Hugging Face Blog",
     "url": "https://huggingface.co/blog/tokenizers-v1-release",
+    "tags": [],
+    "category": "AI Tools",
+    "published_date": "Wed, 16 Dec 2026 00:00:00 GMT",
+    "image": null
+  },
+  {
+    "id": "rss-991797d0",
+    "title": "How Brex is testing Daybreak to speed up security reviews",
+    "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+    "bullets": [],
+    "why_it_matters": "",
+    "source": "OpenAI Blog",
+    "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
     "tags": [],
     "category": "AI Tools",
     "published_date": "Wed, 16 Dec 2026 00:00:00 GMT",
@@ -4286,66 +4342,6 @@
     "tags": [],
     "category": "AI Startups",
     "published_date": "Wed, 15 Apr 2026 18:51:54 +0000",
-    "image": null
-  },
-  {
-    "id": "rss-989e1532",
-    "title": "AI learning app Gizmo levels up with 13M users and a $22M investment",
-    "summary": "Gizmo, an AI-powered learning platform, has attracted more than 13 million users and just secured $22 million in Series A funding.",
-    "bullets": [],
-    "why_it_matters": "",
-    "source": "TechCrunch AI",
-    "url": "https://techcrunch.com/2026/04/15/ai-learning-app-gizmo-levels-up-with-13m-users-and-a-22m-investment/",
-    "tags": [
-      "funding"
-    ],
-    "category": "AI Startups",
-    "published_date": "Wed, 15 Apr 2026 18:38:10 +0000",
-    "image": null
-  },
-  {
-    "id": "rss-bcc8348e",
-    "title": "Can AI judge journalism? A Thiel-backed startup says yes, even if it risks chilling whistleblowers",
-    "summary": "Objection, a Thiel-backed startup, aims to use AI to judge journalism, letting users pay to challenge stories. Critics warn it could chill whistleblowers and reshape how media accountability works.",
-    "bullets": [],
-    "why_it_matters": "",
-    "source": "TechCrunch AI",
-    "url": "https://techcrunch.com/2026/04/15/can-ai-judge-journalism-a-thiel-backed-startup-says-yes-even-if-it-risks-chilling-whistleblowers/",
-    "tags": [
-      "startups"
-    ],
-    "category": "AI Startups",
-    "published_date": "Wed, 15 Apr 2026 18:33:20 +0000",
-    "image": null
-  },
-  {
-    "id": "rss-1bce4c3e",
-    "title": "Gemini 3.1 Flash TTS: the next generation of expressive AI speech",
-    "summary": "Our newest audio model introduces granular audio tags that give you precise control to direct AI speech for expressive audio generation.",
-    "bullets": [],
-    "why_it_matters": "",
-    "source": "DeepMind Blog",
-    "url": "https://deepmind.google/blog/gemini-3-1-flash-tts-the-next-generation-of-expressive-ai-speech/",
-    "tags": [
-      "Gemini"
-    ],
-    "category": "AI Models",
-    "published_date": "Wed, 15 Apr 2026 16:03:19 +0000",
-    "image": null
-  },
-  {
-    "id": "rss-08d7a646",
-    "title": "Gemini 3.1 Flash TTS: the next generation of expressive AI speech",
-    "summary": "Gemini logo next to the text \"3.1 Flash TTS\", all over colored dots",
-    "bullets": [],
-    "why_it_matters": "",
-    "source": "Google AI Blog",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-1-flash-tts/",
-    "tags": [
-      "Gemini"
-    ],
-    "category": "AI Models",
-    "published_date": "Wed, 15 Apr 2026 15:00:00 +0000",
     "image": null
   }
 ]
