@@ -1,182 +1,182 @@
 [
   {
-    "id": "hn-50927814",
-    "title": "I don't want your goddamn Claude output",
-    "url": "https://news.ycombinator.com/item?id=50927814",
-    "points": 1604,
-    "comments": 726,
+    "id": "hn-50940325",
+    "title": "Mistral 5 Nano and Flash",
+    "url": "https://mistral.ai/news/mistral-5/",
+    "points": 1428,
+    "comments": 352,
     "source": "Hacker News",
-    "published_date": "2026-12-16T23:28:40Z"
+    "published_date": "2026-12-17T18:33:57Z"
   },
   {
-    "id": "hn-50921547",
-    "title": "Gemini Titanium",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-    "points": 712,
-    "comments": 327,
+    "id": "hn-50936753",
+    "title": "Goodbye Electron: Native desktop and web on Rune",
+    "url": "https://opencode.ai/changelog/v2.6.0",
+    "points": 951,
+    "comments": 553,
     "source": "Hacker News",
-    "published_date": "2026-12-16T16:03:28Z"
+    "published_date": "2026-12-17T15:01:06Z"
   },
   {
-    "id": "hn-50921426",
-    "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-    "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-    "points": 600,
-    "comments": 235,
+    "id": "hn-50936177",
+    "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+    "url": "https://news.ycombinator.com/item?id=50936177",
+    "points": 720,
+    "comments": 291,
     "source": "Hacker News",
-    "published_date": "2026-12-16T15:54:59Z"
+    "published_date": "2026-12-17T14:24:41Z"
   },
   {
-    "id": "hn-50920909",
-    "title": "Opensky \u2013 Open-source alternative to OpenAI Skydive",
-    "url": "https://github.com/saadkamal/opensky",
-    "points": 534,
-    "comments": 139,
+    "id": "hn-50938868",
+    "title": "Claude Conjectures",
+    "url": "https://www.anthropic.com/conjectures",
+    "points": 609,
+    "comments": 357,
     "source": "Hacker News",
-    "published_date": "2026-12-16T15:19:06Z"
+    "published_date": "2026-12-17T17:05:34Z"
   },
   {
-    "id": "hn-50921804",
-    "title": "AI undermines decades of research on effective problem solving",
-    "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-    "points": 530,
-    "comments": 219,
+    "id": "hn-50938539",
+    "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+    "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+    "points": 440,
+    "comments": 191,
     "source": "Hacker News",
-    "published_date": "2026-12-16T16:23:17Z"
+    "published_date": "2026-12-17T16:45:43Z"
   },
   {
-    "id": "hn-50921788",
-    "title": "Allstate has been attacked almost continuously by AI tools",
-    "url": "https://www.allstate.com/serviceupdate",
-    "points": 509,
-    "comments": 379,
+    "id": "hn-50947421",
+    "title": "NoModem \u2013 LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+    "url": "https://github.com/jonathanmuller/NoModem",
+    "points": 305,
+    "comments": 82,
     "source": "Hacker News",
-    "published_date": "2026-12-16T16:22:03Z"
+    "published_date": "2026-12-18T05:40:48Z"
   },
   {
-    "id": "hn-50927560",
-    "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-    "url": "https://wisdomtable.ai/",
-    "points": 337,
-    "comments": 86,
+    "id": "hn-50935626",
+    "title": "If AI takes all the jobs, what will people do all day?",
+    "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
+    "points": 145,
+    "comments": 380,
     "source": "Hacker News",
-    "published_date": "2026-12-16T23:02:25Z"
+    "published_date": "2026-12-17T13:40:46Z"
   },
   {
-    "id": "hn-50925298",
-    "title": "Gemini Live 1 and Gemini Live Duplex 1",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-    "points": 325,
-    "comments": 121,
+    "id": "hn-50943084",
+    "title": "AI companies said the quiet part out loud",
+    "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
+    "points": 135,
+    "comments": 191,
     "source": "Hacker News",
-    "published_date": "2026-12-16T20:07:25Z"
+    "published_date": "2026-12-17T21:33:07Z"
   },
   {
-    "id": "hn-50922254",
-    "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
-    "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
-    "points": 228,
-    "comments": 92,
+    "id": "hn-50936068",
+    "title": "PHP 8.6.1, 8.5.14, 8.4.29, 8.3.38, 8.2.37 (Release notes and GitHub Issues)",
+    "url": "https://news.ycombinator.com/item?id=50936068",
+    "points": 126,
+    "comments": 39,
     "source": "Hacker News",
-    "published_date": "2026-12-16T16:53:55Z"
+    "published_date": "2026-12-17T14:18:13Z"
   },
   {
-    "id": "hn-50921838",
-    "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
-    "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
-    "points": 214,
-    "comments": 212,
+    "id": "hn-50948647",
+    "title": "Lies, Damned Lies, and AI Benchmarks",
+    "url": "https://hamel.dev/blog/posts/benchmarks/",
+    "points": 89,
+    "comments": 31,
     "source": "Hacker News",
-    "published_date": "2026-12-16T16:24:50Z"
+    "published_date": "2026-12-18T08:44:07Z"
   },
   {
-    "id": "hn-50924467",
-    "title": "Further theorems beyond the 41 dropped by Alp\u00f6ge\u2013Anon\u2013Claude",
-    "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
-    "points": 170,
-    "comments": 119,
+    "id": "hn-50936289",
+    "title": "Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM",
+    "url": "https://openii.gs/",
+    "points": 58,
+    "comments": 19,
     "source": "Hacker News",
-    "published_date": "2026-12-16T19:15:05Z"
+    "published_date": "2026-12-17T14:31:16Z"
   },
   {
-    "id": "hn-50933107",
-    "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
-    "url": "https://news.ycombinator.com/item?id=50933107",
-    "points": 167,
-    "comments": 77,
-    "source": "Hacker News",
-    "published_date": "2026-12-17T09:18:12Z"
-  },
-  {
-    "id": "hn-50922488",
-    "title": "Ask HN: Why is there such glee for AI subsuming humanity?",
-    "url": "https://news.ycombinator.com/item?id=50922488",
-    "points": 154,
-    "comments": 248,
-    "source": "Hacker News",
-    "published_date": "2026-12-16T17:10:35Z"
-  },
-  {
-    "id": "hn-50922999",
-    "title": "Ladybird 2026.51.0 (alpha) released with browser extension support",
-    "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.51.0",
-    "points": 127,
-    "comments": 14,
-    "source": "Hacker News",
-    "published_date": "2026-12-16T17:44:53Z"
-  },
-  {
-    "id": "hn-50919111",
-    "title": "Show HN: I made a Gmail extension that finds out the person behind an email",
-    "url": "https://chromewebstore.google.com/detail/mailaccess-who-sent-this/jpjfljhokpccffgajgnmlakkcgmllcmd",
-    "points": 105,
-    "comments": 6,
-    "source": "Hacker News",
-    "published_date": "2026-12-16T13:10:15Z"
-  },
-  {
-    "id": "hn-50933620",
-    "title": "Ask HN: Anyone nervous we'll see an explosion in cyber attacks over Christmas?",
-    "url": "https://news.ycombinator.com/item?id=50933620",
-    "points": 64,
-    "comments": 76,
-    "source": "Hacker News",
-    "published_date": "2026-12-17T10:19:50Z"
-  },
-  {
-    "id": "hn-50925606",
-    "title": "You have to be disagreeable to use AI well",
-    "url": "https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/",
-    "points": 48,
-    "comments": 13,
-    "source": "Hacker News",
-    "published_date": "2026-12-16T20:28:57Z"
-  },
-  {
-    "id": "hn-50929977",
-    "title": "Safe AI bill would make frontier open weight models infeasible [pdf]",
-    "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-    "points": 39,
-    "comments": 14,
-    "source": "Hacker News",
-    "published_date": "2026-12-17T02:59:38Z"
-  },
-  {
-    "id": "hn-50925475",
-    "title": "Evaluating AI agents on open-ended computer architecture design",
-    "url": "https://arxiv.org/abs/2612.21142",
-    "points": 23,
-    "comments": 2,
-    "source": "Hacker News",
-    "published_date": "2026-12-16T20:19:19Z"
-  },
-  {
-    "id": "hn-50919835",
-    "title": "What job is there even for me?",
-    "url": "https://news.ycombinator.com/item?id=50919835",
-    "points": 20,
+    "id": "hn-50941287",
+    "title": "Show HN: Whiteboard (YC W26) \u2013 code review for the 10k-line PR",
+    "url": "https://whiteboard.build/",
+    "points": 53,
     "comments": 20,
     "source": "Hacker News",
-    "published_date": "2026-12-16T14:04:41Z"
+    "published_date": "2026-12-17T19:35:30Z"
+  },
+  {
+    "id": "hn-50948271",
+    "title": "What Should Students of Machine Learning Still Learn?",
+    "url": "https://arxiv.org/abs/2612.28743",
+    "points": 49,
+    "comments": 46,
+    "source": "Hacker News",
+    "published_date": "2026-12-18T07:55:04Z"
+  },
+  {
+    "id": "hn-50934735",
+    "title": "Innocent People Are Getting Arrested Because of AI Facial-Recognition Flaws",
+    "url": "https://www.wsj.com/us-news/law/innocent-people-are-getting-arrested-because-of-ai-facial-recognition-flaws-0f123f34",
+    "points": 41,
+    "comments": 6,
+    "source": "Hacker News",
+    "published_date": "2026-12-17T12:24:57Z"
+  },
+  {
+    "id": "hn-50948607",
+    "title": "I almost got banned from Hacker News (2022)",
+    "url": "https://www.jeffgeerling.com/blog/2022/i-almost-got-banned-hacker-news/",
+    "points": 36,
+    "comments": 43,
+    "source": "Hacker News",
+    "published_date": "2026-12-18T08:39:28Z"
+  },
+  {
+    "id": "hn-50935789",
+    "title": "Claude started blocking family history DNA research",
+    "url": "https://www.reddit.com/r/claude/s/7DUn5Mtcie",
+    "points": 32,
+    "comments": 2,
+    "source": "Hacker News",
+    "published_date": "2026-12-17T13:55:55Z"
+  },
+  {
+    "id": "hn-50936869",
+    "title": "Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench",
+    "url": "https://www.impulselabs.ai/",
+    "points": 29,
+    "comments": 3,
+    "source": "Hacker News",
+    "published_date": "2026-12-17T15:08:05Z"
+  },
+  {
+    "id": "hn-50946711",
+    "title": "Recursive Self-Editing: LLMs Program Their Own Weight Edits for Self-Improvement",
+    "url": "https://arxiv.org/abs/2611.29513",
+    "points": 21,
+    "comments": 2,
+    "source": "Hacker News",
+    "published_date": "2026-12-18T03:46:18Z"
+  },
+  {
+    "id": "hn-50943642",
+    "title": "New York City Passes Bill to Limit Amazon's Outsourcing of Deliveries",
+    "url": "https://www.nytimes.com/2026/12/17/nyregion/amazon-delivery-mamdani-nyc-regulations.html",
+    "points": 18,
+    "comments": 8,
+    "source": "Hacker News",
+    "published_date": "2026-12-17T22:13:22Z"
+  },
+  {
+    "id": "hn-50939675",
+    "title": "Show HN: Gta4-reversed \u2013 Clean-room C++20 runtime reimplementation of GTA IV",
+    "url": "https://github.com/master4824/gta4-reversed",
+    "points": 17,
+    "comments": 4,
+    "source": "Hacker News",
+    "published_date": "2026-12-17T17:57:56Z"
   }
 ]
