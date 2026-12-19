@@ -4,7 +4,7 @@
     "name": "walidboulanouar/freefall",
     "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
     "url": "https://github.com/walidboulanouar/freefall",
-    "stars": 28352,
+    "stars": 32138,
     "language": "Python",
     "topics": [
       "ai-agent",
@@ -33,7 +33,7 @@
     "name": "ds-kimi/keytremor",
     "description": "Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses.",
     "url": "https://github.com/ds-kimi/keytremor",
-    "stars": 713,
+    "stars": 739,
     "language": "Python",
     "topics": [
       "accelerometer",
@@ -56,7 +56,7 @@
     "name": "xuliang2024/lowb",
     "description": "AI \u8ba2\u9605\u5361\u7f51\u6bd4\u4ef7\u3001\u81ea\u52a9\u5c0f\u5e97\u884c\u60c5\u4e0e API \u4e2d\u8f6c\u7ad9\u76d1\u63a7\u96f7\u8fbe\uff08lowb.cc\uff09\uff1a\u805a\u5408 1,400+ \u5361\u7f51/\u53d1\u5361\u7ad9 39,500+ \u5546\u54c1\u62a5\u4ef7\uff0c\u5bf9\u6bd4 ChatGPT Plus/Pro\u3001Claude\u3001Gemini\u3001Grok\u3001Cursor \u6709\u8d27\u6700\u4f4e\u4ef7\u300190 \u5929\u4ef7\u683c\u5386\u53f2\u4e0e 170+ API \u4e2d\u8f6c\u7ad9\u53ef\u7528\u7387\uff0c\u5185\u7f6e AI Agent \u91c7\u8d2d CLI\u3002AI subscription & API relay price comparison tracker.",
     "url": "https://github.com/xuliang2024/lowb",
-    "stars": 451,
+    "stars": 659,
     "language": "TypeScript",
     "topics": [
       "ai",
@@ -87,7 +87,7 @@
     "name": "Linus-Ma/CryptoPerpML",
     "description": "Deep learning CTA system for cryptocurrency perpetual futures. Quantitative research and systematic trading with PyTorch, walk-forward validation, event-driven backtesting, portfolio risk controls and autonomous cloud paper trading. Includes an offline replay.",
     "url": "https://github.com/Linus-Ma/CryptoPerpML",
-    "stars": 283,
+    "stars": 355,
     "language": "Python",
     "topics": [
       "algorithmic-trading",
@@ -109,11 +109,67 @@
     "created_at": "2026-12-14T04:07:05Z"
   },
   {
+    "id": "gh-1501192033",
+    "name": "ftooling/fcode",
+    "description": "Native Rust coding-agent harness \u2014 CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and built-in /swarm",
+    "url": "https://github.com/ftooling/fcode",
+    "stars": 178,
+    "language": "Rust",
+    "topics": [
+      "acp",
+      "ai",
+      "coding-agent",
+      "desktop",
+      "mcp",
+      "ratatui",
+      "rust",
+      "swarm",
+      "tauri",
+      "tui"
+    ],
+    "created_at": "2026-12-17T20:32:54Z"
+  },
+  {
+    "id": "gh-1497426210",
+    "name": "kendrekaran/glide",
+    "description": "Open-source real-time Mac control by voice or text. Works with Claude Code, DeepSeek, Kimi, OpenRouter, OpenAI, Gemini, Groq, MiniMax, Ollama and more.",
+    "url": "https://github.com/kendrekaran/glide",
+    "stars": 161,
+    "language": "Swift",
+    "topics": [
+      "accessibility",
+      "ai-agent",
+      "computer-use",
+      "llm",
+      "macos",
+      "swift"
+    ],
+    "created_at": "2026-12-15T07:32:54Z"
+  },
+  {
+    "id": "gh-1501245021",
+    "name": "gmidave/ai-motion-studio",
+    "description": "All-in-one AI motion graphics & 3D studio toolkit \u2014 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave.",
+    "url": "https://github.com/gmidave/ai-motion-studio",
+    "stars": 150,
+    "language": "Shell",
+    "topics": [
+      "ai",
+      "coding-agents",
+      "manim",
+      "motion-graphics",
+      "remotion",
+      "threejs",
+      "video-editing"
+    ],
+    "created_at": "2026-12-17T21:32:42Z"
+  },
+  {
     "id": "gh-1498429244",
     "name": "TianyuCodings/NanoSkydive",
     "description": "A nano Skydive for macOS and Linux: two off-the-shelf vision models and one tiny loop that drive your desktop, a web page or a robot arm. ~900 lines, no app, no training.",
     "url": "https://github.com/TianyuCodings/NanoSkydive",
-    "stars": 147,
+    "stars": 150,
     "language": "Python",
     "topics": [
       "ai-agents",
@@ -127,49 +183,11 @@
     "created_at": "2026-12-15T22:21:09Z"
   },
   {
-    "id": "gh-1497426210",
-    "name": "kendrekaran/glide",
-    "description": "Open-source real-time Mac control by voice or text. Works with Claude Code, DeepSeek, Kimi, OpenRouter, OpenAI, Gemini, Groq, MiniMax, Ollama and more.",
-    "url": "https://github.com/kendrekaran/glide",
-    "stars": 133,
-    "language": "Swift",
-    "topics": [
-      "accessibility",
-      "ai-agent",
-      "computer-use",
-      "llm",
-      "macos",
-      "swift"
-    ],
-    "created_at": "2026-12-15T07:32:54Z"
-  },
-  {
-    "id": "gh-1493461274",
-    "name": "Joker-x-dev/DeftHand",
-    "description": "An all-purpose phone agent: describe what you want and it operates your phone, or automate repeat work with rules and macros.",
-    "url": "https://github.com/Joker-x-dev/DeftHand",
-    "stars": 128,
-    "language": "Kotlin",
-    "topics": [
-      "ai-agent",
-      "android",
-      "automation",
-      "jetpack-compose",
-      "kotlin",
-      "llm",
-      "local-llm",
-      "macro",
-      "phone-agent",
-      "rule-engine"
-    ],
-    "created_at": "2026-12-12T03:41:07Z"
-  },
-  {
     "id": "gh-1497272407",
     "name": "kyegomez/Open-Neon",
     "description": "A single-file PyTorch implementation of an open, research-oriented Gemini 4 Neon-inspired architecture, combining a Sparse Mixture-of-Experts backbone with Gemma 4's hybrid attention",
     "url": "https://github.com/kyegomez/Open-Neon",
-    "stars": 109,
+    "stars": 119,
     "language": "Python",
     "topics": [
       "ai",
@@ -216,122 +234,77 @@
     "created_at": "2026-12-13T07:34:16Z"
   },
   {
-    "id": "gh-1496360155",
-    "name": "NHTanvir/awesome-ai-dev-tools",
-    "description": "awesome-ai-dev-tools is a curated, CI-checked list of AI developer tools with direct links, licenses and freshness data",
-    "url": "https://github.com/NHTanvir/awesome-ai-dev-tools",
-    "stars": 82,
+    "id": "gh-1500583901",
+    "name": "jaredfreellm/ai-key-checker",
+    "description": "Checks whether AI provider API keys are still valid. Windows, portable.",
+    "url": "https://github.com/jaredfreellm/ai-key-checker",
+    "stars": 104,
+    "language": "C#",
+    "topics": [
+      "ai",
+      "anthropic",
+      "api-keys",
+      "api-keys-management",
+      "api-keys-rotation",
+      "aws-bedrock",
+      "azure-openai",
+      "openai",
+      "windows"
+    ],
+    "created_at": "2026-12-17T11:38:52Z"
+  },
+  {
+    "id": "gh-1497345017",
+    "name": "yyexee/stocks-agent",
+    "description": "stocks agent \u2014 a benchmark and leaderboard for LLM trading agents on US stocks, with news replayed by the minute it was published.",
+    "url": "https://github.com/yyexee/stocks-agent",
+    "stars": 103,
     "language": "Python",
     "topics": [
-      "ai-coding",
-      "ai-engineering",
-      "ai-tools",
-      "awesome",
-      "awesome-list",
-      "coding-agents",
-      "developer-tools",
-      "llm",
-      "llmops",
-      "mcp",
-      "open-source-tools",
-      "python",
-      "self-hosted"
-    ],
-    "created_at": "2026-12-14T13:19:28Z"
-  },
-  {
-    "id": "gh-1498284868",
-    "name": "AutonomOps/OpenDevv",
-    "description": "The open-source Personal AI Software Engineer.",
-    "url": "https://github.com/AutonomOps/OpenDevv",
-    "stars": 79,
-    "language": "TypeScript",
-    "topics": [
-      "agent-harness",
-      "agentic-ai",
-      "ai",
       "ai-agents",
-      "ai-code-review",
-      "ai-coding-agent",
-      "ai-software-engineer",
-      "code-graph",
-      "code-review",
-      "code-search",
-      "coding-assistant",
-      "developer-tools",
-      "electron",
+      "dow-jones",
+      "finance",
+      "hang-seng-index",
+      "investing",
       "llm",
-      "local-llm",
-      "mcp",
-      "ollama",
+      "nasdaq",
+      "sp500",
+      "stock-analysis",
+      "stock-market",
+      "stocks",
+      "stocks-agent",
+      "trading",
+      "trading-agents",
+      "us-stocks"
+    ],
+    "created_at": "2026-12-15T06:09:53Z"
+  },
+  {
+    "id": "gh-1497394315",
+    "name": "Abhishek764/opensky",
+    "description": "Open-source alternative to OpenAI Skydive: tell your computer what to do by text or voice. It sees your screen, clicks, types and draws on screen. Windows, macOS, Linux.",
+    "url": "https://github.com/Abhishek764/opensky",
+    "stars": 98,
+    "language": "Python",
+    "topics": [
+      "ai-agent",
+      "computer-use",
+      "desktop-automation",
+      "llm",
       "open-source",
-      "pull-requests",
-      "typescript"
+      "pyside6",
+      "python",
+      "skydive-alternative",
+      "windows"
     ],
-    "created_at": "2026-12-15T19:48:37Z"
-  },
-  {
-    "id": "gh-1493620428",
-    "name": "danielarum740-lab/coregold-usdt-vcc-astronomer-astro-llm-gateway-airflow-automation-budget-guide",
-    "description": "\u6570\u636e\u8c03\u5ea6\u5e73\u53f0 Astronomer \u6b63\u5f0f\u4e3a\u65d7\u4e0b Astro \u5e73\u53f0\u4e0a\u7ebf AI \u5de5\u4f5c\u6d41\u80fd\u529b\u4e0e\u7edf\u4e00\u7ba1\u7406\u6210\u672c\u7684 Astro LLM Gateway\u2014\u2014\u6df1\u5ea6\u62c6\u89e3\u6570\u636e\u5de5\u7a0b\u5e08\u4e0e\u81ea\u52a8\u5316\u5f00\u53d1\u8005\u5728\u8dd1\u5b9a\u65f6 ETL\u3001AI \u6570\u636e\u6e05\u6d17\u6d41\u65f6\uff0c\u600e\u4e48\u7528 CoreGold \u865a\u62df\u5361 \u505a\u597d\u6e05\u7b97\u5c42\u9884\u7b97\u5c01\u9876\u3002",
-    "url": "https://github.com/danielarum740-lab/coregold-usdt-vcc-astronomer-astro-llm-gateway-airflow-automation-budget-guide",
-    "stars": 64,
-    "language": null,
-    "topics": [
-      "ai",
-      "coregold",
-      "vcc",
-      "visa"
-    ],
-    "created_at": "2026-12-12T07:13:09Z"
-  },
-  {
-    "id": "gh-1493707445",
-    "name": "ingridha894-ship-it/coregold-usdt-vcc-shing-tung-yau-ai-mathematics-academic-tools-billing-guide",
-    "description": "2026 \u5e74 12 \u6708 11 \u65e5\uff0c\u83f2\u5c14\u5179\u5956\u5f97\u4e3b\u4e18\u6210\u6850\u5728\u8bba\u575b\u4e0a\u6307\u51fa AI \u662f\u6709\u529b\u7684\u7814\u7a76\u5de5\u5177\uff0c\u4f46\u63d0\u51fa\u597d\u95ee\u9898\u4e0e\u6df1\u8015\u57fa\u7840\u7814\u7a76\u4f9d\u7136\u5173\u952e\u2014\u2014\u6df1\u5ea6\u62c6\u89e3\u9ad8\u6821\u5e08\u751f\u4e0e\u9752\u5e74\u5b66\u8005\u5728\u8ba2\u9605\u9ad8\u9636\u63a8\u7406\u6a21\u578b\u4e0e\u5b66\u672f\u6392\u7248\u8f6f\u4ef6\u65f6\uff0c\u600e\u4e48\u7528 CoreGold \u865a\u62df\u5361 \u4fbf\u6377\u5b8c\u6210\u8de8\u5883\u7ed3\u7b97\u3002",
-    "url": "https://github.com/ingridha894-ship-it/coregold-usdt-vcc-shing-tung-yau-ai-mathematics-academic-tools-billing-guide",
-    "stars": 64,
-    "language": null,
-    "topics": [
-      "ai",
-      "coregold",
-      "tools",
-      "vcc",
-      "visa"
-    ],
-    "created_at": "2026-12-12T09:03:13Z"
-  },
-  {
-    "id": "gh-1493645193",
-    "name": "nostrface/nostrface",
-    "description": "Uncensorable open-weight AI model & dataset archive on Nostr + BitTorrent v1+v2",
-    "url": "https://github.com/nostrface/nostrface",
-    "stars": 58,
-    "language": "TypeScript",
-    "topics": [
-      "ai",
-      "bep-52",
-      "bittorrent",
-      "censorship-resistant",
-      "datasets",
-      "decentralized",
-      "llm",
-      "machine-learning",
-      "nip-35",
-      "nostr",
-      "oap",
-      "open-archive-protocol",
-      "open-weights",
-      "p2p"
-    ],
-    "created_at": "2026-12-12T07:44:44Z"
+    "created_at": "2026-12-15T07:01:21Z"
   },
   {
     "id": "gh-1498919074",
     "name": "yanstd888/awesome-free-ai",
     "description": "Every free AI in one place: free LLM APIs, chat apps, coding agents, image, video and audio generators, free GPUs and credits. Each entry shows the limits, the catch and its source. Checked daily. JSON API.",
     "url": "https://github.com/yanstd888/awesome-free-ai",
-    "stars": 48,
+    "stars": 59,
     "language": "JavaScript",
     "topics": [
       "ai-coding",
@@ -356,5 +329,25 @@
       "video-generation"
     ],
     "created_at": "2026-12-16T08:07:48Z"
+  },
+  {
+    "id": "gh-1497811559",
+    "name": "zarockfat/zhanggungun-ai-course",
+    "description": "\u5f20\u6eda\u6eda\u5f00\u6e90\u7684 AI \u6559\u5b66\u89c6\u9891\u300a\u5f20\u6eda\u6eda\u7684 AI \u6280\u80fd\u6811\u300b\uff5c107 \u96c6\u514d\u8d39\u4e2d\u6587\u52a8\u753b\u8bfe\uff0c8 \u4e2a\u5b66\u4e60\u9636\u6bb5\uff0c\u9644\u8bb2\u7a3f\u3001\u5b57\u5e55\u3001\u7ec3\u4e60\u548c\u6e90\u7801\u3002\u4ece\u96f6\u57fa\u7840\u5b66 AI\u3001\u63d0\u793a\u8bcd\u3001\u77e5\u8bc6\u5e93\u3001\u81ea\u52a8\u5316\u3001\u667a\u80fd\u4f53\u548c\u7f16\u7a0b\u3002",
+    "url": "https://github.com/zarockfat/zhanggungun-ai-course",
+    "stars": 50,
+    "language": "HTML",
+    "topics": [
+      "ai-agents",
+      "ai-course",
+      "ai-for-beginners",
+      "ai-tutorial",
+      "chinese",
+      "generative-ai",
+      "prompt-engineering",
+      "video-tutorials",
+      "zhanggungun"
+    ],
+    "created_at": "2026-12-15T13:17:27Z"
   }
 ]
