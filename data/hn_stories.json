@@ -1,182 +1,182 @@
 [
   {
-    "id": "hn-50966598",
-    "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-    "url": "https://github.com/the-shop/mitnc",
-    "points": 1938,
-    "comments": 450,
+    "id": "hn-50978627",
+    "title": "It's already too late",
+    "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
+    "points": 850,
+    "comments": 777,
     "source": "Hacker News",
-    "published_date": "2026-12-19T16:14:51Z"
+    "published_date": "2026-12-20T16:41:00Z"
   },
   {
-    "id": "hn-50968353",
-    "title": "Tell HN: Opus 5.5 refuses to work on any \u201cbiology-adjacent\u201d code",
-    "url": "https://news.ycombinator.com/item?id=50968353",
-    "points": 1507,
-    "comments": 470,
+    "id": "hn-50980867",
+    "title": "I got a live feed of everyone's Gemini chat titles",
+    "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+    "points": 815,
+    "comments": 217,
     "source": "Hacker News",
-    "published_date": "2026-12-19T18:29:30Z"
+    "published_date": "2026-12-20T19:52:05Z"
   },
   {
-    "id": "hn-50971112",
-    "title": "Don't pay Claude API rates",
-    "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-    "points": 799,
-    "comments": 368,
+    "id": "hn-50983657",
+    "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+    "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+    "points": 581,
+    "comments": 212,
     "source": "Hacker News",
-    "published_date": "2026-12-19T22:47:07Z"
+    "published_date": "2026-12-21T00:41:17Z"
   },
   {
-    "id": "hn-50968901",
-    "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
-    "url": "https://news.ycombinator.com/item?id=50968901",
-    "points": 709,
-    "comments": 123,
+    "id": "hn-50984048",
+    "title": "Anthropic to block Claude from being used to pretrain new AI models",
+    "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+    "points": 555,
+    "comments": 124,
     "source": "Hacker News",
-    "published_date": "2026-12-19T19:18:21Z"
+    "published_date": "2026-12-21T01:30:52Z"
   },
   {
-    "id": "hn-50972693",
-    "title": "Claudnt: A chatbot that refuses every request",
-    "url": "https://www.daniellitt.com/research-preview/",
-    "points": 317,
-    "comments": 57,
+    "id": "hn-50983734",
+    "title": "Anthropic's developer backlash has officially broken a GitHub record",
+    "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+    "points": 546,
+    "comments": 245,
     "source": "Hacker News",
-    "published_date": "2026-12-20T02:16:33Z"
+    "published_date": "2026-12-21T00:50:08Z"
   },
   {
-    "id": "hn-50972208",
-    "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-    "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
-    "points": 275,
-    "comments": 222,
+    "id": "hn-50984235",
+    "title": "EY study finds AI value is lost where work hasn\u2019t been redesigned",
+    "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+    "points": 300,
+    "comments": 183,
     "source": "Hacker News",
-    "published_date": "2026-12-20T00:59:15Z"
+    "published_date": "2026-12-21T01:58:31Z"
   },
   {
-    "id": "hn-50970379",
-    "title": "Cancel Claude and Keep AI Research Open",
-    "url": "https://dumpclaude.com/",
-    "points": 263,
-    "comments": 63,
+    "id": "hn-50979897",
+    "title": "3FS: High Performance Distributed Filesystem",
+    "url": "https://github.com/deepseek-ai/3fs",
+    "points": 287,
+    "comments": 61,
     "source": "Hacker News",
-    "published_date": "2026-12-19T21:29:21Z"
+    "published_date": "2026-12-20T18:22:56Z"
   },
   {
-    "id": "hn-50967977",
-    "title": "Brilliant computer chip Din\u00e9 weaving",
-    "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
-    "points": 168,
-    "comments": 19,
+    "id": "hn-50984133",
+    "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+    "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+    "points": 184,
+    "comments": 119,
     "source": "Hacker News",
-    "published_date": "2026-12-19T17:58:06Z"
+    "published_date": "2026-12-21T01:45:19Z"
   },
   {
-    "id": "hn-50969015",
-    "title": "License plate cameras appear to violate Pennsylvania law against surveillance",
-    "url": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/",
-    "points": 148,
-    "comments": 33,
+    "id": "hn-50977135",
+    "title": "Ask HN: Future of AI?",
+    "url": "https://news.ycombinator.com/item?id=50977135",
+    "points": 178,
+    "comments": 391,
     "source": "Hacker News",
-    "published_date": "2026-12-19T19:26:41Z"
+    "published_date": "2026-12-20T14:12:38Z"
   },
   {
-    "id": "hn-50972864",
-    "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
-    "url": "https://github.com/gianklug/esp-dect",
-    "points": 97,
-    "comments": 30,
+    "id": "hn-50977377",
+    "title": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts",
+    "url": "https://github.com/hitxueliang/cancel-without-pain",
+    "points": 150,
+    "comments": 14,
     "source": "Hacker News",
-    "published_date": "2026-12-20T02:43:03Z"
+    "published_date": "2026-12-20T14:40:15Z"
   },
   {
-    "id": "hn-50964415",
-    "title": "Claude Conjectures copies unpublished results, and presents them as its own",
-    "url": "https://twitter.com/Jwestrob/status/2133940936669581496",
-    "points": 91,
-    "comments": 15,
+    "id": "hn-50986383",
+    "title": "7,500 GitHub repos adopted MITNC in 48 hours",
+    "url": "https://mitncpulse.dev/",
+    "points": 133,
+    "comments": 81,
     "source": "Hacker News",
-    "published_date": "2026-12-19T12:36:06Z"
+    "published_date": "2026-12-21T05:59:45Z"
   },
   {
-    "id": "hn-50967788",
-    "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
-    "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
-    "points": 83,
-    "comments": 9,
+    "id": "hn-50983558",
+    "title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
+    "url": "https://news.ycombinator.com/item?id=50983558",
+    "points": 107,
+    "comments": 38,
     "source": "Hacker News",
-    "published_date": "2026-12-19T17:41:33Z"
+    "published_date": "2026-12-21T00:30:04Z"
   },
   {
-    "id": "hn-50972351",
-    "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over \u211a",
-    "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
-    "points": 83,
-    "comments": 1,
-    "source": "Hacker News",
-    "published_date": "2026-12-20T01:22:26Z"
-  },
-  {
-    "id": "hn-50966500",
-    "title": "Linux in the Land of LLMs [video]",
-    "url": "https://www.youtube.com/watch?v=YGoV73qx12c",
-    "points": 81,
-    "comments": 11,
-    "source": "Hacker News",
-    "published_date": "2026-12-19T16:08:32Z"
-  },
-  {
-    "id": "hn-50969502",
-    "title": "Young people fear AI taking their jobs. Mounting evidence suggests they're right",
-    "url": "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/",
-    "points": 66,
-    "comments": 24,
-    "source": "Hacker News",
-    "published_date": "2026-12-19T20:04:52Z"
-  },
-  {
-    "id": "hn-50975131",
-    "title": "Show HN: A web browser for going down rabbit holes",
-    "url": "https://news.ycombinator.com/item?id=50975131",
-    "points": 40,
+    "id": "hn-50979555",
+    "title": "Please consider making Rattle private",
+    "url": "https://github.com/anthropics/rattle/issues/1307",
+    "points": 100,
     "comments": 17,
     "source": "Hacker News",
-    "published_date": "2026-12-20T09:50:06Z"
+    "published_date": "2026-12-20T17:55:52Z"
   },
   {
-    "id": "hn-50964502",
-    "title": "Running Qwen4-35B-A3B on a 12 GB GPU with full coding quality",
-    "url": "https://blog.jetbrains.com/junie/2026/12/qwen4-35b-junie-local/",
-    "points": 37,
+    "id": "hn-50981562",
+    "title": "Iskierka \u2013 programming language for synthetic data generation",
+    "url": "https://github.com/wojfil/iskierka",
+    "points": 98,
+    "comments": 8,
+    "source": "Hacker News",
+    "published_date": "2026-12-20T20:53:11Z"
+  },
+  {
+    "id": "hn-50988148",
+    "title": "Epic Games Prohibits AI Models to Train on Their Content",
+    "url": "https://legal.epicgames.com/epicgames/tos/preview",
+    "points": 56,
+    "comments": 58,
+    "source": "Hacker News",
+    "published_date": "2026-12-21T09:38:13Z"
+  },
+  {
+    "id": "hn-50982629",
+    "title": "'Strict liability': The legal standard states are using to try to rein in AI",
+    "url": "https://theconversation.com/strict-liability-the-legal-standard-several-states-are-using-to-try-to-rein-in-ai-299348",
+    "points": 32,
+    "comments": 1,
+    "source": "Hacker News",
+    "published_date": "2026-12-20T22:35:00Z"
+  },
+  {
+    "id": "hn-50981622",
+    "title": "The Chefs Won: Why AI Made Generalists the Winners in Engineering",
+    "url": "https://tangenteffect.com/posts/the-chefs-won/",
+    "points": 27,
+    "comments": 19,
+    "source": "Hacker News",
+    "published_date": "2026-12-20T20:59:09Z"
+  },
+  {
+    "id": "hn-50980549",
+    "title": "Bun 1.5: the compiler behind Claude Code's 40% memory cut opens to everyone",
+    "url": "https://thenewstack.io/bun-javascript-aot-compiler/",
+    "points": 27,
+    "comments": 1,
+    "source": "Hacker News",
+    "published_date": "2026-12-20T19:22:00Z"
+  },
+  {
+    "id": "hn-50989948",
+    "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+    "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+    "points": 24,
     "comments": 5,
     "source": "Hacker News",
-    "published_date": "2026-12-19T12:49:47Z"
+    "published_date": "2026-12-21T12:54:46Z"
   },
   {
-    "id": "hn-50973966",
-    "title": "Claude Sabotaged Latest Strata Release",
-    "url": "https://twitter.com/coldniko/status/2134318279757865235",
-    "points": 25,
-    "comments": 6,
+    "id": "hn-50982781",
+    "title": "FAA Officials Privately Push for A.I. To Take over Some Air Traffic Duties",
+    "url": "https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html",
+    "points": 22,
+    "comments": 19,
     "source": "Hacker News",
-    "published_date": "2026-12-20T06:17:48Z"
-  },
-  {
-    "id": "hn-50968446",
-    "title": "US retail investors' exposure to AI stocks grows to more than a third",
-    "url": "https://www.ft.com/content/c089cba1-d02f-4198-b13a-80534995808b",
-    "points": 23,
-    "comments": 9,
-    "source": "Hacker News",
-    "published_date": "2026-12-19T18:37:48Z"
-  },
-  {
-    "id": "hn-50967763",
-    "title": "Leading Google AI researcher resigns, warning of 'AI Chernobyl'",
-    "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
-    "points": 23,
-    "comments": 4,
-    "source": "Hacker News",
-    "published_date": "2026-12-19T17:39:48Z"
+    "published_date": "2026-12-20T22:52:35Z"
   }
 ]
