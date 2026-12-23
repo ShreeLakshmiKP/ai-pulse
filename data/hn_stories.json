@@ -1,182 +1,182 @@
 [
   {
-    "id": "hn-51002442",
-    "title": "Claude won't finish an XSS audit on my own website without \u201cDefense Access\u201d",
-    "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-    "points": 930,
-    "comments": 249,
+    "id": "hn-51008586",
+    "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+    "url": "https://mistral.ai/news/mistral-discovery/",
+    "points": 1523,
+    "comments": 311,
     "source": "Hacker News",
-    "published_date": "2026-12-22T06:05:14Z"
+    "published_date": "2026-12-22T15:58:09Z"
   },
   {
-    "id": "hn-50996047",
-    "title": "Upload your agent logs to accelerate open-source LLM research",
-    "url": "https://commontraces.org/",
-    "points": 828,
-    "comments": 254,
+    "id": "hn-51009951",
+    "title": "Claude Opus 5.6 requires data retention by default",
+    "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+    "points": 652,
+    "comments": 275,
     "source": "Hacker News",
-    "published_date": "2026-12-21T19:52:37Z"
+    "published_date": "2026-12-22T17:21:32Z"
   },
   {
-    "id": "hn-51000903",
-    "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
-    "url": "https://news.ycombinator.com/item?id=51000903",
-    "points": 583,
-    "comments": 89,
+    "id": "hn-51016411",
+    "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+    "url": "https://news.ycombinator.com/item?id=51016411",
+    "points": 615,
+    "comments": 66,
     "source": "Hacker News",
-    "published_date": "2026-12-22T02:25:42Z"
+    "published_date": "2026-12-23T00:28:03Z"
   },
   {
-    "id": "hn-51002896",
-    "title": "Ask HN: Where did you move to from Claude Code",
-    "url": "https://news.ycombinator.com/item?id=51002896",
-    "points": 563,
-    "comments": 274,
+    "id": "hn-51019938",
+    "title": "Tell HN: Claude Is Stopping My Everything",
+    "url": "https://news.ycombinator.com/item?id=51019938",
+    "points": 578,
+    "comments": 205,
     "source": "Hacker News",
-    "published_date": "2026-12-22T07:21:28Z"
+    "published_date": "2026-12-23T08:07:08Z"
   },
   {
-    "id": "hn-50999634",
-    "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-    "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-    "points": 546,
-    "comments": 83,
+    "id": "hn-51010756",
+    "title": "Ask HN: Are you going to stop using Claude at work?",
+    "url": "https://news.ycombinator.com/item?id=51010756",
+    "points": 510,
+    "comments": 519,
     "source": "Hacker News",
-    "published_date": "2026-12-22T00:09:39Z"
+    "published_date": "2026-12-22T18:13:58Z"
   },
   {
-    "id": "hn-51004044",
-    "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-    "url": "https://news.ycombinator.com/item?id=51004044",
-    "points": 495,
-    "comments": 201,
+    "id": "hn-51011848",
+    "title": "I do not consent to be governed by AI corporations",
+    "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+    "points": 456,
+    "comments": 227,
     "source": "Hacker News",
-    "published_date": "2026-12-22T09:36:14Z"
+    "published_date": "2026-12-22T19:28:08Z"
   },
   {
-    "id": "hn-50994725",
-    "title": "Claude sabotaged latest Strata release?",
-    "url": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
-    "points": 405,
-    "comments": 92,
+    "id": "hn-51012173",
+    "title": "Google got Gemini back to the frontier",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+    "points": 454,
+    "comments": 227,
     "source": "Hacker News",
-    "published_date": "2026-12-21T18:40:23Z"
+    "published_date": "2026-12-22T19:47:35Z"
   },
   {
-    "id": "hn-50990663",
-    "title": "GPT\u2011Ada helps physicists make progress on decades-old problems",
-    "url": "https://openai.com/index/gpt-ada-physics/",
-    "points": 358,
-    "comments": 169,
+    "id": "hn-51010557",
+    "title": "Anthropic is speedrunning the \"trust\" problem",
+    "url": "https://news.ycombinator.com/item?id=51010557",
+    "points": 328,
+    "comments": 173,
     "source": "Hacker News",
-    "published_date": "2026-12-21T13:56:21Z"
+    "published_date": "2026-12-22T18:00:00Z"
   },
   {
-    "id": "hn-50993690",
-    "title": "Ask HN: So, where is all the improvement?",
-    "url": "https://news.ycombinator.com/item?id=50993690",
-    "points": 312,
-    "comments": 395,
-    "source": "Hacker News",
-    "published_date": "2026-12-21T17:27:26Z"
-  },
-  {
-    "id": "hn-51001448",
-    "title": "Sitting Congress members have ties to Anthropic",
-    "url": "https://kevinnbass.github.io/anthropic-network-money-congress/",
-    "points": 259,
-    "comments": 71,
-    "source": "Hacker News",
-    "published_date": "2026-12-22T03:33:41Z"
-  },
-  {
-    "id": "hn-50994523",
-    "title": "Git 2.98",
-    "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
-    "points": 252,
-    "comments": 88,
-    "source": "Hacker News",
-    "published_date": "2026-12-21T18:24:44Z"
-  },
-  {
-    "id": "hn-50999318",
-    "title": "Apple Container (2025)",
-    "url": "https://github.com/apple/container",
+    "id": "hn-51013474",
+    "title": "AI is worse for the climate than previously known",
+    "url": "https://skepticalscience.com/ai-worse-for-climate.html",
     "points": 236,
-    "comments": 53,
+    "comments": 159,
     "source": "Hacker News",
-    "published_date": "2026-12-21T23:42:42Z"
+    "published_date": "2026-12-22T21:02:33Z"
   },
   {
-    "id": "hn-50997263",
-    "title": "macOS Golden Gate 27.3.1 Released",
-    "url": "https://support.apple.com/en-us/150285",
-    "points": 177,
-    "comments": 103,
+    "id": "hn-51020354",
+    "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+    "url": "https://news.ycombinator.com/item?id=51020354",
+    "points": 178,
+    "comments": 101,
     "source": "Hacker News",
-    "published_date": "2026-12-21T20:56:46Z"
+    "published_date": "2026-12-23T08:57:45Z"
   },
   {
-    "id": "hn-50995436",
-    "title": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]",
-    "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf",
-    "points": 176,
-    "comments": 1,
+    "id": "hn-51019482",
+    "title": "Baldur's Gate II",
+    "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
+    "points": 139,
+    "comments": 58,
     "source": "Hacker News",
-    "published_date": "2026-12-21T19:20:53Z"
+    "published_date": "2026-12-23T07:10:24Z"
   },
   {
-    "id": "hn-50997015",
-    "title": "GNM \u2013 Google's new open-source 3D digital human head engine",
-    "url": "https://google.github.io/GNM/",
-    "points": 155,
-    "comments": 22,
+    "id": "hn-51019417",
+    "title": "Using GitHub from IPv6-only hosts",
+    "url": "https://bitblueten.de/posts/2026-01-24-github-ipv6/",
+    "points": 95,
+    "comments": 43,
     "source": "Hacker News",
-    "published_date": "2026-12-21T20:41:55Z"
+    "published_date": "2026-12-23T07:02:00Z"
   },
   {
-    "id": "hn-51001491",
-    "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
-    "url": "https://github.com/day50-dev/unrefuse",
-    "points": 100,
-    "comments": 11,
+    "id": "hn-51008187",
+    "title": "US hospitals are pushing AI. Nurses say it makes everything worse",
+    "url": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
+    "points": 88,
+    "comments": 113,
     "source": "Hacker News",
-    "published_date": "2026-12-22T03:39:25Z"
+    "published_date": "2026-12-22T15:33:22Z"
   },
   {
-    "id": "hn-50998800",
-    "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
-    "url": "https://iacr.org/policy/ai_statement.html",
-    "points": 99,
-    "comments": 21,
+    "id": "hn-51017485",
+    "title": "Ask HN: AI Labs, are there adults in the room?",
+    "url": "https://news.ycombinator.com/item?id=51017485",
+    "points": 81,
+    "comments": 106,
     "source": "Hacker News",
-    "published_date": "2026-12-21T22:56:11Z"
+    "published_date": "2026-12-23T02:26:06Z"
   },
   {
-    "id": "hn-50993159",
-    "title": "Japan favoured by AI models when tested on open-ended cultural questions",
-    "url": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
-    "points": 89,
-    "comments": 120,
+    "id": "hn-51006986",
+    "title": "Please Stop Talking to Me with AI",
+    "url": "https://www.404media.co/please-stop-talking-to-me-with-ai/",
+    "points": 78,
+    "comments": 32,
     "source": "Hacker News",
-    "published_date": "2026-12-21T16:49:21Z"
+    "published_date": "2026-12-22T14:13:17Z"
   },
   {
-    "id": "hn-51000342",
-    "title": "With models later than Claude 5.5, structured outputs might never match schema",
-    "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches",
-    "points": 54,
+    "id": "hn-51013352",
+    "title": "Israel has not lifted Gaza aid blockade, says as fifth child dies of hypothermia",
+    "url": "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children",
+    "points": 72,
+    "comments": 2,
+    "source": "Hacker News",
+    "published_date": "2026-12-22T20:56:14Z"
+  },
+  {
+    "id": "hn-51013783",
+    "title": "Making AI represent knowledge more accurately using less space",
+    "url": "https://arxiv.org/abs/2612.32595",
+    "points": 65,
+    "comments": 14,
+    "source": "Hacker News",
+    "published_date": "2026-12-22T21:20:14Z"
+  },
+  {
+    "id": "hn-51011417",
+    "title": "Show HN: Lone Lisp, a Freestanding Lisp for Linux",
+    "url": "https://github.com/lone-lang/lone",
+    "points": 44,
+    "comments": 12,
+    "source": "Hacker News",
+    "published_date": "2026-12-22T18:58:47Z"
+  },
+  {
+    "id": "hn-51017772",
+    "title": "\"Anthropic has officially started worshiping Claude\"",
+    "url": "https://twitter.com/hanoverr56/status/2135361927698071914",
+    "points": 33,
     "comments": 10,
     "source": "Hacker News",
-    "published_date": "2026-12-22T01:24:01Z"
+    "published_date": "2026-12-23T02:59:32Z"
   },
   {
-    "id": "hn-50996897",
-    "title": "Anthropic Just Exposed the Whole AI Shitshow [video]",
-    "url": "https://www.youtube.com/watch?v=-x8V1sE9WLc",
-    "points": 51,
-    "comments": 3,
+    "id": "hn-51021542",
+    "title": "Ask HN: What is your experience with DeepSeek harness?",
+    "url": "https://news.ycombinator.com/item?id=51021542",
+    "points": 32,
+    "comments": 21,
     "source": "Hacker News",
-    "published_date": "2026-12-21T20:35:49Z"
+    "published_date": "2026-12-23T11:29:39Z"
   }
 ]
