@@ -1912,6 +1912,115 @@
     "image": null
   },
   {
+    "id": "rss-624ad9a8",
+    "title": "Sam Altman proposes a new federal agency, says AI safety \u2018requires the attention of the federal government\u2019",
+    "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+    "bullets": [],
+    "why_it_matters": "",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+    "tags": [
+      "safety"
+    ],
+    "category": "AI Policy",
+    "published_date": "Wed, 23 Dec 2026 22:19:38 +0000",
+    "image": null
+  },
+  {
+    "id": "rss-e50e1488",
+    "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+    "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+    "bullets": [],
+    "why_it_matters": "",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+    "tags": [
+      "agents",
+      "Anthropic"
+    ],
+    "category": "Research",
+    "published_date": "Wed, 23 Dec 2026 18:51:10 +0000",
+    "image": null
+  },
+  {
+    "id": "rss-800bb5dd",
+    "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+    "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+    "bullets": [],
+    "why_it_matters": "",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+    "tags": [],
+    "category": "AI Policy",
+    "published_date": "Wed, 23 Dec 2026 18:12:10 +0000",
+    "image": null
+  },
+  {
+    "id": "rss-9cd15b36",
+    "title": "The problem with crop-based jet fuel",
+    "summary": "Jet fuel prices have basically doubled over the past year. Wouldn\u2019t it be great if we could just \u2026 grow more fuel to power our planes?&#160; That\u2019s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans.",
+    "bullets": [],
+    "why_it_matters": "",
+    "source": "MIT Tech Review",
+    "url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
+    "tags": [],
+    "category": "Research",
+    "published_date": "Wed, 23 Dec 2026 17:00:00 +0000",
+    "image": null
+  },
+  {
+    "id": "rss-76c7210e",
+    "title": "See the data behind our investigation of deaths at the border",
+    "summary": "Our investigation into why people are dying where some of the country\u2019s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data.",
+    "bullets": [],
+    "why_it_matters": "",
+    "source": "MIT Tech Review",
+    "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+    "tags": [],
+    "category": "Research",
+    "published_date": "Wed, 23 Dec 2026 17:00:00 +0000",
+    "image": null
+  },
+  {
+    "id": "rss-1a35c620",
+    "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don\u2019t see it.",
+    "summary": "After his son\u2019s death, Armando Ram\u00edrez received a call from the San Diego County Medical Examiner\u2019s Office.",
+    "bullets": [],
+    "why_it_matters": "",
+    "source": "MIT Tech Review",
+    "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+    "tags": [],
+    "category": "Research",
+    "published_date": "Wed, 23 Dec 2026 17:00:00 +0000",
+    "image": null
+  },
+  {
+    "id": "rss-e3406e4f",
+    "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+    "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+    "bullets": [],
+    "why_it_matters": "",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+    "tags": [],
+    "category": "AI Tools",
+    "published_date": "Wed, 23 Dec 2026 16:43:29 +0000",
+    "image": null
+  },
+  {
+    "id": "rss-1d44d2bb",
+    "title": "The Download: Science\u2019s existential AI crisis and the right to know",
+    "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among some researchers.",
+    "bullets": [],
+    "why_it_matters": "",
+    "source": "MIT Tech Review",
+    "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
+    "tags": [],
+    "category": "Research",
+    "published_date": "Wed, 23 Dec 2026 13:10:00 +0000",
+    "image": null
+  },
+  {
     "id": "rss-76fdafa8",
     "title": "This astrophysicist\u2019s techniques could reveal the very first stars",
     "summary": "Seiji Fujimoto arrived in Copenhagen in the middle of winter in 2019, just before the outbreak of the covid-19 pandemic. With only a few hours of sunlight a day, it was an unnerving transition from his home in Japan. \u201cI was very scared,\u201d he says.",
@@ -1922,6 +2031,36 @@
     "tags": [],
     "category": "Research",
     "published_date": "Wed, 23 Dec 2026 10:00:00 +0000",
+    "image": null
+  },
+  {
+    "id": "rss-b8db9f7a",
+    "title": "Animating worlds",
+    "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+    "bullets": [],
+    "why_it_matters": "",
+    "source": "OpenAI Blog",
+    "url": "https://openai.com/index/animating-worlds",
+    "tags": [],
+    "category": "AI Models",
+    "published_date": "Wed, 23 Dec 2026 00:00:00 GMT",
+    "image": null
+  },
+  {
+    "id": "rss-77d701e9",
+    "title": "A Sonnet for Another Machine",
+    "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+    "bullets": [],
+    "why_it_matters": "",
+    "source": "OpenAI Blog",
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "tags": [
+      "agents",
+      "alignment",
+      "OpenAI"
+    ],
+    "category": "AI Policy",
+    "published_date": "Wed, 23 Dec 2026 00:00:00 GMT",
     "image": null
   },
   {
@@ -4188,160 +4327,6 @@
     "tags": [],
     "category": "AI Startups",
     "published_date": "Wed, 15 Jul 2026 18:06:05 +0000",
-    "image": null
-  },
-  {
-    "id": "rss-be5f4e77",
-    "title": "Thinking Machines amps up its bet against one-size-fits-all AI with its first open model, Inkling",
-    "summary": "It's the company's first public proof point after a year and a half spent building AI infrastructure largely out of public view.",
-    "bullets": [],
-    "why_it_matters": "",
-    "source": "TechCrunch AI",
-    "url": "https://techcrunch.com/2026/07/15/thinking-machines-amps-up-its-bet-against-one-size-fits-all-ai-with-its-first-open-model-inkling/",
-    "tags": [],
-    "category": "AI Startups",
-    "published_date": "Wed, 15 Jul 2026 18:04:06 +0000",
-    "image": null
-  },
-  {
-    "id": "rss-534a0446",
-    "title": "What building Shippy taught us about building agents",
-    "summary": "",
-    "bullets": [],
-    "why_it_matters": "",
-    "source": "Hugging Face Blog",
-    "url": "https://huggingface.co/blog/allenai/shippy-tech-blog",
-    "tags": [
-      "agents"
-    ],
-    "category": "AI Tools",
-    "published_date": "Wed, 15 Jul 2026 17:29:41 GMT",
-    "image": null
-  },
-  {
-    "id": "rss-6bf98bfe",
-    "title": "Model Routing Is Simple. Until It Isn\u2019t.",
-    "summary": "",
-    "bullets": [],
-    "why_it_matters": "",
-    "source": "Hugging Face Blog",
-    "url": "https://huggingface.co/blog/ibm-research/model-routing-is-simple-until-it-isnt",
-    "tags": [],
-    "category": "AI Tools",
-    "published_date": "Wed, 15 Jul 2026 17:27:01 GMT",
-    "image": null
-  },
-  {
-    "id": "rss-0081d2e6",
-    "title": "Meet GPT-Red: an LLM super-hacker OpenAI built to make its models safer",
-    "summary": "OpenAI has built an LLM super-hacker called GPT-Red that it uses as a sparring partner to help its other models boost their defenses against cyberattacks. Last week the company released the latest version of its flagship LLM, GPT-5.6.",
-    "bullets": [],
-    "why_it_matters": "",
-    "source": "MIT Tech Review",
-    "url": "https://www.technologyreview.com/2026/07/15/1140514/meet-gpt-red-an-llm-super-hacker-openai-built-to-make-its-models-safer/",
-    "tags": [
-      "GPT",
-      "LLM",
-      "OpenAI"
-    ],
-    "category": "AI Models",
-    "published_date": "Wed, 15 Jul 2026 17:09:37 +0000",
-    "image": null
-  },
-  {
-    "id": "rss-5c918f53",
-    "title": "The Download: a useful quantum machine and a record-breaking subsea tunnel",
-    "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology.",
-    "bullets": [],
-    "why_it_matters": "",
-    "source": "MIT Tech Review",
-    "url": "https://www.technologyreview.com/2026/07/15/1140498/the-download-useful-quantum-computer-subsea-tunnel/",
-    "tags": [],
-    "category": "Research",
-    "published_date": "Wed, 15 Jul 2026 12:10:00 +0000",
-    "image": null
-  },
-  {
-    "id": "rss-817e2aed",
-    "title": "The US is advancing AI safety through state and federal action",
-    "summary": "OpenAI outlines a \u201creverse federalism\u201d approach to AI governance, where state laws help build a national framework for safe, democratic AI.",
-    "bullets": [],
-    "why_it_matters": "",
-    "source": "OpenAI Blog",
-    "url": "https://openai.com/index/advancing-ai-safety-through-state-and-federal-action",
-    "tags": [
-      "safety",
-      "OpenAI"
-    ],
-    "category": "AI Policy",
-    "published_date": "Wed, 15 Jul 2026 12:00:00 GMT",
-    "image": null
-  },
-  {
-    "id": "rss-5ea0a635",
-    "title": "GPT-Red: Unlocking Self-Improvement for Robustness",
-    "summary": "Explore GPT-Red, OpenAI\u2019s automated red teaming system that uses self-play to improve AI safety, alignment, and prompt injection robustness.",
-    "bullets": [],
-    "why_it_matters": "",
-    "source": "OpenAI Blog",
-    "url": "https://openai.com/index/unlocking-self-improvement-gpt-red",
-    "tags": [
-      "GPT",
-      "safety",
-      "alignment",
-      "OpenAI"
-    ],
-    "category": "AI Policy",
-    "published_date": "Wed, 15 Jul 2026 10:00:00 GMT",
-    "image": null
-  },
-  {
-    "id": "rss-28e622f5",
-    "title": "OpenAI researcher Miles Wang in talks to launch AI drug discovery startup valued at $2B",
-    "summary": "The funding discussions point to investor interest in applying AI to make breakthroughs in life sciences.",
-    "bullets": [],
-    "why_it_matters": "",
-    "source": "TechCrunch AI",
-    "url": "https://techcrunch.com/2026/07/14/openai-researcher-miles-wang-in-talks-to-launch-ai-drug-discovery-startup-valued-at-2b/",
-    "tags": [
-      "startups",
-      "funding",
-      "OpenAI"
-    ],
-    "category": "AI Startups",
-    "published_date": "Wed, 15 Jul 2026 00:27:04 +0000",
-    "image": null
-  },
-  {
-    "id": "rss-1c1d8c15",
-    "title": "OpenAI updates its Agents SDK to help enterprises build safer, more capable agents",
-    "summary": "OpenAI has expanded the capabilities of its agent-building toolkit, as agentic AI continues to grow in popularity.",
-    "bullets": [],
-    "why_it_matters": "",
-    "source": "TechCrunch AI",
-    "url": "https://techcrunch.com/2026/04/15/openai-updates-its-agents-sdk-to-help-enterprises-build-safer-more-capable-agents/",
-    "tags": [
-      "agents",
-      "OpenAI"
-    ],
-    "category": "AI Tools",
-    "published_date": "Wed, 15 Apr 2026 19:28:36 +0000",
-    "image": null
-  },
-  {
-    "id": "rss-696d03a5",
-    "title": "Hightouch reaches $100M ARR fueled by marketing tools powered by AI",
-    "summary": "The startup says it grew its ARR by $70 million in just 20 months after launching an AI agent platform for marketers.",
-    "bullets": [],
-    "why_it_matters": "",
-    "source": "TechCrunch AI",
-    "url": "https://techcrunch.com/2026/04/15/hightouch-reaches-100m-arr-fueled-by-marketing-tools-powered-by-ai/",
-    "tags": [
-      "agents",
-      "startups"
-    ],
-    "category": "AI Tools",
-    "published_date": "Wed, 15 Apr 2026 18:55:12 +0000",
     "image": null
   }
 ]
