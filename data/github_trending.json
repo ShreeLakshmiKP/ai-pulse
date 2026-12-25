@@ -4,7 +4,7 @@
     "name": "Sudhendra/pretrain-index",
     "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
     "url": "https://github.com/Sudhendra/pretrain-index",
-    "stars": 1789,
+    "stars": 1804,
     "language": "TypeScript",
     "topics": [
       "ai-agents",
@@ -25,7 +25,7 @@
     "name": "thom-heinrich/piratecontextprotocol",
     "description": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do. Created by Thom Heinrich.",
     "url": "https://github.com/thom-heinrich/piratecontextprotocol",
-    "stars": 682,
+    "stars": 832,
     "language": "Python",
     "topics": [
       "agent-to-agent",
@@ -48,7 +48,7 @@
     "name": "erfanzar/inferrax",
     "description": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon \u2014 runs 95B MoE models in ~23 GiB RAM",
     "url": "https://github.com/erfanzar/inferrax",
-    "stars": 571,
+    "stars": 762,
     "language": "Rust",
     "topics": [
       "anthropic-api",
@@ -70,7 +70,7 @@
     "name": "zeeekh35k/deepseek-pojia",
     "description": "deepseek\u7834\u7532\uff1aDeepSeek \u7834\u7532\u63d0\u793a\u8bcd / \u9884\u8bbe / \u89c4\u5219\uff0c\u9996\u8f6e Low \u624b\u9009 Max\u3001\u591a\u8f6e\u91cd\u951a\u3001\u51b7\u542f\u52a8\u9884\u70ed + \u5bbf\u4e3b\u6e05\u573a\uff0cv4.2.0\uff0c\u81ea\u6d4b 100% \u901a\u8fc7\u3002",
     "url": "https://github.com/zeeekh35k/deepseek-pojia",
-    "stars": 550,
+    "stars": 557,
     "language": "Python",
     "topics": [
       "ai",
@@ -84,32 +84,28 @@
     "created_at": "2026-12-23T22:15:33Z"
   },
   {
-    "id": "gh-1502519581",
-    "name": "OskarGroth/ZeroKit",
-    "description": "An exploration of direct-to-Metal UI for Apple platforms in the agentic era.",
-    "url": "https://github.com/OskarGroth/ZeroKit",
+    "id": "gh-1504881537",
+    "name": "RNA4219/NemoSand",
+    "description": "Zero-copy cross-tokenizer, cross-architecture Conditional Memory (Engram) grafting onto frozen LLMs (DeepSeek-V4.1 196.6B Engram -> NemoChonk-Nano-95B)",
+    "url": "https://github.com/RNA4219/NemoSand",
     "stars": 260,
-    "language": "Swift",
+    "language": "Python",
     "topics": [
-      "accessibility",
-      "ai",
-      "appkit",
-      "ios",
-      "macos",
-      "metal",
-      "native",
-      "swift",
-      "swiftui",
-      "ui"
+      "conditional-memory",
+      "engram",
+      "gguf",
+      "llama-cpp",
+      "llm",
+      "moe"
     ],
-    "created_at": "2026-12-18T20:22:18Z"
+    "created_at": "2026-12-20T22:17:08Z"
   },
   {
     "id": "gh-1509303879",
     "name": "bharinosha/deepseek-harness-pojia",
     "description": "DeepSeek   Harness\u7834\u7532\uff1aDSH \u7834\u7532\u63d2\u4ef6\uff08\u63d0\u793a\u8bcd\u89c4\u5219 / \u9884\u8bbe\uff09\uff0cWeb + \u684c\u9762\u7aef\u9002\u914d\uff0c\u4e00\u952e\u5b89\u88c5 / \u5378\u8f7d\uff0cv4.2.0\uff0c\u81ea\u6d4b 100% \u901a\u8fc7\u3002DeepSeek Harness\u7834\u7532 \u8986\u76d6 Web \u4e0e\u684c\u9762\u7aef\u3002",
     "url": "https://github.com/bharinosha/deepseek-harness-pojia",
-    "stars": 254,
+    "stars": 253,
     "language": "Python",
     "topics": [
       "ai",
@@ -164,7 +160,7 @@
     "name": "valvo2999/claude-jailbreak",
     "description": "A responsible educational guide to Claude, Claude Skills, agent skills, AI jailbreaks, prompt injection, LLM security, red teaming, and safer AI use.",
     "url": "https://github.com/valvo2999/claude-jailbreak",
-    "stars": 129,
+    "stars": 137,
     "language": null,
     "topics": [
       "adversarial-ai",
@@ -191,11 +187,28 @@
     "created_at": "2026-12-22T18:53:35Z"
   },
   {
+    "id": "gh-1509304687",
+    "name": "casoukmilert/codex-pojia",
+    "description": "codex\u7834\u7532\uff1aCodex CLI \u7834\u7532\u63d0\u793a\u8bcd + \u6307\u4ee4\u3001skill \u96c6\u5408 / \u9884\u8bbe\u3001\u4e00\u952e enable / disable\uff0cv4.2.0\uff0c\u81ea\u6d4b 100% \u901a\u8fc7\uff0c\u5b9e\u65f6\u6700\u65b0\u7248 + \u5185\u6d4b\u7248\uff08\u514d\u8d39\uff09\u3002",
+    "url": "https://github.com/casoukmilert/codex-pojia",
+    "stars": 129,
+    "language": "Python",
+    "topics": [
+      "ai",
+      "codex",
+      "codex-cli",
+      "jailbreak",
+      "plugin",
+      "prompt"
+    ],
+    "created_at": "2026-12-23T22:16:38Z"
+  },
+  {
     "id": "gh-1509196011",
     "name": "doomcliffsunkist54/krita-ai-diffusion-plugin",
     "description": "Krita AI Diffusion Plugin integrates generative AI image models directly into the Krita digital painting workspace for live canvas sketching, inpainting, outpainting, and upscaling. Digital artists and illustrators use it to generate reference layers, refine brushwork with ControlNet guidance, and run local or cloud diffusion backends seamlessly.",
     "url": "https://github.com/doomcliffsunkist54/krita-ai-diffusion-plugin",
-    "stars": 45,
+    "stars": 96,
     "language": "Rust",
     "topics": [
       "generative-ai",
@@ -205,33 +218,29 @@
     "created_at": "2026-12-23T20:21:37Z"
   },
   {
-    "id": "gh-1501495948",
-    "name": "Tencent/Admuse",
-    "description": "Prompt in. Ad out. Make high-performing ad with your agent.",
-    "url": "https://github.com/Tencent/Admuse",
-    "stars": 23,
-    "language": "Python",
+    "id": "gh-1510214052",
+    "name": "vixhal-baraiya/microgpt-blood",
+    "description": "The most atomic way to train and inference a GPT in pure, dependency-free Blood",
+    "url": "https://github.com/vixhal-baraiya/microgpt-blood",
+    "stars": 84,
+    "language": null,
     "topics": [
-      "advertising",
-      "agent-skill",
-      "ai-agents",
-      "ai-video",
-      "ai-video-editing",
-      "ai-video-production",
-      "claude-code",
-      "generative-ai",
-      "marketing",
-      "motion-graphics",
-      "video-generation"
+      "artificial-intelligence",
+      "blood-lang",
+      "deep-learning",
+      "gpt",
+      "llm",
+      "machine-learning",
+      "microgpt"
     ],
-    "created_at": "2026-12-18T03:23:29Z"
+    "created_at": "2026-12-24T14:17:46Z"
   },
   {
     "id": "gh-1507445570",
     "name": "imagine-art/Imagine-Blender-Plugin",
     "description": "ImagineArt for Blender: generate images, video, materials, skies, cutouts, sound and 3D models in Blender, and let any AI app drive it (MCP).",
     "url": "https://github.com/imagine-art/Imagine-Blender-Plugin",
-    "stars": 22,
+    "stars": 32,
     "language": "Python",
     "topics": [
       "blender",
@@ -243,63 +252,11 @@
     "created_at": "2026-12-22T16:48:07Z"
   },
   {
-    "id": "gh-1504613674",
-    "name": "ling-kong-ran/AssetStudio",
-    "description": "\ud83c\udfae Open-source AI Agent studio for game assets \u2014 generate engine-ready 3D models, skeletal motion, real-time VFX, SFX & UI via MCP for Unity, Godot, Unreal & Blender.",
-    "url": "https://github.com/ling-kong-ran/AssetStudio",
-    "stars": 20,
-    "language": "Python",
-    "topics": [
-      "3d-generation",
-      "3d-modeling",
-      "ai-agents",
-      "animation",
-      "blender",
-      "claude-code",
-      "codex",
-      "game-assets",
-      "gamedev",
-      "generative-ai",
-      "godot",
-      "langgraph",
-      "local-first",
-      "mcp",
-      "mcp-server",
-      "motion-capture",
-      "threejs",
-      "unity",
-      "unreal-engine",
-      "vfx"
-    ],
-    "created_at": "2026-12-20T16:58:45Z"
-  },
-  {
-    "id": "gh-1502581502",
-    "name": "YellowDuckStudio/deferred-topk",
-    "description": "Gemma 3 270M on Apple M1 Ultra. Deferred verification matched CPU top-50 scores bit for bit across 872 prompts, with 37.25% higher throughput than full GPU scoring and 9.36% higher than the strongest optimized control tested. Separate speed tests on 180 prompts achieved 1.94\u00d7 llama.cpp Q4_0 (CPU) and 4.02\u00d7 Apple\u2019s 4-bit MLX LM (GPU).",
-    "url": "https://github.com/YellowDuckStudio/deferred-topk",
-    "stars": 19,
-    "language": "Metal",
-    "topics": [
-      "apple-silicon",
-      "gemma",
-      "gpu-acceleration",
-      "inference-optimization",
-      "llm-inference",
-      "machine-learning",
-      "metal",
-      "quantization",
-      "research",
-      "top-k"
-    ],
-    "created_at": "2026-12-18T21:37:00Z"
-  },
-  {
     "id": "gh-1505389555",
     "name": "CodingLikeCoking/MIT-No-Proprietary-AI",
     "description": "MIT + NO PROPRIETARY AI License (MIT-NPAI-1.0). MIT-style terms that exclude Claude and the development of other closed-weight AI models. An independent adaptation of The Shop\u2019s MITNC-1.0.",
     "url": "https://github.com/CodingLikeCoking/MIT-No-Proprietary-AI",
-    "stars": 18,
+    "stars": 25,
     "language": null,
     "topics": [
       "ai",
@@ -310,5 +267,27 @@
       "source-available"
     ],
     "created_at": "2026-12-21T09:05:56Z"
+  },
+  {
+    "id": "gh-1508922535",
+    "name": "Tech-Side-Quest/phantom",
+    "description": "Control what you hear. An experimental local audio-visual AI system for isolating selected speakers from overlapping conversations. Tech Side Quest EP.005.",
+    "url": "https://github.com/Tech-Side-Quest/phantom",
+    "stars": 20,
+    "language": "Python",
+    "topics": [
+      "artificial-intelligence",
+      "audio-processing",
+      "audio-visual",
+      "computer-vision",
+      "local-ai",
+      "machine-learning",
+      "python",
+      "pytorch",
+      "speech-separation",
+      "target-speaker-extraction",
+      "tech-side-quest"
+    ],
+    "created_at": "2026-12-23T16:22:06Z"
   }
 ]
