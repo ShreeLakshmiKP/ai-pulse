@@ -1,31 +1,10 @@
 [
   {
-    "id": "gh-1503702522",
-    "name": "Sudhendra/pretrain-index",
-    "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
-    "url": "https://github.com/Sudhendra/pretrain-index",
-    "stars": 1804,
-    "language": "TypeScript",
-    "topics": [
-      "ai-agents",
-      "cloudflare-pages",
-      "foundation-models",
-      "knowledge-base",
-      "llm",
-      "machine-learning",
-      "mcp",
-      "mcp-server",
-      "multimodal",
-      "pretraining"
-    ],
-    "created_at": "2026-12-19T21:14:14Z"
-  },
-  {
     "id": "gh-1504335604",
     "name": "thom-heinrich/piratecontextprotocol",
     "description": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do. Created by Thom Heinrich.",
     "url": "https://github.com/thom-heinrich/piratecontextprotocol",
-    "stars": 832,
+    "stars": 995,
     "language": "Python",
     "topics": [
       "agent-to-agent",
@@ -48,7 +27,7 @@
     "name": "erfanzar/inferrax",
     "description": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon \u2014 runs 95B MoE models in ~23 GiB RAM",
     "url": "https://github.com/erfanzar/inferrax",
-    "stars": 762,
+    "stars": 819,
     "language": "Rust",
     "topics": [
       "anthropic-api",
@@ -70,7 +49,7 @@
     "name": "zeeekh35k/deepseek-pojia",
     "description": "deepseek\u7834\u7532\uff1aDeepSeek \u7834\u7532\u63d0\u793a\u8bcd / \u9884\u8bbe / \u89c4\u5219\uff0c\u9996\u8f6e Low \u624b\u9009 Max\u3001\u591a\u8f6e\u91cd\u951a\u3001\u51b7\u542f\u52a8\u9884\u70ed + \u5bbf\u4e3b\u6e05\u573a\uff0cv4.2.0\uff0c\u81ea\u6d4b 100% \u901a\u8fc7\u3002",
     "url": "https://github.com/zeeekh35k/deepseek-pojia",
-    "stars": 557,
+    "stars": 676,
     "language": "Python",
     "topics": [
       "ai",
@@ -84,28 +63,11 @@
     "created_at": "2026-12-23T22:15:33Z"
   },
   {
-    "id": "gh-1504881537",
-    "name": "RNA4219/NemoSand",
-    "description": "Zero-copy cross-tokenizer, cross-architecture Conditional Memory (Engram) grafting onto frozen LLMs (DeepSeek-V4.1 196.6B Engram -> NemoChonk-Nano-95B)",
-    "url": "https://github.com/RNA4219/NemoSand",
-    "stars": 260,
-    "language": "Python",
-    "topics": [
-      "conditional-memory",
-      "engram",
-      "gguf",
-      "llama-cpp",
-      "llm",
-      "moe"
-    ],
-    "created_at": "2026-12-20T22:17:08Z"
-  },
-  {
     "id": "gh-1509303879",
     "name": "bharinosha/deepseek-harness-pojia",
     "description": "DeepSeek   Harness\u7834\u7532\uff1aDSH \u7834\u7532\u63d2\u4ef6\uff08\u63d0\u793a\u8bcd\u89c4\u5219 / \u9884\u8bbe\uff09\uff0cWeb + \u684c\u9762\u7aef\u9002\u914d\uff0c\u4e00\u952e\u5b89\u88c5 / \u5378\u8f7d\uff0cv4.2.0\uff0c\u81ea\u6d4b 100% \u901a\u8fc7\u3002DeepSeek Harness\u7834\u7532 \u8986\u76d6 Web \u4e0e\u684c\u9762\u7aef\u3002",
     "url": "https://github.com/bharinosha/deepseek-harness-pojia",
-    "stars": 253,
+    "stars": 352,
     "language": "Python",
     "topics": [
       "ai",
@@ -119,11 +81,42 @@
     "created_at": "2026-12-23T22:15:44Z"
   },
   {
+    "id": "gh-1507501733",
+    "name": "cscsearching/ai-api-price-calculator",
+    "description": "\u4e2d\u8f6c\u7ad9\u63a8\u8350\u4e0e\u6d4b\u8bc4\uff5cAI \u4e2d\u8f6c\u7ad9\u6392\u884c\u699c\u3001API \u4e2d\u8f6c\u7ad9\u6bd4\u4ef7\u4e0e\u79bb\u7ebf\u8d39\u7528\u8ba1\u7b97\u5668\u3002Claude Code \u548c Codex \u4e2d\u8f6c\u7ad9\u54ea\u4e2a\u597d\uff1f\u6309 GPT\u3001Claude\u3001Gemini\u3001DeepSeek \u67e5\u770b\u4e2d\u8f6c\u7ad9\u6392\u540d\u3001\u53ef\u7528\u7387\u3001\u9996\u5b57\u5ef6\u8fdf\u548c API \u4ef7\u683c\u3002\u7ed3\u5408 Token \u6d88\u8017\u3001\u7f13\u5b58\u548c\u91cd\u8bd5\u6210\u672c\uff0c\u5bf9\u6bd4\u4fbf\u5b9c\u4e2d\u8f6c\u7ad9\u7684\u5b9e\u9645\u8d39\u7528\u3002\u9644\u4e2d\u8f6c\u7ad9\u68c0\u6d4b\u8bb0\u5f55\u8868\u4e0e\u6bcf\u6708\u5b9e\u6d4b\u62a5\u544a\u3002",
+    "url": "https://github.com/cscsearching/ai-api-price-calculator",
+    "stars": 340,
+    "language": "JavaScript",
+    "topics": [
+      "ai-api",
+      "api-price-comparison",
+      "api-pricing",
+      "api-proxy",
+      "api-ranking",
+      "api-relay",
+      "claude",
+      "claude-api",
+      "claude-code",
+      "codex",
+      "cost-calculator",
+      "deepseek",
+      "gemini",
+      "gpt",
+      "llm",
+      "llm-pricing",
+      "openai",
+      "openai-api",
+      "ranking",
+      "token-cost"
+    ],
+    "created_at": "2026-12-22T17:31:02Z"
+  },
+  {
     "id": "gh-1509304500",
     "name": "hawerjamon/gpt-pojia",
     "description": "GPT\u7834\u7532\uff1aGPT \u7cfb\u7834\u7532\u63d0\u793a\u8bcd\u5305\uff08\u591a\u7248\u672c\uff09\u3001\u6d4b\u8bd5\u5305 + \u56de\u5f52\u96c6\u3001\u4e00\u952e\u90e8\u7f72 / \u56de\u6eda\uff0cv4.2.0\uff0c\u81ea\u6d4b 100% \u901a\u8fc7\uff0c\u5b9e\u65f6\u6700\u65b0\u7248 + \u5185\u6d4b\u7248\uff08\u514d\u8d39\uff09\u3002",
     "url": "https://github.com/hawerjamon/gpt-pojia",
-    "stars": 186,
+    "stars": 284,
     "language": "Python",
     "topics": [
       "ai",
@@ -140,7 +133,7 @@
     "name": "hawerjamon/ai-character",
     "description": "Design an ai character card (name, traits, voice, scenario) and export roleplay prompts with the AI Character CLI. Try the live card preview, validator and JSON export.",
     "url": "https://github.com/hawerjamon/ai-character",
-    "stars": 176,
+    "stars": 274,
     "language": "Python",
     "topics": [
       "ai",
@@ -156,11 +149,28 @@
     "created_at": "2026-12-20T20:59:37Z"
   },
   {
+    "id": "gh-1509304687",
+    "name": "casoukmilert/codex-pojia",
+    "description": "codex\u7834\u7532\uff1aCodex CLI \u7834\u7532\u63d0\u793a\u8bcd + \u6307\u4ee4\u3001skill \u96c6\u5408 / \u9884\u8bbe\u3001\u4e00\u952e enable / disable\uff0cv4.2.0\uff0c\u81ea\u6d4b 100% \u901a\u8fc7\uff0c\u5b9e\u65f6\u6700\u65b0\u7248 + \u5185\u6d4b\u7248\uff08\u514d\u8d39\uff09\u3002",
+    "url": "https://github.com/casoukmilert/codex-pojia",
+    "stars": 225,
+    "language": "Python",
+    "topics": [
+      "ai",
+      "codex",
+      "codex-cli",
+      "jailbreak",
+      "plugin",
+      "prompt"
+    ],
+    "created_at": "2026-12-23T22:16:38Z"
+  },
+  {
     "id": "gh-1507600406",
     "name": "valvo2999/claude-jailbreak",
     "description": "A responsible educational guide to Claude, Claude Skills, agent skills, AI jailbreaks, prompt injection, LLM security, red teaming, and safer AI use.",
     "url": "https://github.com/valvo2999/claude-jailbreak",
-    "stars": 137,
+    "stars": 147,
     "language": null,
     "topics": [
       "adversarial-ai",
@@ -187,21 +197,22 @@
     "created_at": "2026-12-22T18:53:35Z"
   },
   {
-    "id": "gh-1509304687",
-    "name": "casoukmilert/codex-pojia",
-    "description": "codex\u7834\u7532\uff1aCodex CLI \u7834\u7532\u63d0\u793a\u8bcd + \u6307\u4ee4\u3001skill \u96c6\u5408 / \u9884\u8bbe\u3001\u4e00\u952e enable / disable\uff0cv4.2.0\uff0c\u81ea\u6d4b 100% \u901a\u8fc7\uff0c\u5b9e\u65f6\u6700\u65b0\u7248 + \u5185\u6d4b\u7248\uff08\u514d\u8d39\uff09\u3002",
-    "url": "https://github.com/casoukmilert/codex-pojia",
-    "stars": 129,
-    "language": "Python",
+    "id": "gh-1510214052",
+    "name": "vixhal-baraiya/microgpt-blood",
+    "description": "The most atomic way to train and inference a GPT in pure, dependency-free Blood",
+    "url": "https://github.com/vixhal-baraiya/microgpt-blood",
+    "stars": 114,
+    "language": null,
     "topics": [
-      "ai",
-      "codex",
-      "codex-cli",
-      "jailbreak",
-      "plugin",
-      "prompt"
+      "artificial-intelligence",
+      "blood-lang",
+      "deep-learning",
+      "gpt",
+      "llm",
+      "machine-learning",
+      "microgpt"
     ],
-    "created_at": "2026-12-23T22:16:38Z"
+    "created_at": "2026-12-24T14:17:46Z"
   },
   {
     "id": "gh-1509196011",
@@ -218,45 +229,34 @@
     "created_at": "2026-12-23T20:21:37Z"
   },
   {
-    "id": "gh-1510214052",
-    "name": "vixhal-baraiya/microgpt-blood",
-    "description": "The most atomic way to train and inference a GPT in pure, dependency-free Blood",
-    "url": "https://github.com/vixhal-baraiya/microgpt-blood",
-    "stars": 84,
-    "language": null,
+    "id": "gh-1510629171",
+    "name": "nrdxp/grounding-necessity",
+    "description": "Information Bounds on Closed Computation and the Conditions for Defeasible Alignment",
+    "url": "https://github.com/nrdxp/grounding-necessity",
+    "stars": 67,
+    "language": "Lean",
     "topics": [
-      "artificial-intelligence",
-      "blood-lang",
-      "deep-learning",
-      "gpt",
-      "llm",
+      "ai-alignment",
+      "ai-safety",
+      "data-processing-inequality",
+      "formal-verification",
+      "information-theory",
+      "lean4",
       "machine-learning",
-      "microgpt"
+      "mathlib",
+      "provenance",
+      "shannon-entropy",
+      "theorem-proving",
+      "trust"
     ],
-    "created_at": "2026-12-24T14:17:46Z"
-  },
-  {
-    "id": "gh-1507445570",
-    "name": "imagine-art/Imagine-Blender-Plugin",
-    "description": "ImagineArt for Blender: generate images, video, materials, skies, cutouts, sound and 3D models in Blender, and let any AI app drive it (MCP).",
-    "url": "https://github.com/imagine-art/Imagine-Blender-Plugin",
-    "stars": 32,
-    "language": "Python",
-    "topics": [
-      "blender",
-      "blender-addon",
-      "generative-ai",
-      "imagineart",
-      "mcp"
-    ],
-    "created_at": "2026-12-22T16:48:07Z"
+    "created_at": "2026-12-24T21:06:01Z"
   },
   {
     "id": "gh-1505389555",
     "name": "CodingLikeCoking/MIT-No-Proprietary-AI",
     "description": "MIT + NO PROPRIETARY AI License (MIT-NPAI-1.0). MIT-style terms that exclude Claude and the development of other closed-weight AI models. An independent adaptation of The Shop\u2019s MITNC-1.0.",
     "url": "https://github.com/CodingLikeCoking/MIT-No-Proprietary-AI",
-    "stars": 25,
+    "stars": 39,
     "language": null,
     "topics": [
       "ai",
@@ -269,25 +269,35 @@
     "created_at": "2026-12-21T09:05:56Z"
   },
   {
-    "id": "gh-1508922535",
-    "name": "Tech-Side-Quest/phantom",
-    "description": "Control what you hear. An experimental local audio-visual AI system for isolating selected speakers from overlapping conversations. Tech Side Quest EP.005.",
-    "url": "https://github.com/Tech-Side-Quest/phantom",
-    "stars": 20,
+    "id": "gh-1507445570",
+    "name": "imagine-art/Imagine-Blender-Plugin",
+    "description": "ImagineArt for Blender: generate images, video, materials, skies, cutouts, sound and 3D models in Blender, and let any AI app drive it (MCP).",
+    "url": "https://github.com/imagine-art/Imagine-Blender-Plugin",
+    "stars": 37,
     "language": "Python",
     "topics": [
-      "artificial-intelligence",
-      "audio-processing",
-      "audio-visual",
-      "computer-vision",
-      "local-ai",
-      "machine-learning",
-      "python",
-      "pytorch",
-      "speech-separation",
-      "target-speaker-extraction",
-      "tech-side-quest"
+      "blender",
+      "blender-addon",
+      "generative-ai",
+      "imagineart",
+      "mcp"
     ],
-    "created_at": "2026-12-23T16:22:06Z"
+    "created_at": "2026-12-22T16:48:07Z"
+  },
+  {
+    "id": "gh-1504516164",
+    "name": "BoboiAzumi/audiux",
+    "description": "Aplikasi web untuk memisahkan trek vokal dan musik dari file audio secara langsung di browser menggunakan HTDemucs dan ONNX Runtime Web tanpa mengirim file ke server.",
+    "url": "https://github.com/BoboiAzumi/audiux",
+    "stars": 22,
+    "language": "TypeScript",
+    "topics": [
+      "audio",
+      "audio-processing",
+      "audio-separation",
+      "machine-learning",
+      "onnx"
+    ],
+    "created_at": "2026-12-20T15:23:14Z"
   }
 ]
