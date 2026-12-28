@@ -1,182 +1,182 @@
 [
   {
-    "id": "hn-51061881",
-    "title": "Tell HN: Everyone is building something and no one is using anything",
-    "url": "https://news.ycombinator.com/item?id=51061881",
-    "points": 1701,
-    "comments": 1221,
+    "id": "hn-51080837",
+    "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+    "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+    "points": 2013,
+    "comments": 570,
     "source": "Hacker News",
-    "published_date": "2026-12-26T15:10:46Z"
+    "published_date": "2026-12-28T02:32:15Z"
   },
   {
-    "id": "hn-51062875",
-    "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-    "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-    "points": 1072,
-    "comments": 415,
+    "id": "hn-51083345",
+    "title": "I'm Exhausted",
+    "url": "https://news.ycombinator.com/item?id=51083345",
+    "points": 1517,
+    "comments": 605,
     "source": "Hacker News",
-    "published_date": "2026-12-26T16:19:19Z"
+    "published_date": "2026-12-28T07:38:47Z"
   },
   {
-    "id": "hn-51062162",
-    "title": "If using Opus 5.6, check your projects and skills with a different provider",
-    "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
-    "points": 595,
-    "comments": 305,
+    "id": "hn-51080048",
+    "title": "M4 Max on Linux: up to 2.8\u00d7 the battery life",
+    "url": "https://axxzywastaken.github.io/aurora-feed/",
+    "points": 643,
+    "comments": 323,
     "source": "Hacker News",
-    "published_date": "2026-12-26T15:33:02Z"
+    "published_date": "2026-12-28T00:56:44Z"
   },
   {
-    "id": "hn-51063238",
-    "title": "Ask HN: What is with the whole stop reading code posts?",
-    "url": "https://news.ycombinator.com/item?id=51063238",
-    "points": 316,
-    "comments": 302,
+    "id": "hn-51075712",
+    "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+    "url": "http://chunkofcoal.com/posts/gpu-json/",
+    "points": 615,
+    "comments": 105,
     "source": "Hacker News",
-    "published_date": "2026-12-26T16:42:17Z"
+    "published_date": "2026-12-27T16:51:00Z"
   },
   {
-    "id": "hn-51063812",
-    "title": "Ask HN: How are you hoping to build a business in the AI era?",
-    "url": "https://news.ycombinator.com/item?id=51063812",
-    "points": 195,
-    "comments": 278,
+    "id": "hn-51079241",
+    "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+    "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+    "points": 512,
+    "comments": 361,
     "source": "Hacker News",
-    "published_date": "2026-12-26T17:23:59Z"
+    "published_date": "2026-12-27T23:05:55Z"
   },
   {
-    "id": "hn-51061126",
-    "title": "Ask HN: Why are phone networks not compromised yet?",
-    "url": "https://news.ycombinator.com/item?id=51061126",
-    "points": 181,
-    "comments": 153,
+    "id": "hn-51080871",
+    "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+    "url": "https://news.ycombinator.com/item?id=51080871",
+    "points": 312,
+    "comments": 98,
     "source": "Hacker News",
-    "published_date": "2026-12-26T14:04:54Z"
+    "published_date": "2026-12-28T02:37:09Z"
   },
   {
-    "id": "hn-51072023",
-    "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-    "url": "https://www.nippon.com/en/articles/-/58275",
-    "points": 142,
-    "comments": 95,
+    "id": "hn-51077249",
+    "title": "AI debt insurance cost surges to record level",
+    "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+    "points": 227,
+    "comments": 158,
     "source": "Hacker News",
-    "published_date": "2026-12-27T09:16:39Z"
+    "published_date": "2026-12-27T19:28:49Z"
   },
   {
-    "id": "hn-51068225",
-    "title": "US bill would require identity checks to download certain AI models",
-    "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
-    "points": 128,
-    "comments": 65,
+    "id": "hn-51079804",
+    "title": "AI in 2050: Three obsessions and a utopia",
+    "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+    "points": 164,
+    "comments": 117,
     "source": "Hacker News",
-    "published_date": "2026-12-26T23:38:35Z"
+    "published_date": "2026-12-28T00:19:36Z"
   },
   {
-    "id": "hn-51069669",
-    "title": "Ask HN: How Would AI Smell?",
-    "url": "https://news.ycombinator.com/item?id=51069669",
-    "points": 67,
-    "comments": 75,
+    "id": "hn-51080089",
+    "title": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'",
+    "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
+    "points": 156,
+    "comments": 8,
     "source": "Hacker News",
-    "published_date": "2026-12-27T02:48:26Z"
+    "published_date": "2026-12-28T01:04:18Z"
   },
   {
-    "id": "hn-51070459",
-    "title": "Intel GPU D270: Software Ready for Evolving AI Models",
-    "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-    "points": 66,
-    "comments": 27,
+    "id": "hn-51079731",
+    "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+    "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+    "points": 153,
+    "comments": 4,
     "source": "Hacker News",
-    "published_date": "2026-12-27T04:46:00Z"
+    "published_date": "2026-12-28T00:07:54Z"
   },
   {
-    "id": "hn-51060903",
-    "title": "Ask HN: When was last time AI answered you honestly \"I Don't know\"",
-    "url": "https://news.ycombinator.com/item?id=51060903",
-    "points": 60,
-    "comments": 107,
+    "id": "hn-51086663",
+    "title": "SomebodyGPT \u2013 Humans Replace AI",
+    "url": "https://somebodygpt.com/",
+    "points": 151,
+    "comments": 79,
     "source": "Hacker News",
-    "published_date": "2026-12-26T13:37:46Z"
+    "published_date": "2026-12-28T12:39:41Z"
   },
   {
-    "id": "hn-51067585",
-    "title": "Ask HN: Is your 3D printer worth the time and money?",
-    "url": "https://news.ycombinator.com/item?id=51067585",
-    "points": 55,
-    "comments": 92,
-    "source": "Hacker News",
-    "published_date": "2026-12-26T22:31:45Z"
-  },
-  {
-    "id": "hn-51067587",
-    "title": "Ask HN: What skills do you want to develop or improve in 2027?",
-    "url": "https://news.ycombinator.com/item?id=51067587",
-    "points": 47,
-    "comments": 64,
-    "source": "Hacker News",
-    "published_date": "2026-12-26T22:31:58Z"
-  },
-  {
-    "id": "hn-51060978",
-    "title": "German voice actors who fear being dubbed out of existence by AI",
-    "url": "https://www.bbc.com/news/articles/c3rrr5gdreveo",
-    "points": 34,
-    "comments": 70,
-    "source": "Hacker News",
-    "published_date": "2026-12-26T13:48:56Z"
-  },
-  {
-    "id": "hn-51066065",
-    "title": "Ask HN: Is ignoring the upcoming AI job apocalypse a rational strategy?",
-    "url": "https://news.ycombinator.com/item?id=51066065",
-    "points": 33,
-    "comments": 47,
-    "source": "Hacker News",
-    "published_date": "2026-12-26T20:14:06Z"
-  },
-  {
-    "id": "hn-51061116",
-    "title": "If AI is so good, why is no one using it?",
-    "url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
-    "points": 33,
-    "comments": 29,
-    "source": "Hacker News",
-    "published_date": "2026-12-26T14:04:26Z"
-  },
-  {
-    "id": "hn-51067649",
-    "title": "Windows to get real NVMe support",
-    "url": "https://www.osnews.com/story/147193/windows-to-finally-get-real-nvme-support/",
-    "points": 33,
-    "comments": 6,
-    "source": "Hacker News",
-    "published_date": "2026-12-26T22:38:20Z"
-  },
-  {
-    "id": "hn-51062079",
-    "title": "Attack yourself using DeepSeek API",
-    "url": "https://news.ycombinator.com/item?id=51062079",
-    "points": 29,
-    "comments": 6,
-    "source": "Hacker News",
-    "published_date": "2026-12-26T15:26:31Z"
-  },
-  {
-    "id": "hn-51066020",
-    "title": "zLLM: CPU, GPU and NVMe acceleration primitives for local LLMs (Apache-2.0",
-    "url": "https://github.com/MuhammadSadiyev/zllm",
-    "points": 27,
-    "comments": 2,
-    "source": "Hacker News",
-    "published_date": "2026-12-26T20:11:08Z"
-  },
-  {
-    "id": "hn-51065124",
-    "title": "A C++ compiler that is 40 times faster than GCC",
-    "url": "https://lemire.me/blog/2026/12/26/a-c-compiler-that-is-40-times-faster-than-gcc/",
-    "points": 26,
+    "id": "hn-51081936",
+    "title": "FM Radio Cartridge for Game Boy",
+    "url": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
+    "points": 132,
     "comments": 12,
     "source": "Hacker News",
-    "published_date": "2026-12-26T19:01:49Z"
+    "published_date": "2026-12-28T04:39:26Z"
+  },
+  {
+    "id": "hn-51083908",
+    "title": "Playing Chess with Astra and Fable",
+    "url": "https://alexandershov.github.io/playing-chess-with-astra-and-fable/",
+    "points": 117,
+    "comments": 58,
+    "source": "Hacker News",
+    "published_date": "2026-12-28T08:31:20Z"
+  },
+  {
+    "id": "hn-51077159",
+    "title": "Things AI won't do in 2027",
+    "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+    "points": 115,
+    "comments": 100,
+    "source": "Hacker News",
+    "published_date": "2026-12-27T19:18:59Z"
+  },
+  {
+    "id": "hn-51078365",
+    "title": "US AI Compute to More Than Quintuple by 2028",
+    "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
+    "points": 75,
+    "comments": 83,
+    "source": "Hacker News",
+    "published_date": "2026-12-27T21:24:28Z"
+  },
+  {
+    "id": "hn-51081490",
+    "title": "Microsoft CEO admits he's not convinced AI is improving people's lives",
+    "url": "https://www.windowscentral.com/microsoft/microsoft-ceo-admits-hes-not-convinced-ai-is-improving-peoples-lives-i-sometimes-catch-myself-wondering-whether-any-of-this-will-actually-leave-people-better-off",
+    "points": 41,
+    "comments": 5,
+    "source": "Hacker News",
+    "published_date": "2026-12-28T03:46:30Z"
+  },
+  {
+    "id": "hn-51081082",
+    "title": "Claude Desktop for Windows device checks: An analysis of Umber Finch",
+    "url": "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md",
+    "points": 39,
+    "comments": 9,
+    "source": "Hacker News",
+    "published_date": "2026-12-28T03:00:08Z"
+  },
+  {
+    "id": "hn-51087197",
+    "title": "AI will go down as the worst invention by humankind",
+    "url": "https://ivanca.github.io/ai/2026/12/28/ai-will-go-down-as-the-worst-invention-by-humankind/",
+    "points": 35,
+    "comments": 30,
+    "source": "Hacker News",
+    "published_date": "2026-12-28T13:25:04Z"
+  },
+  {
+    "id": "hn-51077529",
+    "title": "You Had No Taste Before AI",
+    "url": "https://matthewsanabria.com/posts/you-had-no-taste-before-ai/",
+    "points": 35,
+    "comments": 17,
+    "source": "Hacker News",
+    "published_date": "2026-12-27T19:57:12Z"
+  },
+  {
+    "id": "hn-51081153",
+    "title": "Solaris gets closer to sunset as Oracle ends support for all but 1 version",
+    "url": "https://www.theregister.com/os-platforms/2026/12/24/solaris-gets-closer-to-a-final-sunset-as-oracle-ends-support-for-all-but-one-version/5316873",
+    "points": 32,
+    "comments": 12,
+    "source": "Hacker News",
+    "published_date": "2026-12-28T03:07:49Z"
   }
 ]
