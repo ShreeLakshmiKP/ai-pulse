@@ -1,182 +1,182 @@
 [
   {
-    "id": "hn-51080837",
-    "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-    "url": "https://twitter.com/addyosmani/status/2137276318526148657",
-    "points": 2013,
-    "comments": 570,
+    "id": "hn-51093837",
+    "title": "Time to DeClaude",
+    "url": "https://de-claude.net/",
+    "points": 1880,
+    "comments": 464,
     "source": "Hacker News",
-    "published_date": "2026-12-28T02:32:15Z"
+    "published_date": "2026-12-28T20:36:07Z"
   },
   {
-    "id": "hn-51083345",
-    "title": "I'm Exhausted",
-    "url": "https://news.ycombinator.com/item?id=51083345",
-    "points": 1517,
-    "comments": 605,
+    "id": "hn-51093851",
+    "title": "Check if Claude Desktop's hidden device check ran on your computer",
+    "url": "https://github.com/LayoutXML/Umber-Finch-check",
+    "points": 1039,
+    "comments": 348,
     "source": "Hacker News",
-    "published_date": "2026-12-28T07:38:47Z"
+    "published_date": "2026-12-28T20:36:56Z"
   },
   {
-    "id": "hn-51080048",
-    "title": "M4 Max on Linux: up to 2.8\u00d7 the battery life",
-    "url": "https://axxzywastaken.github.io/aurora-feed/",
-    "points": 643,
-    "comments": 323,
+    "id": "hn-51097445",
+    "title": "Removing a fraud prevention test from Claude",
+    "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+    "points": 884,
+    "comments": 630,
     "source": "Hacker News",
-    "published_date": "2026-12-28T00:56:44Z"
+    "published_date": "2026-12-29T01:18:53Z"
   },
   {
-    "id": "hn-51075712",
-    "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
-    "url": "http://chunkofcoal.com/posts/gpu-json/",
-    "points": 615,
-    "comments": 105,
+    "id": "hn-51098769",
+    "title": "Every \"rogue AI\" incident was prompted to go rogue",
+    "url": "https://emeraldbook.org/news/dec-2526-2/",
+    "points": 399,
+    "comments": 201,
     "source": "Hacker News",
-    "published_date": "2026-12-27T16:51:00Z"
+    "published_date": "2026-12-29T04:13:21Z"
   },
   {
-    "id": "hn-51079241",
-    "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
-    "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
-    "points": 512,
-    "comments": 361,
+    "id": "hn-51092820",
+    "title": "Tell HN: I am still not convinced",
+    "url": "https://news.ycombinator.com/item?id=51092820",
+    "points": 293,
+    "comments": 249,
     "source": "Hacker News",
-    "published_date": "2026-12-27T23:05:55Z"
+    "published_date": "2026-12-28T19:28:44Z"
   },
   {
-    "id": "hn-51080871",
-    "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
-    "url": "https://news.ycombinator.com/item?id=51080871",
-    "points": 312,
-    "comments": 98,
+    "id": "hn-51102198",
+    "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+    "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+    "points": 287,
+    "comments": 167,
     "source": "Hacker News",
-    "published_date": "2026-12-28T02:37:09Z"
+    "published_date": "2026-12-29T11:37:46Z"
   },
   {
-    "id": "hn-51077249",
-    "title": "AI debt insurance cost surges to record level",
-    "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
-    "points": 227,
-    "comments": 158,
+    "id": "hn-51089303",
+    "title": "Magic the Gathering and D&D staff have unionized",
+    "url": "https://www.wargamer.com/magic-the-gathering/dnd-unions-landslide-victory",
+    "points": 284,
+    "comments": 118,
     "source": "Hacker News",
-    "published_date": "2026-12-27T19:28:49Z"
+    "published_date": "2026-12-28T15:43:25Z"
   },
   {
-    "id": "hn-51079804",
-    "title": "AI in 2050: Three obsessions and a utopia",
-    "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
-    "points": 164,
-    "comments": 117,
+    "id": "hn-51101985",
+    "title": "Anthropic removes Claude feature that silently scanned your devices",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+    "points": 226,
+    "comments": 84,
     "source": "Hacker News",
-    "published_date": "2026-12-28T00:19:36Z"
+    "published_date": "2026-12-29T11:12:53Z"
   },
   {
-    "id": "hn-51080089",
-    "title": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'",
-    "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
-    "points": 156,
-    "comments": 8,
+    "id": "hn-51091536",
+    "title": "Mistral AI discloses breach, asks users to rotate credentials",
+    "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+    "points": 166,
+    "comments": 27,
     "source": "Hacker News",
-    "published_date": "2026-12-28T01:04:18Z"
+    "published_date": "2026-12-28T18:06:20Z"
   },
   {
-    "id": "hn-51079731",
-    "title": "Anthropic engineer argues Claude should have conditional lethal authority",
-    "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
-    "points": 153,
-    "comments": 4,
+    "id": "hn-51099528",
+    "title": "AI is making everything sound the same",
+    "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
+    "points": 141,
+    "comments": 75,
     "source": "Hacker News",
-    "published_date": "2026-12-28T00:07:54Z"
+    "published_date": "2026-12-29T05:47:47Z"
   },
   {
-    "id": "hn-51086663",
-    "title": "SomebodyGPT \u2013 Humans Replace AI",
-    "url": "https://somebodygpt.com/",
-    "points": 151,
-    "comments": 79,
+    "id": "hn-51094636",
+    "title": "Show HN: Stem Fission, a new music source separation model",
+    "url": "https://github.com/facebookresearch/stem-fission",
+    "points": 135,
+    "comments": 36,
     "source": "Hacker News",
-    "published_date": "2026-12-28T12:39:41Z"
+    "published_date": "2026-12-28T21:28:47Z"
   },
   {
-    "id": "hn-51081936",
-    "title": "FM Radio Cartridge for Game Boy",
-    "url": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
-    "points": 132,
-    "comments": 12,
+    "id": "hn-51093891",
+    "title": "Regulators blamed brain injuries related to Six Flags' roller coaster on riders",
+    "url": "https://lamaterial.com/p/x2-six-flags-investigation",
+    "points": 129,
+    "comments": 35,
     "source": "Hacker News",
-    "published_date": "2026-12-28T04:39:26Z"
+    "published_date": "2026-12-28T20:39:24Z"
   },
   {
-    "id": "hn-51083908",
-    "title": "Playing Chess with Astra and Fable",
-    "url": "https://alexandershov.github.io/playing-chess-with-astra-and-fable/",
-    "points": 117,
-    "comments": 58,
+    "id": "hn-51092087",
+    "title": "Why is everyone excited to be unemployed?",
+    "url": "https://foal.neocities.org/post/llm_programming",
+    "points": 92,
+    "comments": 102,
     "source": "Hacker News",
-    "published_date": "2026-12-28T08:31:20Z"
+    "published_date": "2026-12-28T18:39:27Z"
   },
   {
-    "id": "hn-51077159",
-    "title": "Things AI won't do in 2027",
-    "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
-    "points": 115,
-    "comments": 100,
+    "id": "hn-51096430",
+    "title": "American companies must protect 'open-weight' AI from regulatory capture",
+    "url": "https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/",
+    "points": 87,
+    "comments": 2,
     "source": "Hacker News",
-    "published_date": "2026-12-27T19:18:59Z"
+    "published_date": "2026-12-28T23:38:45Z"
   },
   {
-    "id": "hn-51078365",
-    "title": "US AI Compute to More Than Quintuple by 2028",
-    "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
-    "points": 75,
-    "comments": 83,
-    "source": "Hacker News",
-    "published_date": "2026-12-27T21:24:28Z"
-  },
-  {
-    "id": "hn-51081490",
-    "title": "Microsoft CEO admits he's not convinced AI is improving people's lives",
-    "url": "https://www.windowscentral.com/microsoft/microsoft-ceo-admits-hes-not-convinced-ai-is-improving-peoples-lives-i-sometimes-catch-myself-wondering-whether-any-of-this-will-actually-leave-people-better-off",
-    "points": 41,
-    "comments": 5,
-    "source": "Hacker News",
-    "published_date": "2026-12-28T03:46:30Z"
-  },
-  {
-    "id": "hn-51081082",
-    "title": "Claude Desktop for Windows device checks: An analysis of Umber Finch",
-    "url": "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md",
-    "points": 39,
-    "comments": 9,
-    "source": "Hacker News",
-    "published_date": "2026-12-28T03:00:08Z"
-  },
-  {
-    "id": "hn-51087197",
-    "title": "AI will go down as the worst invention by humankind",
-    "url": "https://ivanca.github.io/ai/2026/12/28/ai-will-go-down-as-the-worst-invention-by-humankind/",
-    "points": 35,
-    "comments": 30,
-    "source": "Hacker News",
-    "published_date": "2026-12-28T13:25:04Z"
-  },
-  {
-    "id": "hn-51077529",
-    "title": "You Had No Taste Before AI",
-    "url": "https://matthewsanabria.com/posts/you-had-no-taste-before-ai/",
-    "points": 35,
+    "id": "hn-51093845",
+    "title": "Beyond the Git bottleneck: scaling Git on any server",
+    "url": "https://www.source.dev/journal/beyond-the-git-bottleneck",
+    "points": 81,
     "comments": 17,
     "source": "Hacker News",
-    "published_date": "2026-12-27T19:57:12Z"
+    "published_date": "2026-12-28T20:36:38Z"
   },
   {
-    "id": "hn-51081153",
-    "title": "Solaris gets closer to sunset as Oracle ends support for all but 1 version",
-    "url": "https://www.theregister.com/os-platforms/2026/12/24/solaris-gets-closer-to-a-final-sunset-as-oracle-ends-support-for-all-but-one-version/5316873",
-    "points": 32,
-    "comments": 12,
+    "id": "hn-51092266",
+    "title": "Claude Desktop ran hidden system checks on users' PCs",
+    "url": "https://www.neowin.net/news/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs/",
+    "points": 81,
+    "comments": 14,
     "source": "Hacker News",
-    "published_date": "2026-12-28T03:07:49Z"
+    "published_date": "2026-12-28T18:51:26Z"
+  },
+  {
+    "id": "hn-51089986",
+    "title": "Doomerism is more exhausting than AI",
+    "url": "https://news.ycombinator.com/item?id=51089986",
+    "points": 65,
+    "comments": 43,
+    "source": "Hacker News",
+    "published_date": "2026-12-28T16:29:37Z"
+  },
+  {
+    "id": "hn-51100230",
+    "title": "Ask HN: Did Anthropic succeed in their quest to become the most hated company?",
+    "url": "https://news.ycombinator.com/item?id=51100230",
+    "points": 63,
+    "comments": 34,
+    "source": "Hacker News",
+    "published_date": "2026-12-29T07:17:37Z"
+  },
+  {
+    "id": "hn-51099141",
+    "title": "Anthropic under fire for hoovering up metadata on Claude users",
+    "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+    "points": 60,
+    "comments": 1,
+    "source": "Hacker News",
+    "published_date": "2026-12-29T05:03:20Z"
+  },
+  {
+    "id": "hn-51101734",
+    "title": "UK jobs being 'devoured' by AI",
+    "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+    "points": 57,
+    "comments": 86,
+    "source": "Hacker News",
+    "published_date": "2026-12-29T10:41:16Z"
   }
 ]
