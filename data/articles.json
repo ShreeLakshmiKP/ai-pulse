@@ -177,6 +177,58 @@
     "image": null
   },
   {
+    "id": "rss-ecd9c542",
+    "title": "Job titles of the future: Neural implant trainer",
+    "summary": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS).",
+    "bullets": [],
+    "why_it_matters": "",
+    "source": "MIT Tech Review",
+    "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+    "tags": [],
+    "category": "Research",
+    "published_date": "Wed, 30 Dec 2026 10:00:00 +0000",
+    "image": null
+  },
+  {
+    "id": "rss-c3c9ba82",
+    "title": "Here are the climate highs and lows of 2026",
+    "summary": "Covering climate change in any given year requires making sense of a mishmash of advances and setbacks. We\u2019re constantly bombarded with news of technological breakthroughs, market stumbles, policy progress, and worsening climate impacts. But 2026 was a particularly whiplash-inducing year.",
+    "bullets": [],
+    "why_it_matters": "",
+    "source": "MIT Tech Review",
+    "url": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
+    "tags": [],
+    "category": "AI Policy",
+    "published_date": "Wed, 30 Dec 2026 10:00:00 +0000",
+    "image": null
+  },
+  {
+    "id": "rss-94b48976",
+    "title": "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
+    "summary": "Tuesday, January 12, 2027 Each year, MIT Technology Review publishes an annual list of the top ten breakthrough technologies that will have the greatest impact on how we live and work in the future.",
+    "bullets": [],
+    "why_it_matters": "",
+    "source": "MIT Tech Review",
+    "url": "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/",
+    "tags": [],
+    "category": "Research",
+    "published_date": "Wed, 30 Dec 2026 10:00:00 +0000",
+    "image": null
+  },
+  {
+    "id": "rss-1113fa95",
+    "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+    "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+    "bullets": [],
+    "why_it_matters": "",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+    "tags": [],
+    "category": "AI Startups",
+    "published_date": "Wed, 30 Dec 2026 00:02:26 +0000",
+    "image": null
+  },
+  {
     "id": "rss-1929c185",
     "title": "Mark Zuckerberg predicts that billions of people will have personal AI agents in five years",
     "summary": "As Meta pours billions into AI infrastructure and agents, Zuckerberg is working to convince investors that the payoff will be worth the price.",
@@ -4265,68 +4317,6 @@
     "tags": [],
     "category": "AI Tools",
     "published_date": "Wed, 16 Dec 2026 00:00:00 GMT",
-    "image": null
-  },
-  {
-    "id": "rss-86fc4744",
-    "title": "Microsoft is reportedly training salespeople to talk down OpenAI and Anthropic",
-    "summary": "Microsoft is looking to sell its in-house AI models as more efficient and cost-effective than its competitors' models.",
-    "bullets": [],
-    "why_it_matters": "",
-    "source": "TechCrunch AI",
-    "url": "https://techcrunch.com/2026/07/15/microsoft-is-reportedly-training-salespeople-to-talk-down-openai-and-anthropic/",
-    "tags": [
-      "OpenAI",
-      "Anthropic"
-    ],
-    "category": "AI Startups",
-    "published_date": "Wed, 15 Jul 2026 23:59:44 +0000",
-    "image": null
-  },
-  {
-    "id": "rss-dc315898",
-    "title": "Agentic orchestration: Enterprise AI organizations have a deployment problem, not a platform problem \u2014 and most are calling chatbots agents",
-    "summary": "Across 101 enterprises, agent orchestration is consolidating onto model-provider platforms \u2014 Anthropic\u2019s Claude leads by a wide margin \u2014 chosen for the gravity of the underlying model and judged on reliable multi-step execution.",
-    "bullets": [],
-    "why_it_matters": "",
-    "source": "VentureBeat AI",
-    "url": "https://venturebeat.com/ai/agentic-orchestration-enterprise-ai-organizations-have-a-deployment-problem-not-a-platform-problem-and-most-are-calling-chatbots-agents",
-    "tags": [
-      "Claude",
-      "agents",
-      "Anthropic"
-    ],
-    "category": "AI Models",
-    "published_date": "Wed, 15 Jul 2026 22:24:17 GMT",
-    "image": null
-  },
-  {
-    "id": "rss-c9ca9bb8",
-    "title": "Amid hardware legal battle, OpenAI releases a $230 keyboard for Codex",
-    "summary": "OpenAI, which is in the middle of a legal battle with Apple over hardware trade theft allegations, just released a light-up keyboard designed to be paired with its agentic coding app.",
-    "bullets": [],
-    "why_it_matters": "",
-    "source": "TechCrunch AI",
-    "url": "https://techcrunch.com/2026/07/15/amid-hardware-legal-battle-openai-releases-a-230-keyboard-for-codex/",
-    "tags": [
-      "agents",
-      "OpenAI"
-    ],
-    "category": "AI Tools",
-    "published_date": "Wed, 15 Jul 2026 19:41:38 +0000",
-    "image": null
-  },
-  {
-    "id": "rss-d1802f96",
-    "title": "SpaceX falls to $135 IPO price ahead of Starship launch",
-    "summary": "The stock has steadily fallen from the euphoric post-IPO high, showing that markets may be sobering up to the promises CEO Elon Musk made before and after SpaceX went public.",
-    "bullets": [],
-    "why_it_matters": "",
-    "source": "TechCrunch AI",
-    "url": "https://techcrunch.com/2026/07/15/spacex-falls-to-135-ipo-price-ahead-of-starship-launch/",
-    "tags": [],
-    "category": "AI Startups",
-    "published_date": "Wed, 15 Jul 2026 18:06:05 +0000",
     "image": null
   }
 ]
