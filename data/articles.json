@@ -177,6 +177,21 @@
     "image": null
   },
   {
+    "id": "rss-524361ee",
+    "title": "How to get the AI pop-ups in your Google Docs to go away",
+    "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+    "bullets": [],
+    "why_it_matters": "",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+    "tags": [
+      "Gemini"
+    ],
+    "category": "AI Models",
+    "published_date": "Wed, 30 Dec 2026 15:27:00 +0000",
+    "image": null
+  },
+  {
     "id": "rss-ecd9c542",
     "title": "Job titles of the future: Neural implant trainer",
     "summary": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS).",
@@ -4301,19 +4316,6 @@
     "why_it_matters": "",
     "source": "Hugging Face Blog",
     "url": "https://huggingface.co/blog/tokenizers-v1-release",
-    "tags": [],
-    "category": "AI Tools",
-    "published_date": "Wed, 16 Dec 2026 00:00:00 GMT",
-    "image": null
-  },
-  {
-    "id": "rss-991797d0",
-    "title": "How Brex is testing Daybreak to speed up security reviews",
-    "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
-    "bullets": [],
-    "why_it_matters": "",
-    "source": "OpenAI Blog",
-    "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
     "tags": [],
     "category": "AI Tools",
     "published_date": "Wed, 16 Dec 2026 00:00:00 GMT",

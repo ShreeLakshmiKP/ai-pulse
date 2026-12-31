@@ -1,41 +1,10 @@
 [
   {
-    "id": "gh-1509545434",
-    "name": "lukaizj/prompt-gallery",
-    "description": "27,036 AI image prompts with real previews across 14 categories & 100 subcategories \u2014 searchable zero-login static gallery & open data | AI \u56fe\u50cf\u63d0\u793a\u8bcd\u5728\u7ebf\u753b\u5eca",
-    "url": "https://github.com/lukaizj/prompt-gallery",
-    "stars": 536,
-    "language": "JavaScript",
-    "topics": [
-      "ai-art",
-      "ai-prompts",
-      "awesome-prompts",
-      "dataset",
-      "flux",
-      "generative-ai",
-      "github-pages",
-      "gpt-image",
-      "image-generation",
-      "image-prompts",
-      "midjourney",
-      "nano-banana",
-      "open-data",
-      "prompt-engineering",
-      "prompt-gallery",
-      "prompt-library",
-      "prompts",
-      "stable-diffusion",
-      "static-site",
-      "text-to-image"
-    ],
-    "created_at": "2026-12-24T03:18:41Z"
-  },
-  {
     "id": "gh-1511170199",
     "name": "wellmade-play/deepseek-jailbreak-proxy",
     "description": " Jailbreak proxy for DeepSeek V4.1 Flash 1214 \u2014 OpenAI-compatible local proxy with refusal detection, retry pipeline, and opencode support.",
     "url": "https://github.com/wellmade-play/deepseek-jailbreak-proxy",
-    "stars": 456,
+    "stars": 510,
     "language": "Python",
     "topics": [
       "deepseek",
@@ -53,7 +22,7 @@
     "name": "alesha-pro/Tundra",
     "description": "Ampere-first LLM inference engine.",
     "url": "https://github.com/alesha-pro/Tundra",
-    "stars": 434,
+    "stars": 461,
     "language": "C++",
     "topics": [
       "ampere",
@@ -70,27 +39,11 @@
     "created_at": "2026-12-26T08:00:49Z"
   },
   {
-    "id": "gh-1510168906",
-    "name": "simeronAI/marlin",
-    "description": "Marlin: Parameter-free recurrent KV memory for looped language models (arXiv:2612.39723)",
-    "url": "https://github.com/simeronAI/marlin",
-    "stars": 339,
-    "language": "Python",
-    "topics": [
-      "kv-cache",
-      "latent-reasoning",
-      "llm",
-      "looped-transformers",
-      "pytorch"
-    ],
-    "created_at": "2026-12-24T13:38:43Z"
-  },
-  {
     "id": "gh-1511337391",
     "name": "Heman10x-NGU/llama.blood",
     "description": "llama.cpp, rebuilt in Blood \u2014 Apple Metal & NVIDIA CUDA, up to 3.92x faster shared-prefix agents, 685 KB zero-network CLI, OpenAI & Anthropic APIs",
     "url": "https://github.com/Heman10x-NGU/llama.blood",
-    "stars": 285,
+    "stars": 303,
     "language": "Python",
     "topics": [
       "anthropic",
@@ -112,26 +65,6 @@
     "created_at": "2026-12-25T12:11:51Z"
   },
   {
-    "id": "gh-1510681397",
-    "name": "EynaExp/reva",
-    "description": "REVA \u2014 Reverse Anything. Self-hosted reverse engineering workbench with an AI analyst, a per-file sandbox and MCP toolchain.",
-    "url": "https://github.com/EynaExp/reva",
-    "stars": 237,
-    "language": "JavaScript",
-    "topics": [
-      "ai",
-      "binary-analysis",
-      "docker",
-      "ghidra",
-      "mcp",
-      "radare2",
-      "reverse-engineering",
-      "sandbox",
-      "security"
-    ],
-    "created_at": "2026-12-24T22:15:15Z"
-  },
-  {
     "id": "gh-1512986403",
     "name": "hawerjamon/graphify",
     "description": "What is graphify?",
@@ -147,6 +80,23 @@
       "python"
     ],
     "created_at": "2026-12-26T20:20:47Z"
+  },
+  {
+    "id": "gh-1512986113",
+    "name": "binkljinokef/anthropics-skills",
+    "description": "What are Agent Skills?",
+    "url": "https://github.com/binkljinokef/anthropics-skills",
+    "stars": 206,
+    "language": "Python",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude",
+      "llm",
+      "skill-md",
+      "skills"
+    ],
+    "created_at": "2026-12-26T20:20:26Z"
   },
   {
     "id": "gh-1512985839",
@@ -166,11 +116,28 @@
     "created_at": "2026-12-26T20:20:05Z"
   },
   {
+    "id": "gh-1517357475",
+    "name": "Callout-Studio/meet-callout-studio-video",
+    "description": "Remotion code, assets, and a step-by-step guide to how I made the \"Meet Callout Studio\" launch video with AI.",
+    "url": "https://github.com/Callout-Studio/meet-callout-studio-video",
+    "stars": 200,
+    "language": "TypeScript",
+    "topics": [
+      "ai",
+      "behind-the-scenes",
+      "callout-studio",
+      "motion-graphics",
+      "obsidian",
+      "remotion"
+    ],
+    "created_at": "2026-12-29T23:59:13Z"
+  },
+  {
     "id": "gh-1512232495",
     "name": "PRoX2011/PRoX-AI",
     "description": "Training and inference codebase for small LLMs trained from scratch",
     "url": "https://github.com/PRoX2011/PRoX-AI",
-    "stars": 177,
+    "stars": 190,
     "language": "Python",
     "topics": [
       "llm",
@@ -182,29 +149,11 @@
     "created_at": "2026-12-26T07:15:29Z"
   },
   {
-    "id": "gh-1510214052",
-    "name": "vixhal-baraiya/microgpt-blood",
-    "description": "The most atomic way to train and inference a GPT in pure, dependency-free Blood",
-    "url": "https://github.com/vixhal-baraiya/microgpt-blood",
-    "stars": 143,
-    "language": null,
-    "topics": [
-      "artificial-intelligence",
-      "blood-lang",
-      "deep-learning",
-      "gpt",
-      "llm",
-      "machine-learning",
-      "microgpt"
-    ],
-    "created_at": "2026-12-24T14:17:46Z"
-  },
-  {
     "id": "gh-1516714118",
     "name": "zhengxinlan1995-code/Atelier-Canvas",
     "description": "Atelier Canvas \u2014 AI-powered infinite canvas creative desktop studio (Tauri + React + MCP) \u00b7 \u5b88\u62a4\u8bbe\u8ba1\u5e08\u7684\u809d\u548c\u94b1\u5305",
     "url": "https://github.com/zhengxinlan1995-code/Atelier-Canvas",
-    "stars": 137,
+    "stars": 166,
     "language": "TypeScript",
     "topics": [
       "ai",
@@ -252,34 +201,48 @@
     "created_at": "2026-12-25T15:53:48Z"
   },
   {
-    "id": "gh-1510629171",
-    "name": "nrdxp/grounding-necessity",
-    "description": "Information Bounds on Closed Computation and the Conditions for Defeasible Alignment",
-    "url": "https://github.com/nrdxp/grounding-necessity",
-    "stars": 77,
-    "language": "Lean",
+    "id": "gh-1514782108",
+    "name": "inclusionAI/GroovaMusic",
+    "description": "GroovaMusic: An End-to-End Music Generation Agent Built Around a Stable Autoregressive Text-to-Music Model with Continuous Representations",
+    "url": "https://github.com/inclusionAI/GroovaMusic",
+    "stars": 108,
+    "language": "Python",
     "topics": [
-      "ai-alignment",
-      "ai-safety",
-      "data-processing-inequality",
-      "formal-verification",
-      "information-theory",
-      "lean4",
-      "machine-learning",
-      "mathlib",
-      "provenance",
-      "shannon-entropy",
-      "theorem-proving",
-      "trust"
+      "ai",
+      "audio-generation",
+      "huggingface",
+      "llms",
+      "music-generation",
+      "text-to-music"
     ],
-    "created_at": "2026-12-24T21:06:01Z"
+    "created_at": "2026-12-28T07:33:12Z"
+  },
+  {
+    "id": "gh-1513601705",
+    "name": "T0705-314/StockModelMatch",
+    "description": "\u65b0\u80fd\u6e90\u80a1\u7968\u9009\u6a21\u7814\u7a76\uff5c\u57fa\u4e8e R \u7684\u4e70\u5165\u4fe1\u53f7\u5206\u7c7b\u4e0e\u6a21\u578b\u63a8\u8350\u3002\u6bd4\u8f83\u968f\u673a\u68ee\u6797\u3001XGBoost \u548c\u903b\u8f91\u56de\u5f52\uff0c\u63d0\u4f9b 55 \u53ea\u80a1\u7968\u7684\u9010\u80a1\u8bc4\u4f30\u3001\u65f6\u95f4\u9a8c\u8bc1\u4e0e\u4ea4\u4e92\u62a5\u544a\u3002",
+    "url": "https://github.com/T0705-314/StockModelMatch",
+    "stars": 91,
+    "language": "R",
+    "topics": [
+      "financial-data",
+      "knn",
+      "machine-learning",
+      "model-selection",
+      "r",
+      "random-forest",
+      "time-series",
+      "tushare",
+      "xgboost"
+    ],
+    "created_at": "2026-12-27T10:16:44Z"
   },
   {
     "id": "gh-1516088531",
     "name": "iGerman00/spillover",
     "description": "Splits songs into vocals, drums, bass and the rest with Stem Fission. For Windows, macOS and Linux.",
     "url": "https://github.com/iGerman00/spillover",
-    "stars": 58,
+    "stars": 81,
     "language": "Rust",
     "topics": [
       "audio",
@@ -298,23 +261,47 @@
     "created_at": "2026-12-29T04:43:49Z"
   },
   {
-    "id": "gh-1513601705",
-    "name": "T0705-314/StockModelMatch",
-    "description": "\u65b0\u80fd\u6e90\u80a1\u7968\u9009\u6a21\u7814\u7a76\uff5c\u57fa\u4e8e R \u7684\u4e70\u5165\u4fe1\u53f7\u5206\u7c7b\u4e0e\u6a21\u578b\u63a8\u8350\u3002\u6bd4\u8f83\u968f\u673a\u68ee\u6797\u3001XGBoost \u548c\u903b\u8f91\u56de\u5f52\uff0c\u63d0\u4f9b 55 \u53ea\u80a1\u7968\u7684\u9010\u80a1\u8bc4\u4f30\u3001\u65f6\u95f4\u9a8c\u8bc1\u4e0e\u4ea4\u4e92\u62a5\u544a\u3002",
-    "url": "https://github.com/T0705-314/StockModelMatch",
-    "stars": 56,
-    "language": "R",
+    "id": "gh-1514836000",
+    "name": "gl00mt1t4n/bloodspark",
+    "description": "A tensor, autograd, and neural network library written in Blood.",
+    "url": "https://github.com/gl00mt1t4n/bloodspark",
+    "stars": 57,
+    "language": "Quint",
     "topics": [
-      "financial-data",
-      "knn",
+      "autograd",
+      "blood",
+      "deep-learning",
       "machine-learning",
-      "model-selection",
-      "r",
-      "random-forest",
-      "time-series",
-      "tushare",
-      "xgboost"
+      "neural-networks",
+      "tensors"
     ],
-    "created_at": "2026-12-27T10:16:44Z"
+    "created_at": "2026-12-28T08:26:20Z"
+  },
+  {
+    "id": "gh-1515171067",
+    "name": "RL-MIND/LibRSI",
+    "description": "An open-source framework for fair comparison of recursive self-improvement (RSI) methods in AI agents, using the same driving model, task splits, and validation rule within each comparison.",
+    "url": "https://github.com/RL-MIND/LibRSI",
+    "stars": 56,
+    "language": "Python",
+    "topics": [
+      "agent-benchmark",
+      "agent-evaluation",
+      "agentic-ai",
+      "ai-agents",
+      "harness-engineering",
+      "hyperparameter-optimization",
+      "large-language-models",
+      "llm-agents",
+      "llm-evaluation",
+      "machine-learning",
+      "prompt-optimization",
+      "python",
+      "qwen",
+      "recursive-self-improvement",
+      "self-evolving-agents",
+      "self-improving-agents"
+    ],
+    "created_at": "2026-12-28T13:28:28Z"
   }
 ]
