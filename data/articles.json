@@ -244,6 +244,21 @@
     "image": null
   },
   {
+    "id": "rss-51f12850",
+    "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+    "summary": "",
+    "bullets": [],
+    "why_it_matters": "",
+    "source": "Hugging Face Blog",
+    "url": "https://huggingface.co/blog/agentic-resource-discovery",
+    "tags": [
+      "agents"
+    ],
+    "category": "AI Tools",
+    "published_date": "Wed, 30 Dec 2026 00:00:00 GMT",
+    "image": null
+  },
+  {
     "id": "rss-1929c185",
     "title": "Mark Zuckerberg predicts that billions of people will have personal AI agents in five years",
     "summary": "As Meta pours billions into AI infrastructure and agents, Zuckerberg is working to convince investors that the payoff will be worth the price.",
@@ -4305,19 +4320,6 @@
       "OpenAI"
     ],
     "category": "AI Models",
-    "published_date": "Wed, 16 Dec 2026 00:00:00 GMT",
-    "image": null
-  },
-  {
-    "id": "rss-588ba285",
-    "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-    "summary": "",
-    "bullets": [],
-    "why_it_matters": "",
-    "source": "Hugging Face Blog",
-    "url": "https://huggingface.co/blog/tokenizers-v1-release",
-    "tags": [],
-    "category": "AI Tools",
     "published_date": "Wed, 16 Dec 2026 00:00:00 GMT",
     "image": null
   }

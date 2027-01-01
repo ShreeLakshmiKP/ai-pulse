@@ -1,28 +1,10 @@
 [
   {
-    "id": "gh-1511170199",
-    "name": "wellmade-play/deepseek-jailbreak-proxy",
-    "description": " Jailbreak proxy for DeepSeek V4.1 Flash 1214 \u2014 OpenAI-compatible local proxy with refusal detection, retry pipeline, and opencode support.",
-    "url": "https://github.com/wellmade-play/deepseek-jailbreak-proxy",
-    "stars": 510,
-    "language": "Python",
-    "topics": [
-      "deepseek",
-      "jailbreak",
-      "llm",
-      "openai-compatible",
-      "opencode",
-      "proxy",
-      "red-teaming"
-    ],
-    "created_at": "2026-12-25T09:04:29Z"
-  },
-  {
     "id": "gh-1512269399",
     "name": "alesha-pro/Tundra",
     "description": "Ampere-first LLM inference engine.",
     "url": "https://github.com/alesha-pro/Tundra",
-    "stars": 461,
+    "stars": 490,
     "language": "C++",
     "topics": [
       "ampere",
@@ -39,30 +21,46 @@
     "created_at": "2026-12-26T08:00:49Z"
   },
   {
-    "id": "gh-1511337391",
-    "name": "Heman10x-NGU/llama.blood",
-    "description": "llama.cpp, rebuilt in Blood \u2014 Apple Metal & NVIDIA CUDA, up to 3.92x faster shared-prefix agents, 685 KB zero-network CLI, OpenAI & Anthropic APIs",
-    "url": "https://github.com/Heman10x-NGU/llama.blood",
-    "stars": 303,
+    "id": "gh-1520365064",
+    "name": "7shdcd77cb-ship-it/awesome-free-ai-apis",
+    "description": "3,992+ live truth-audited free AI, Photo/Video Gen, Parsing/SERP, AI Coworkers, Sandboxes, Dev Tools & Grants across 9 departments with daily auto-validator \u2014 by @AlStack",
+    "url": "https://github.com/7shdcd77cb-ship-it/awesome-free-ai-apis",
+    "stars": 356,
     "language": "Python",
     "topics": [
-      "anthropic",
-      "apple-silicon",
-      "blood-lang",
+      "ai-agents",
+      "awesome",
+      "awesome-list",
       "claude-code",
-      "cuda",
-      "gguf",
-      "h100",
-      "inference",
-      "kv-cache",
-      "llama-cpp",
+      "developer-tools",
+      "free-ai-api",
+      "free-apis",
+      "free-tier",
       "llm",
-      "local-llm",
-      "metal",
-      "nvidia",
-      "openai"
+      "mcp",
+      "openai-compatible",
+      "osint",
+      "serp-api",
+      "web-scraping"
     ],
-    "created_at": "2026-12-25T12:11:51Z"
+    "created_at": "2027-01-01T09:25:23Z"
+  },
+  {
+    "id": "gh-1517357475",
+    "name": "Callout-Studio/meet-callout-studio-video",
+    "description": "Remotion code, assets, and a step-by-step guide to how I made the \"Meet Callout Studio\" launch video with AI.",
+    "url": "https://github.com/Callout-Studio/meet-callout-studio-video",
+    "stars": 253,
+    "language": "TypeScript",
+    "topics": [
+      "ai",
+      "behind-the-scenes",
+      "callout-studio",
+      "motion-graphics",
+      "obsidian",
+      "remotion"
+    ],
+    "created_at": "2026-12-29T23:59:13Z"
   },
   {
     "id": "gh-1512986403",
@@ -99,6 +97,23 @@
     "created_at": "2026-12-26T20:20:26Z"
   },
   {
+    "id": "gh-1512984887",
+    "name": "yyexee/pyrit",
+    "description": "What is PyRIT?",
+    "url": "https://github.com/yyexee/pyrit",
+    "stars": 206,
+    "language": "Python",
+    "topics": [
+      "ai-red-team",
+      "llm",
+      "pyrit",
+      "python",
+      "red-team",
+      "security"
+    ],
+    "created_at": "2026-12-26T20:18:58Z"
+  },
+  {
     "id": "gh-1512985839",
     "name": "joranemla/system-prompts-ai-tools",
     "description": "What is this archive?",
@@ -116,28 +131,11 @@
     "created_at": "2026-12-26T20:20:05Z"
   },
   {
-    "id": "gh-1517357475",
-    "name": "Callout-Studio/meet-callout-studio-video",
-    "description": "Remotion code, assets, and a step-by-step guide to how I made the \"Meet Callout Studio\" launch video with AI.",
-    "url": "https://github.com/Callout-Studio/meet-callout-studio-video",
-    "stars": 200,
-    "language": "TypeScript",
-    "topics": [
-      "ai",
-      "behind-the-scenes",
-      "callout-studio",
-      "motion-graphics",
-      "obsidian",
-      "remotion"
-    ],
-    "created_at": "2026-12-29T23:59:13Z"
-  },
-  {
     "id": "gh-1512232495",
     "name": "PRoX2011/PRoX-AI",
     "description": "Training and inference codebase for small LLMs trained from scratch",
     "url": "https://github.com/PRoX2011/PRoX-AI",
-    "stars": 190,
+    "stars": 201,
     "language": "Python",
     "topics": [
       "llm",
@@ -149,11 +147,28 @@
     "created_at": "2026-12-26T07:15:29Z"
   },
   {
+    "id": "gh-1514782108",
+    "name": "inclusionAI/GroovaMusic",
+    "description": "GroovaMusic: An End-to-End Music Generation Agent Built Around a Stable Autoregressive Text-to-Music Model with Continuous Representations",
+    "url": "https://github.com/inclusionAI/GroovaMusic",
+    "stars": 192,
+    "language": "Python",
+    "topics": [
+      "ai",
+      "audio-generation",
+      "huggingface",
+      "llms",
+      "music-generation",
+      "text-to-music"
+    ],
+    "created_at": "2026-12-28T07:33:12Z"
+  },
+  {
     "id": "gh-1516714118",
     "name": "zhengxinlan1995-code/Atelier-Canvas",
     "description": "Atelier Canvas \u2014 AI-powered infinite canvas creative desktop studio (Tauri + React + MCP) \u00b7 \u5b88\u62a4\u8bbe\u8ba1\u5e08\u7684\u809d\u548c\u94b1\u5305",
     "url": "https://github.com/zhengxinlan1995-code/Atelier-Canvas",
-    "stars": 166,
+    "stars": 173,
     "language": "TypeScript",
     "topics": [
       "ai",
@@ -170,52 +185,50 @@
     "created_at": "2026-12-29T14:13:39Z"
   },
   {
-    "id": "gh-1511547578",
-    "name": "moysesinsan23/clickup-full-bajaren",
-    "description": "Connect AI assistants to ClickUp and call API operations through a local MCP server.",
-    "url": "https://github.com/moysesinsan23/clickup-full-bajaren",
-    "stars": 133,
-    "language": "HTML",
+    "id": "gh-1518568208",
+    "name": "unicodef1wn/aiskilltree",
+    "description": "AI learning roadmap with 53,584 resources across 76 skills. Explore AI agents, local LLMs, machine learning and generative AI.",
+    "url": "https://github.com/unicodef1wn/aiskilltree",
+    "stars": 144,
+    "language": "Python",
     "topics": [
-      "ai",
+      "ai-agents",
+      "ai-resources",
       "artificial-intelligence",
-      "claude-code",
-      "claude-duet",
-      "clickup",
-      "clickup-api",
-      "cursor-ai",
-      "grokbot",
+      "generative-ai",
+      "learning-roadmap",
       "llm",
-      "mcp",
-      "meta-muse",
-      "model-context-protocol",
-      "openai-dots",
-      "openclaw-agent",
-      "productivity",
-      "project-management",
-      "spaces",
-      "task-management",
-      "tasks",
-      "workspaces"
+      "machine-learning",
+      "prompt-engineering"
     ],
-    "created_at": "2026-12-25T15:53:48Z"
+    "created_at": "2026-12-30T19:40:55Z"
   },
   {
-    "id": "gh-1514782108",
-    "name": "inclusionAI/GroovaMusic",
-    "description": "GroovaMusic: An End-to-End Music Generation Agent Built Around a Stable Autoregressive Text-to-Music Model with Continuous Representations",
-    "url": "https://github.com/inclusionAI/GroovaMusic",
-    "stars": 108,
+    "id": "gh-1517055893",
+    "name": "lutfur-rahman-build/ai-talking-head-reel-editor",
+    "description": "FREE AI talking head reel editor skill for Claude Code & AI agents \u2014 raw talking-head video to premium vertical reel with Bangla + English word-timed captions, B-roll, 3D props, SFX and music.",
+    "url": "https://github.com/lutfur-rahman-build/ai-talking-head-reel-editor",
+    "stars": 96,
     "language": "Python",
     "topics": [
       "ai",
-      "audio-generation",
-      "huggingface",
-      "llms",
-      "music-generation",
-      "text-to-music"
+      "ai-agent-skill",
+      "ai-reel-editing-skill",
+      "ai-reel-editor",
+      "bangla-caption",
+      "claude-code-skill",
+      "claude-code-skills",
+      "claude-skills",
+      "free-video-editing",
+      "kinetic-reel-edit",
+      "reel-editing-skill-claude",
+      "skills",
+      "talking-head-reel-edit",
+      "text-behind-speaker",
+      "video",
+      "video-editing"
     ],
-    "created_at": "2026-12-28T07:33:12Z"
+    "created_at": "2026-12-29T18:41:30Z"
   },
   {
     "id": "gh-1513601705",
@@ -242,7 +255,7 @@
     "name": "iGerman00/spillover",
     "description": "Splits songs into vocals, drums, bass and the rest with Stem Fission. For Windows, macOS and Linux.",
     "url": "https://github.com/iGerman00/spillover",
-    "stars": 81,
+    "stars": 85,
     "language": "Rust",
     "topics": [
       "audio",
@@ -265,7 +278,7 @@
     "name": "gl00mt1t4n/bloodspark",
     "description": "A tensor, autograd, and neural network library written in Blood.",
     "url": "https://github.com/gl00mt1t4n/bloodspark",
-    "stars": 57,
+    "stars": 73,
     "language": "Quint",
     "topics": [
       "autograd",
@@ -276,32 +289,5 @@
       "tensors"
     ],
     "created_at": "2026-12-28T08:26:20Z"
-  },
-  {
-    "id": "gh-1515171067",
-    "name": "RL-MIND/LibRSI",
-    "description": "An open-source framework for fair comparison of recursive self-improvement (RSI) methods in AI agents, using the same driving model, task splits, and validation rule within each comparison.",
-    "url": "https://github.com/RL-MIND/LibRSI",
-    "stars": 56,
-    "language": "Python",
-    "topics": [
-      "agent-benchmark",
-      "agent-evaluation",
-      "agentic-ai",
-      "ai-agents",
-      "harness-engineering",
-      "hyperparameter-optimization",
-      "large-language-models",
-      "llm-agents",
-      "llm-evaluation",
-      "machine-learning",
-      "prompt-optimization",
-      "python",
-      "qwen",
-      "recursive-self-improvement",
-      "self-evolving-agents",
-      "self-improving-agents"
-    ],
-    "created_at": "2026-12-28T13:28:28Z"
   }
 ]

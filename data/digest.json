@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "headline": "TechCrunch AI \u00b7 TechCrunch AI \u00b7 DeepMind Blog",
   "top_story": "Google has released its latest Gemini model, marketing it as a workhorse for coding and cybersecurity work.",
   "highlights": [
@@ -24,7 +24,7 @@
       "text": "Introducing SynthID Bio"
     }
   ],
-  "stat_of_the_day": "Today's feed: 50 articles \u2014 16 in AI Startups.",
+  "stat_of_the_day": "Today's feed: 50 articles \u2014 15 in AI Startups.",
   "trending_tools": [
     "tool-001",
     "tool-002",
