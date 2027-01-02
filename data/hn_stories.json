@@ -1,182 +1,182 @@
 [
   {
-    "id": "hn-51133672",
-    "title": "ChatGPT Desktop uploads local code with training and analytics off",
-    "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-    "points": 1429,
-    "comments": 491,
+    "id": "hn-51148915",
+    "title": "TRELLIS.3",
+    "url": "https://microsoft.github.io/TRELLIS.3/",
+    "points": 824,
+    "comments": 254,
     "source": "Hacker News",
-    "published_date": "2026-12-31T15:01:25Z"
+    "published_date": "2027-01-01T17:06:58Z"
   },
   {
-    "id": "hn-51134890",
-    "title": "Claude Sift Beacon Evidence",
-    "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-    "points": 923,
-    "comments": 613,
+    "id": "hn-51147014",
+    "title": "Ask HN: What tools are you using to avoid AI lock in?",
+    "url": "https://news.ycombinator.com/item?id=51147014",
+    "points": 609,
+    "comments": 532,
     "source": "Hacker News",
-    "published_date": "2026-12-31T16:22:24Z"
-  },
-  {
-    "id": "hn-51139671",
-    "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
-    "url": "https://news.ycombinator.com/item?id=51139671",
-    "points": 756,
-    "comments": 553,
-    "source": "Hacker News",
-    "published_date": "2026-12-31T22:33:02Z"
-  },
-  {
-    "id": "hn-51143884",
-    "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-    "url": "https://github.com/openai/codex/issues/71902",
-    "points": 680,
-    "comments": 153,
-    "source": "Hacker News",
-    "published_date": "2027-01-01T07:21:10Z"
-  },
-  {
-    "id": "hn-51139409",
-    "title": "Ask HN: Good alternatives to Claude?",
-    "url": "https://news.ycombinator.com/item?id=51139409",
-    "points": 440,
-    "comments": 268,
-    "source": "Hacker News",
-    "published_date": "2026-12-31T22:05:00Z"
-  },
-  {
-    "id": "hn-51139415",
-    "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-    "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
-    "points": 204,
-    "comments": 151,
-    "source": "Hacker News",
-    "published_date": "2026-12-31T22:05:10Z"
-  },
-  {
-    "id": "hn-51141318",
-    "title": "AI isn't out of control. Its CEOs are",
-    "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
-    "points": 180,
-    "comments": 44,
-    "source": "Hacker News",
-    "published_date": "2027-01-01T01:20:18Z"
-  },
-  {
-    "id": "hn-51140488",
-    "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
-    "url": "https://news.ycombinator.com/item?id=51140488",
-    "points": 145,
-    "comments": 129,
-    "source": "Hacker News",
-    "published_date": "2026-12-31T23:58:38Z"
-  },
-  {
-    "id": "hn-51142125",
-    "title": "Tell HN: Today I have some hope about programming",
-    "url": "https://news.ycombinator.com/item?id=51142125",
-    "points": 143,
-    "comments": 70,
-    "source": "Hacker News",
-    "published_date": "2027-01-01T02:45:08Z"
-  },
-  {
-    "id": "hn-51145835",
-    "title": "Tell HN: You can't ever change your Anthropic email",
-    "url": "https://news.ycombinator.com/item?id=51145835",
-    "points": 115,
-    "comments": 64,
-    "source": "Hacker News",
-    "published_date": "2027-01-01T12:02:37Z"
-  },
-  {
-    "id": "hn-51137617",
-    "title": "Google treated consent as a 'speed bump' in the AI race \u2013 a $1B miscalculation",
-    "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
-    "points": 102,
-    "comments": 36,
-    "source": "Hacker News",
-    "published_date": "2026-12-31T19:27:22Z"
-  },
-  {
-    "id": "hn-51141937",
-    "title": "Chat titles and location data erroneously shared with fraud prevention provider",
-    "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
-    "points": 98,
-    "comments": 5,
-    "source": "Hacker News",
-    "published_date": "2027-01-01T02:25:31Z"
-  },
-  {
-    "id": "hn-51135083",
-    "title": "Microsoft's AI Chief: 15 predictions for 2027",
-    "url": "https://twitter.com/mustafasuleyman/status/2137942334503370810",
-    "points": 76,
-    "comments": 84,
-    "source": "Hacker News",
-    "published_date": "2026-12-31T16:34:00Z"
-  },
-  {
-    "id": "hn-51141956",
-    "title": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
-    "url": "https://pathguided.com/reports/workhorses",
-    "points": 64,
-    "comments": 8,
-    "source": "Hacker News",
-    "published_date": "2027-01-01T02:27:19Z"
-  },
-  {
-    "id": "hn-51139410",
-    "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
-    "url": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
-    "points": 61,
-    "comments": 12,
-    "source": "Hacker News",
-    "published_date": "2026-12-31T22:05:00Z"
-  },
-  {
-    "id": "hn-51133798",
-    "title": "Changing one word flips AI detector Pangram's verdict from 100% AI to human",
-    "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
-    "points": 50,
-    "comments": 16,
-    "source": "Hacker News",
-    "published_date": "2026-12-31T15:09:57Z"
-  },
-  {
-    "id": "hn-51143447",
-    "title": "Show HN: PhotoBomb3D \u2013 Print any image and fold it into a 3D cube",
-    "url": "https://henrygetz.github.io/PhotoBomb3D/",
-    "points": 45,
-    "comments": 5,
-    "source": "Hacker News",
-    "published_date": "2027-01-01T06:00:27Z"
-  },
-  {
-    "id": "hn-51141341",
-    "title": "Open Game Master \u2013 Self Hosted D&D Server with AI DM",
-    "url": "https://opengamemaster.com/",
-    "points": 39,
-    "comments": 32,
-    "source": "Hacker News",
-    "published_date": "2027-01-01T01:22:38Z"
-  },
-  {
-    "id": "hn-51137943",
-    "title": "Budget GTX 1650 unlocked to full RTX 2070 core count via USB tool",
-    "url": "https://www.tomshardware.com/pc-components/gpus/gtx-1650-owner-unlocks-full-rtx-2070-core-count-from-salvaged-tu106-silicon-on-budget-card-software-tool-takes-card-from-896-to-2-304-cuda-cores-and-wakes-up-dormant-tensor-cores",
-    "points": 39,
-    "comments": 3,
-    "source": "Hacker News",
-    "published_date": "2026-12-31T19:51:13Z"
+    "published_date": "2027-01-01T14:12:19Z"
   },
   {
     "id": "hn-51146328",
     "title": "Ask HN: What career will you switch to when AI replaces developers?",
     "url": "https://news.ycombinator.com/item?id=51146328",
-    "points": 37,
-    "comments": 83,
+    "points": 578,
+    "comments": 1118,
     "source": "Hacker News",
     "published_date": "2027-01-01T13:04:49Z"
+  },
+  {
+    "id": "hn-51147543",
+    "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+    "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+    "points": 462,
+    "comments": 408,
+    "source": "Hacker News",
+    "published_date": "2027-01-01T15:04:49Z"
+  },
+  {
+    "id": "hn-51147905",
+    "title": "The frustrations of Show HN in the AI age",
+    "url": "https://timjansen.id/p/feed/post/21",
+    "points": 411,
+    "comments": 244,
+    "source": "Hacker News",
+    "published_date": "2027-01-01T15:42:20Z"
+  },
+  {
+    "id": "hn-51150413",
+    "title": "Tell HN: Travis CI shutting down by July 2027",
+    "url": "https://news.ycombinator.com/item?id=51150413",
+    "points": 409,
+    "comments": 109,
+    "source": "Hacker News",
+    "published_date": "2027-01-01T18:48:35Z"
+  },
+  {
+    "id": "hn-51148557",
+    "title": "Newer Claude seems more willing to implement user tracking",
+    "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+    "points": 324,
+    "comments": 113,
+    "source": "Hacker News",
+    "published_date": "2027-01-01T16:38:30Z"
+  },
+  {
+    "id": "hn-51154827",
+    "title": "2026 in LLMs: The year of tools in a loop",
+    "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+    "points": 312,
+    "comments": 156,
+    "source": "Hacker News",
+    "published_date": "2027-01-02T01:14:47Z"
+  },
+  {
+    "id": "hn-51152038",
+    "title": "Detecting speech without AI in just 18 KiB of C",
+    "url": "https://arxiv.org/abs/2612.49265",
+    "points": 256,
+    "comments": 47,
+    "source": "Hacker News",
+    "published_date": "2027-01-01T20:54:03Z"
+  },
+  {
+    "id": "hn-51148392",
+    "title": "Crusader Kings III and AI Use",
+    "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
+    "points": 117,
+    "comments": 156,
+    "source": "Hacker News",
+    "published_date": "2027-01-01T16:24:32Z"
+  },
+  {
+    "id": "hn-51150910",
+    "title": "Tell HN: Cloudflare took our platform offline over one customer's phishing",
+    "url": "https://news.ycombinator.com/item?id=51150910",
+    "points": 105,
+    "comments": 76,
+    "source": "Hacker News",
+    "published_date": "2027-01-01T19:22:16Z"
+  },
+  {
+    "id": "hn-51148101",
+    "title": "They got hooked on farming in videogames. Now they're trying to do it for real",
+    "url": "https://www.wsj.com/business/they-got-hooked-on-farming-in-videogames-now-theyre-trying-to-do-it-for-real-f6dd7474",
+    "points": 71,
+    "comments": 32,
+    "source": "Hacker News",
+    "published_date": "2027-01-01T16:00:15Z"
+  },
+  {
+    "id": "hn-51149095",
+    "title": "Anthropic says it 'unintentionally' sent chat and location data to a third party",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+    "points": 69,
+    "comments": 13,
+    "source": "Hacker News",
+    "published_date": "2027-01-01T17:20:37Z"
+  },
+  {
+    "id": "hn-51146258",
+    "title": "My ears are getting worse and disk space is getting more expensive",
+    "url": "https://shkspr.mobi/blog/2027/01/my-ears-are-getting-worse-and-disk-space-is-getting-more-expensive/",
+    "points": 58,
+    "comments": 67,
+    "source": "Hacker News",
+    "published_date": "2027-01-01T12:56:14Z"
+  },
+  {
+    "id": "hn-51155017",
+    "title": "Gemini 4 Neon is in a sustained nerf",
+    "url": "https://www.nerfcheck.com",
+    "points": 51,
+    "comments": 19,
+    "source": "Hacker News",
+    "published_date": "2027-01-02T01:39:18Z"
+  },
+  {
+    "id": "hn-51153304",
+    "title": "Claude fraud modules use prompt injection to deter agents from doing writeups",
+    "url": "https://news.ycombinator.com/item?id=51153304",
+    "points": 42,
+    "comments": 7,
+    "source": "Hacker News",
+    "published_date": "2027-01-01T22:47:43Z"
+  },
+  {
+    "id": "hn-51154938",
+    "title": "AI Has Dehumanized Me",
+    "url": "https://news.ycombinator.com/item?id=51154938",
+    "points": 36,
+    "comments": 40,
+    "source": "Hacker News",
+    "published_date": "2027-01-02T01:28:29Z"
+  },
+  {
+    "id": "hn-51148930",
+    "title": "Show HN: Yonder \u2013 Fast, real-time code sync over SSH for remote dev boxes",
+    "url": "https://github.com/calebj0seph/yonder",
+    "points": 29,
+    "comments": 5,
+    "source": "Hacker News",
+    "published_date": "2027-01-01T17:07:50Z"
+  },
+  {
+    "id": "hn-51148773",
+    "title": "Show HN: mi1gba \u2013 Run Monkey Island 1 on a GBA",
+    "url": "https://github.com/iamjackg/mi1gba",
+    "points": 27,
+    "comments": 2,
+    "source": "Hacker News",
+    "published_date": "2027-01-01T16:56:17Z"
+  },
+  {
+    "id": "hn-51153982",
+    "title": "US, Israel launch new airstrikes against Iran after months-long lull in fighting",
+    "url": "https://www.reuters.com/world/europe/iran-renews-threats-hit-global-economy-if-us-strikes-again-2027-01-01/",
+    "points": 26,
+    "comments": 7,
+    "source": "Hacker News",
+    "published_date": "2027-01-01T23:49:39Z"
   }
 ]

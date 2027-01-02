@@ -1,31 +1,10 @@
 [
   {
-    "id": "gh-1512269399",
-    "name": "alesha-pro/Tundra",
-    "description": "Ampere-first LLM inference engine.",
-    "url": "https://github.com/alesha-pro/Tundra",
-    "stars": 490,
-    "language": "C++",
-    "topics": [
-      "ampere",
-      "cuda",
-      "gguf",
-      "inference",
-      "llm",
-      "local-ai",
-      "moe",
-      "openai-compatible",
-      "rtx-3090",
-      "vlm"
-    ],
-    "created_at": "2026-12-26T08:00:49Z"
-  },
-  {
     "id": "gh-1520365064",
     "name": "7shdcd77cb-ship-it/awesome-free-ai-apis",
     "description": "3,992+ live truth-audited free AI, Photo/Video Gen, Parsing/SERP, AI Coworkers, Sandboxes, Dev Tools & Grants across 9 departments with daily auto-validator \u2014 by @AlStack",
     "url": "https://github.com/7shdcd77cb-ship-it/awesome-free-ai-apis",
-    "stars": 356,
+    "stars": 681,
     "language": "Python",
     "topics": [
       "ai-agents",
@@ -46,169 +25,11 @@
     "created_at": "2027-01-01T09:25:23Z"
   },
   {
-    "id": "gh-1517357475",
-    "name": "Callout-Studio/meet-callout-studio-video",
-    "description": "Remotion code, assets, and a step-by-step guide to how I made the \"Meet Callout Studio\" launch video with AI.",
-    "url": "https://github.com/Callout-Studio/meet-callout-studio-video",
-    "stars": 253,
-    "language": "TypeScript",
-    "topics": [
-      "ai",
-      "behind-the-scenes",
-      "callout-studio",
-      "motion-graphics",
-      "obsidian",
-      "remotion"
-    ],
-    "created_at": "2026-12-29T23:59:13Z"
-  },
-  {
-    "id": "gh-1512986403",
-    "name": "hawerjamon/graphify",
-    "description": "What is graphify?",
-    "url": "https://github.com/hawerjamon/graphify",
-    "stars": 208,
-    "language": "Python",
-    "topics": [
-      "code-analysis",
-      "graph",
-      "graphify",
-      "knowledge-graph",
-      "llm",
-      "python"
-    ],
-    "created_at": "2026-12-26T20:20:47Z"
-  },
-  {
-    "id": "gh-1512986113",
-    "name": "binkljinokef/anthropics-skills",
-    "description": "What are Agent Skills?",
-    "url": "https://github.com/binkljinokef/anthropics-skills",
-    "stars": 206,
-    "language": "Python",
-    "topics": [
-      "agent-skills",
-      "ai-agents",
-      "claude",
-      "llm",
-      "skill-md",
-      "skills"
-    ],
-    "created_at": "2026-12-26T20:20:26Z"
-  },
-  {
-    "id": "gh-1512984887",
-    "name": "yyexee/pyrit",
-    "description": "What is PyRIT?",
-    "url": "https://github.com/yyexee/pyrit",
-    "stars": 206,
-    "language": "Python",
-    "topics": [
-      "ai-red-team",
-      "llm",
-      "pyrit",
-      "python",
-      "red-team",
-      "security"
-    ],
-    "created_at": "2026-12-26T20:18:58Z"
-  },
-  {
-    "id": "gh-1512985839",
-    "name": "joranemla/system-prompts-ai-tools",
-    "description": "What is this archive?",
-    "url": "https://github.com/joranemla/system-prompts-ai-tools",
-    "stars": 204,
-    "language": "Python",
-    "topics": [
-      "ai",
-      "archive",
-      "dataset",
-      "llm",
-      "prompt",
-      "system-prompts"
-    ],
-    "created_at": "2026-12-26T20:20:05Z"
-  },
-  {
-    "id": "gh-1512232495",
-    "name": "PRoX2011/PRoX-AI",
-    "description": "Training and inference codebase for small LLMs trained from scratch",
-    "url": "https://github.com/PRoX2011/PRoX-AI",
-    "stars": 201,
-    "language": "Python",
-    "topics": [
-      "llm",
-      "llm-inference",
-      "machine-learning",
-      "python",
-      "pytorch"
-    ],
-    "created_at": "2026-12-26T07:15:29Z"
-  },
-  {
-    "id": "gh-1514782108",
-    "name": "inclusionAI/GroovaMusic",
-    "description": "GroovaMusic: An End-to-End Music Generation Agent Built Around a Stable Autoregressive Text-to-Music Model with Continuous Representations",
-    "url": "https://github.com/inclusionAI/GroovaMusic",
-    "stars": 192,
-    "language": "Python",
-    "topics": [
-      "ai",
-      "audio-generation",
-      "huggingface",
-      "llms",
-      "music-generation",
-      "text-to-music"
-    ],
-    "created_at": "2026-12-28T07:33:12Z"
-  },
-  {
-    "id": "gh-1516714118",
-    "name": "zhengxinlan1995-code/Atelier-Canvas",
-    "description": "Atelier Canvas \u2014 AI-powered infinite canvas creative desktop studio (Tauri + React + MCP) \u00b7 \u5b88\u62a4\u8bbe\u8ba1\u5e08\u7684\u809d\u548c\u94b1\u5305",
-    "url": "https://github.com/zhengxinlan1995-code/Atelier-Canvas",
-    "stars": 173,
-    "language": "TypeScript",
-    "topics": [
-      "ai",
-      "canvas",
-      "creative-tools",
-      "image-generation",
-      "infinite-canvas",
-      "mcp",
-      "react",
-      "tauri",
-      "typescript",
-      "video-generation"
-    ],
-    "created_at": "2026-12-29T14:13:39Z"
-  },
-  {
-    "id": "gh-1518568208",
-    "name": "unicodef1wn/aiskilltree",
-    "description": "AI learning roadmap with 53,584 resources across 76 skills. Explore AI agents, local LLMs, machine learning and generative AI.",
-    "url": "https://github.com/unicodef1wn/aiskilltree",
-    "stars": 144,
-    "language": "Python",
-    "topics": [
-      "ai-agents",
-      "ai-resources",
-      "artificial-intelligence",
-      "generative-ai",
-      "learning-roadmap",
-      "llm",
-      "machine-learning",
-      "prompt-engineering"
-    ],
-    "created_at": "2026-12-30T19:40:55Z"
-  },
-  {
     "id": "gh-1517055893",
     "name": "lutfur-rahman-build/ai-talking-head-reel-editor",
     "description": "FREE AI talking head reel editor skill for Claude Code & AI agents \u2014 raw talking-head video to premium vertical reel with Bangla + English word-timed captions, B-roll, 3D props, SFX and music.",
     "url": "https://github.com/lutfur-rahman-build/ai-talking-head-reel-editor",
-    "stars": 96,
+    "stars": 307,
     "language": "Python",
     "topics": [
       "ai",
@@ -229,6 +50,148 @@
       "video-editing"
     ],
     "created_at": "2026-12-29T18:41:30Z"
+  },
+  {
+    "id": "gh-1517357475",
+    "name": "Callout-Studio/meet-callout-studio-video",
+    "description": "Remotion code, assets, and a step-by-step guide to how I made the \"Meet Callout Studio\" launch video with AI.",
+    "url": "https://github.com/Callout-Studio/meet-callout-studio-video",
+    "stars": 280,
+    "language": "TypeScript",
+    "topics": [
+      "ai",
+      "behind-the-scenes",
+      "callout-studio",
+      "motion-graphics",
+      "obsidian",
+      "remotion"
+    ],
+    "created_at": "2026-12-29T23:59:13Z"
+  },
+  {
+    "id": "gh-1514782108",
+    "name": "inclusionAI/GroovaMusic",
+    "description": "GroovaMusic: An End-to-End Music Generation Agent Built Around a Stable Autoregressive Text-to-Music Model with Continuous Representations",
+    "url": "https://github.com/inclusionAI/GroovaMusic",
+    "stars": 265,
+    "language": "Python",
+    "topics": [
+      "ai",
+      "audio-generation",
+      "huggingface",
+      "llms",
+      "music-generation",
+      "text-to-music"
+    ],
+    "created_at": "2026-12-28T07:33:12Z"
+  },
+  {
+    "id": "gh-1520083580",
+    "name": "wenfengwang/paddock",
+    "description": "#1 open-source platform for building self-improving, always-on agents at scale.",
+    "url": "https://github.com/wenfengwang/paddock",
+    "stars": 248,
+    "language": "Go",
+    "topics": [
+      "agent-platform",
+      "agent-sdk",
+      "agents",
+      "ai-agents",
+      "always-on-agents",
+      "claude-code",
+      "codex",
+      "e2b",
+      "golang",
+      "llm",
+      "mcp",
+      "open-source",
+      "react",
+      "sandbox",
+      "self-hosted",
+      "self-improving-agents",
+      "typescript",
+      "webhooks"
+    ],
+    "created_at": "2027-01-01T01:43:15Z"
+  },
+  {
+    "id": "gh-1518568208",
+    "name": "unicodef1wn/aiskilltree",
+    "description": "AI learning roadmap with 76,767 resources across 76 skills. Explore AI agents, local LLMs, machine learning and generative AI.",
+    "url": "https://github.com/unicodef1wn/aiskilltree",
+    "stars": 203,
+    "language": "Python",
+    "topics": [
+      "ai-agents",
+      "ai-resources",
+      "artificial-intelligence",
+      "generative-ai",
+      "learning-roadmap",
+      "llm",
+      "machine-learning",
+      "prompt-engineering"
+    ],
+    "created_at": "2026-12-30T19:40:55Z"
+  },
+  {
+    "id": "gh-1517430229",
+    "name": "melonlee/NeoHub",
+    "description": "A self-hosted, AI-native collaboration platform for people and AI agents. Group chat, shared knowledge, image generation, and agent-powered app building.",
+    "url": "https://github.com/melonlee/NeoHub",
+    "stars": 200,
+    "language": "JavaScript",
+    "topics": [
+      "ai-agents",
+      "ai-native",
+      "coding-agent",
+      "collaboration",
+      "electron",
+      "group-chat",
+      "image-generation",
+      "knowledge-base",
+      "llm",
+      "nodejs",
+      "react",
+      "self-hosted"
+    ],
+    "created_at": "2026-12-30T01:33:53Z"
+  },
+  {
+    "id": "gh-1516714118",
+    "name": "zhengxinlan1995-code/Atelier-Canvas",
+    "description": "Atelier Canvas \u2014 AI-powered infinite canvas creative desktop studio (Tauri + React + MCP) \u00b7 \u5b88\u62a4\u8bbe\u8ba1\u5e08\u7684\u809d\u548c\u94b1\u5305",
+    "url": "https://github.com/zhengxinlan1995-code/Atelier-Canvas",
+    "stars": 186,
+    "language": "TypeScript",
+    "topics": [
+      "ai",
+      "canvas",
+      "creative-tools",
+      "image-generation",
+      "infinite-canvas",
+      "mcp",
+      "react",
+      "tauri",
+      "typescript",
+      "video-generation"
+    ],
+    "created_at": "2026-12-29T14:13:39Z"
+  },
+  {
+    "id": "gh-1516410246",
+    "name": "elsyegvirre/claw-shield",
+    "description": "Zero-trust firewall & sandbox for local AI agents. Stop your AI from deleting prod or leaking .env files.",
+    "url": "https://github.com/elsyegvirre/claw-shield",
+    "stars": 162,
+    "language": null,
+    "topics": [
+      "ai-agents",
+      "cli",
+      "developer-tools",
+      "llm",
+      "sandbox"
+    ],
+    "created_at": "2026-12-29T09:53:16Z"
   },
   {
     "id": "gh-1513601705",
@@ -255,7 +218,7 @@
     "name": "iGerman00/spillover",
     "description": "Splits songs into vocals, drums, bass and the rest with Stem Fission. For Windows, macOS and Linux.",
     "url": "https://github.com/iGerman00/spillover",
-    "stars": 85,
+    "stars": 91,
     "language": "Rust",
     "topics": [
       "audio",
@@ -278,8 +241,8 @@
     "name": "gl00mt1t4n/bloodspark",
     "description": "A tensor, autograd, and neural network library written in Blood.",
     "url": "https://github.com/gl00mt1t4n/bloodspark",
-    "stars": 73,
-    "language": "Quint",
+    "stars": 79,
+    "language": "Cuda",
     "topics": [
       "autograd",
       "blood",
@@ -289,5 +252,94 @@
       "tensors"
     ],
     "created_at": "2026-12-28T08:26:20Z"
+  },
+  {
+    "id": "gh-1515171067",
+    "name": "RL-MIND/LibRSI",
+    "description": "An open-source framework for fair comparison of recursive self-improvement (RSI) methods in AI agents, using the same driving model, task splits, and validation rule within each comparison.",
+    "url": "https://github.com/RL-MIND/LibRSI",
+    "stars": 64,
+    "language": "Python",
+    "topics": [
+      "agent-benchmark",
+      "agent-evaluation",
+      "agentic-ai",
+      "ai-agents",
+      "harness-engineering",
+      "hyperparameter-optimization",
+      "large-language-models",
+      "llm-agents",
+      "llm-evaluation",
+      "machine-learning",
+      "prompt-optimization",
+      "python",
+      "qwen",
+      "recursive-self-improvement",
+      "self-evolving-agents",
+      "self-improving-agents"
+    ],
+    "created_at": "2026-12-28T13:28:28Z"
+  },
+  {
+    "id": "gh-1518032301",
+    "name": "messaoud-pgr/ai-voice-changer-latest",
+    "description": "AI Voice Changer portable audio toolkit for Windows. Local profiles, realtime voice pipelines and a minimal x64 dependency footprint.",
+    "url": "https://github.com/messaoud-pgr/ai-voice-changer-latest",
+    "stars": 54,
+    "language": null,
+    "topics": [
+      "ai",
+      "ai-voice-changer-portable",
+      "ai-voice-changer-setup",
+      "audio-pipeline",
+      "cuda",
+      "developer-tools",
+      "gpu",
+      "install-ai-voice-changer",
+      "open-source",
+      "portable",
+      "realtime-voice",
+      "setup-ai-voice-changer",
+      "streaming",
+      "utility",
+      "videocall",
+      "voice-changer",
+      "voice-tools-2026",
+      "windows",
+      "windows-x64",
+      "x64"
+    ],
+    "created_at": "2026-12-30T12:01:42Z"
+  },
+  {
+    "id": "gh-1518940062",
+    "name": "FURUYAN1234/furu-manga-automation",
+    "description": "FURU shares prompts and a local Node.js demo for creating daily AI comics, LINE stickers and merchandise. / FURU\u304c\u6bce\u65e5\u306eAI\u6f2b\u753b\u30fbLINE\u30b9\u30bf\u30f3\u30d7\u30fb\u30b0\u30c3\u30ba\u5236\u4f5c\u306e\u624b\u9806\u3092\u82f1\u65e5\u3067\u516c\u958b\u3002\u30d7\u30ed\u30f3\u30d7\u30c8\u3001\u56f3\u89e3\u3001\u4e8c\u91cd\u5b9f\u884c\u3092\u9632\u3050Node.js\u6559\u6750\u3002",
+    "url": "https://github.com/FURUYAN1234/furu-manga-automation",
+    "stars": 20,
+    "language": "JavaScript",
+    "topics": [
+      "ai-agents",
+      "ai-manga",
+      "buffer",
+      "comics",
+      "english",
+      "generative-ai",
+      "idempotency",
+      "japanese",
+      "javascript",
+      "line-stickers",
+      "manga",
+      "mcp",
+      "merchandise",
+      "model-context-protocol",
+      "nodejs",
+      "prompt-engineering",
+      "prompt-templates",
+      "task-scheduling",
+      "tutorial",
+      "workflow-automation"
+    ],
+    "created_at": "2026-12-31T03:19:44Z"
   }
 ]
